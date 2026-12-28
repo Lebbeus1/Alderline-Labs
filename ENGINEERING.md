@@ -257,6 +257,10 @@ A simulated 42-client mix totals 744 Gb/s per direction. Across six sample windo
 
 The simulated hub connects each of ten directions to nine peers. This establishes 45 duplex connections in the wiring model. Simultaneous optical loading and safe restoration remain separate checks. No live traffic or service admission.
 
+## AX2-30 | Intake depth and cooling
+
+A proposed thermal redesign passed all 216 simulated conditions with 70% of the projected intake area, including a raised tray and 5% less useful flow. Blender sampling showed that internal obstructions reduce straight paths behind the intake. Using those paths as a rough area estimate reduced the stressed pass count to 212. The result depends on how air moves around the obstructions. Pressure losses and mechanical fit remain unresolved.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
