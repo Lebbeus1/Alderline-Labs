@@ -363,6 +363,16 @@ We then checked 396 combinations of access faults and route availability for 42 
 
 In the simulated 800G pair, a one-way cut at the intermediate site blocked the affected capture while the reverse window remained eligible. Repatching alone did not restore duplex eligibility. After reset and a second healthy observation, all 42 client identities had at least one eligible bank in both directions. No client traffic terminated at the intermediate site. The finite replay does not establish continuous transmission.
 
+The cut began at 19 ms. We reconnected the fibre at 20 ms, reset at 21 ms and saw two-way eligibility return at 22 ms. Each direction then had 536,500 eligible bytes and 21,500 withheld. The replay used a common start time for the line and client records and forwarded no payload.
+
+The checks covered 96 timing scenarios and 94 hub scenarios. In a separate trial starting at 5.92 ms, the 10 km direct path fit the available time in both directions. The 15 km path through the switch reached a blocked interval at the receiving end. The next test needs to account for switch delay and clock drift.
+
+## 28 December 2026 | AX2-30 | Checking the shelf mounting slots
+
+We tested a 6 mm gauge against the four rounded slots in the AX2 shelf drawing. With the gauge centred, radial clearance was 0.175 mm. Moving it 1.7 mm horizontally or 0.15 mm vertically still allowed it to fit. Applying both offsets together produced 0.0125 mm of interference at the curved end.
+
+Of 3,381 offset combinations, 2,059 fit or touched the boundary and 1,322 interfered. The model excludes manufacturing tolerances, rack post rotation, fastener heads and shelf loads. The optical hub is a separate assembly.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

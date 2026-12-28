@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Ten-direction hub mapped · Simultaneous operation still unverified
+**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · Sustained transmission still unverified
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -53,6 +53,8 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Following the last bytes.** On a 15 km route through an optical switch, the last eligible bytes arrived 75 microseconds after transmission stopped. Extending the observation let us distinguish traffic still in flight from traffic lost to a cut. |
 | **28 Dec** | **Testing a sudden load change.** One simulated contact briefly carried 1.623 A before settling below the 1.5 A limit. In a separate two-site test, an overload and reset blocked 200 MB of otherwise eligible traffic in each direction. |
 | **28 Dec** | **Connecting ten directions.** Nine wavelengths let us assign a direct two-way connection to each of the 45 pairs of directions. In a separate optical test, increasing the loss at the middle site from 10 to 10.5 dB left no amplifier setting that worked across all 19 loading patterns. |
+| **28 Dec** | **Cutting and restoring a fibre.** We replayed a break on a route through a middle site. The reverse direction stayed available in the model. Reconnecting the fibre alone left two-way service blocked. After reset and a second healthy reading, all 42 clients had at least one usable interval in both directions. |
+| **28 Dec** | **Checking rack fit.** We published illustrated descriptions of the AX2 shelf and optical hub. The shelf study showed how two small mounting offsets can combine to prevent a 6 mm gauge from fitting. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -156,7 +158,8 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 ## What we are testing next
 
-- **Two-site restart.** Can we put both receivers and the power sequence on a shared clock and verify when the first frame arrives after reset?
+- **Two-site restart.** The replay assumes the clocks share a start time. How does clock drift affect the first frame to reach each receiver after reset?
+- **Shelf mounting.** How much clearance remains when we include rack post rotation, fastener heads and the weight of the installed shelf?
 - **Q8 supply contacts.** The 48 contact positions align in the board and assembly drawings. How do contact height and the speed of a load change affect current sharing?
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?
 - **Client timing.** With eight banks, does every frame arrive intact and exactly once through repeated clock pauses?
