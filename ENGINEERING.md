@@ -373,6 +373,12 @@ We tested a 6 mm gauge against the four rounded slots in the AX2 shelf drawing. 
 
 Of 3,381 offset combinations, 2,059 fit or touched the boundary and 1,322 interfered. The model excludes manufacturing tolerances, rack post rotation, fastener heads and shelf loads. The optical hub is a separate assembly.
 
+## 28 December 2026 | AX2-30 | Q8 power and cooling limits
+
+For the [Q8 transport sled](docs/manuals/AL-TD-Q8.pdf) we checked the eight client-to-line lane assignments against the circuit export. The export ends at the modelled processor pins. It cannot verify the internal signal path.
+
+The steady input estimate for three pairs is 191.862 W, leaving 36.138 W of the 228 W allocation. A fourth pair raises the estimate to 253.417 W. We independently counted 216 mixed-insert thermal cases per population. At one, two, three and four pairs, respectively, 0, 0, 34 and 93 cases reached the 75 °C threshold. Two pairs still reached 73.93 °C in profile 214, above the 70 °C target. These are simulated scenarios, not failure probabilities. Recheck the revised fins and duct geometry before changing the operating limits.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
