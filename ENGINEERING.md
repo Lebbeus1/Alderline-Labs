@@ -79,6 +79,16 @@ We opened one feed while the other stayed connected. The model used a 47 mF capa
 
 Both cases met the electrical reserve rule. The service counts assume optical gain stays within the modelled limits. Keep automatic restoration on hold until the optical response and return to normal load have been checked together.
 
+### P2220 · What can reach a client after a restart?
+
+We tested the output controls for 42 simulated ports in 22 cases. Withdrawing permission blocked a pending sample even while the receiver still marked it valid. A false stop also discarded pending traffic. Three cases showed why the output controls alone cannot establish that data is fresh.
+
+- When the output clock stopped without a stop signal, the same sample stayed marked valid for the full 75 ns observation. The test did not establish repeated delivery.
+- After reset, an old group passed because its identifiers matched the expected schedule.
+- The output looked idle while the buffer already held data. An early restart acknowledgement exposed that data.
+
+Keep writes blocked until the receiver confirms it is ready. The next test needs to interrupt startup with data waiting, then verify that only traffic from the new schedule reaches the client.
+
 ### P2224 · Inspecting one service in the application
 
 The application now connects each recorded output to a client port and a path. For service 38, the receiver withheld all 12,500 bytes in interval 62. In interval 63 the primary path delivered ten frames totalling 12,500 bytes. Both directions showed the same sequence.
@@ -182,6 +192,12 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 **AX2-26** The two controller tables matched the expected 22 contact assignments. Removing both J2 connectors or swapping signals identically on both controllers triggered rejection. This verifies the table only.
 
 **AX2-27** Both directions of the simulated link followed the expected six segments, including one coil per direction. The test rejected a loopback, an incorrect endpoint, a missing reverse path and nonfinite input values. Physical routing remains unverified.
+
+## 28 December · Inspecting the equipment
+
+The explorer now separates the chassis overview from 44 individual views across 28 module studies. The 8-, 16- and 32-channel filter banks contain 261, 437 and 767 selectable model parts respectively. Selecting a channel groups its connector and fibre tails for inspection. The sealed optical core remains a single assembly.
+
+The 17 board layouts each have a front and back copper drawing. Some layouts belong to test assemblies. Before using a drawing to assess fit, check that the board revision, orientation and mounting points agree with the mechanical model. The original R2 study showed a mirrored board and a rear clearance conflict.
 
 ## Keeping the record current
 
