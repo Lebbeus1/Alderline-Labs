@@ -275,6 +275,12 @@ The upper bound of a simulated board sits 35 micrometres above the surface at th
 
 Two isolated trial patterns reproduced all 1,517 proposed contact centers in copper plots. The trial pads carry no assigned signals. Routing, electrical operation and thermal contact remain open.
 
+## AX2-30 | First access transmit pair
+
+A signal diagram for 26 simulated lanes identified 16 connections that had been assigned to a second logic device by mistake. All 176 proposed connections now agree with the exported diagram.
+
+The board trial covers just two conductors from the logic device to one retimer. The first attempt failed the track width rule. Wider tracks then ran too close to three pads. Reducing the assumed pad diameter from 0.45 to 0.40 mm met the spacing rule with no margin. Package fit and signal quality remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
