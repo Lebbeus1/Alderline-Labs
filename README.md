@@ -8,7 +8,13 @@
 
 Drag to rotate the chassis. Move the slider between **Assembled** and **Exploded**, then select a card or its label to see what it does. Choose a component to inspect it in isolation.
 
-[Q8 transport](https://lebbeus1.github.io/Alderline-Labs/#Q8) · [A18 access](https://lebbeus1.github.io/Alderline-Labs/#A18) · [R2 transit](https://lebbeus1.github.io/Alderline-Labs/#R2) · [R3 extension](https://lebbeus1.github.io/Alderline-Labs/#R3)
+[Q8 transport](https://lebbeus1.github.io/Alderline-Labs/modules/#10) · [A18 access](https://lebbeus1.github.io/Alderline-Labs/modules/#12) · [R2 transit](https://lebbeus1.github.io/Alderline-Labs/modules/#18) · [R3 extension](https://lebbeus1.github.io/Alderline-Labs/modules/#19)
+
+**[Browse 44 equipment views](https://lebbeus1.github.io/Alderline-Labs/modules/#15c)** · [F8 filters](https://lebbeus1.github.io/Alderline-Labs/modules/#15) · [F16 filters](https://lebbeus1.github.io/Alderline-Labs/modules/#15b) · [F32 filters](https://lebbeus1.github.io/Alderline-Labs/modules/#15c) · [Expansion cassette](https://lebbeus1.github.io/Alderline-Labs/modules/#16)
+
+The chassis gives an overview. The detailed explorer opens individual module studies, including alternative layouts and test assemblies. Select a filter port to isolate its connector and fibre tails. On electrical designs with a board drawing, open the front or back copper layer and select it to zoom.
+
+The models vary in detail. Some show individual contacts and traces, while others show only the space a component takes up. The views do not certify that the assemblies fit together.
 
 *The interactive model needs WebGL 2. The illustrations below show the equipment without the viewer.*
 
@@ -80,7 +86,7 @@ One proposed configuration shows why the range matters. Each of two A18 cards co
 
 ## Inside the hardware
 
-[![Exploded Q8 transport card showing the optical modules, cages, processors, heat sinks and main board](images/q8-exploded.png)](https://lebbeus1.github.io/Alderline-Labs/#Q8)
+[![Exploded Q8 transport card showing the optical modules, cages, processors, heat sinks and main board](images/q8-exploded.png)](https://lebbeus1.github.io/Alderline-Labs/modules/#10)
 
 *Q8 transport card · The exploded view shows how the parts fit together. The board shows component placement only. The copper paths are studied separately.*
 

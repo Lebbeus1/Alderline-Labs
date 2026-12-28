@@ -29,13 +29,17 @@ body.detail h1{font-size:22px}body.detail .tools{top:14px}body.detail .title{top
 #load a{color:#076661}
 @media(max-width:820px){.guide{max-height:none;flex:1}#role{font-size:12px;padding:6px 9px;margin-bottom:7px}.bar{flex-basis:100%}footer{gap:3px;padding:6px 10px}.tag{font-size:10px;padding:5px 6px}.note{font-size:11px}body.detail .tools{top:33px;left:9px;right:auto}body.detail .title{top:5px}nav{overflow-x:auto}.bar button{padding:7px 5px}.bar{gap:5px}footer button{padding:5px 9px}}
 @media(max-height:540px){body{min-height:650px;overflow:auto}body.detail{min-height:790px}}
+.library,#deepLink{font-weight:650;font-size:13px;display:inline-block;border-radius:6px;padding:10px 12px;color:white;background:#115351;text-decoration:none}
+#deepLink{margin:0 0 10px;width:100%;text-align:center}
+@media(max-width:1000px){.library{font-size:12px;padding:7px}.logo{letter-spacing:1px}nav button{padding:6px;font-size:12px}}
+@media(max-width:810px){header{flex-wrap:wrap;gap:5px}nav{order:3;width:100%;justify-content:space-between;overflow:auto}#deepLink{font-size:12px;margin-bottom:4px;padding:6px}}
 </style>
-<header><a class=logo href="https://github.com/Lebbeus1/Alderline-Labs" title="Read the engineering guide"><svg viewBox="0 0 40 32"><path fill="#102e3c" d="M0 31 16 1h8L8 31z"/><path fill="#068884" d="M13 31 26 7l13 24h-9l-4-8-4 8z"/></svg>ALDERLINE</a><nav id="models"><button data-id=R3 class=on>R2 + R3 · Junction</button><button data-id=R2>R2 · Transit</button><button data-id=A18>A18 · Access</button><button data-id=Q8>Q8 · Transport</button></nav><span class=mono>AX2 &nbsp; / &nbsp; Design study</span></header>
+<header><a class=logo href="https://github.com/Lebbeus1/Alderline-Labs" title="Read the engineering guide"><svg viewBox="0 0 40 32"><path fill="#102e3c" d="M0 31 16 1h8L8 31z"/><path fill="#068884" d="M13 31 26 7l13 24h-9l-4-8-4 8z"/></svg>ALDERLINE</a><nav id="models"><button data-id=R3 class=on>R2 + R3 · Junction</button><button data-id=R2>R2 · Transit</button><button data-id=A18>A18 · Access</button><button data-id=Q8>Q8 · Transport</button></nav><a class="library" href="modules/#15c">All modules &amp; filters &#8599;</a></header>
 <div id="stage"><main><canvas aria-label="AX2 model. Drag to rotate, or choose a viewing angle and select a component label."></canvas><svg id=lines></svg><div id=labels></div><div class=title><small id=kicker>Assembly 01 &nbsp; / &nbsp; 2U platform</small><h1 id=title>AX2 optical junction</h1></div>
 <div class=tools><select id=view aria-label="Viewing angle"><option value=iso>Isometric</option><option value=front>Front</option><option value=rear>Rear</option><option value=top>Top</option><option value=side>Side</option></select><button id=spin>Auto rotate</button><button id=reset>Reset</button></div>
 <div id=load>Loading the AX2 assembly…</div>
 <div class=note><span id=hint>Drag to orbit · Scroll to zoom · Select a label or part to inspect</span><button hidden id=back>← Full assembly</button></div></main><aside id="parts" hidden>
-<div class="guide"><div id="role"></div><div class="section"><small id="ref"></small><div class="step"><button id="prev" aria-label="Previous component">‹</button><button id="next" aria-label="Next component">›</button></div></div>
+<div class="guide"><a id="deepLink" href="modules/">Inspect detailed assembly</a><div id="role"></div><div class="section"><small id="ref"></small><div class="step"><button id="prev" aria-label="Previous component">‹</button><button id="next" aria-label="Next component">›</button></div></div>
 <h2 id="partTitle"></h2><p id="purpose"></p>
 <div class="selection"><select id="instance" aria-label="Component instance"></select><button id="solo">Isolate part</button></div></div>
 <div class="section heading"><small>Parts index</small><span id="total"></span></div>
@@ -3905,4 +3909,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
- --></html>
+ --><script>
+const roleText=document.getElementById('role'),deep=document.getElementById('deepLink')
+new MutationObserver(()=>{
+ const code=roleText.textContent.split(' ')[0]
+ const id={Q8:'10',A18:'12',R2:'18',R3:'19'}[code]
+ deep.href='modules/#'+(id||'15c')
+ deep.textContent=id?'Detailed '+code+' model and board drawings ↗':'Explore all modules ↗'
+}).observe(roleText,{childList:true,subtree:true,characterData:true})
+</script></html>
