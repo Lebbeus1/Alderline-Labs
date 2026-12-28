@@ -147,6 +147,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-11** The simulated access layout has two rows of nine SFP+ ports at 14.5 mm spacing. The test rejected a missing row, a 16.25 mm pitch and a 10 Gb/s profile restricted to 1 Gb/s. Guide and latch clearances remain unverified.
 
+**AX2-16** The 8, 16 and 32 channel filter graphs passed all 112 directional path checks. The test rejected a missing capacity, a swapped path and two internal routing faults that left both endpoints unchanged. Optical performance remains unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
