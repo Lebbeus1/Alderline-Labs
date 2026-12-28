@@ -341,6 +341,10 @@ In a single-channel simulation with 5 km and 10 km legs, both directions passed 
 
 A single-channel simulation tested equal spans of 1 to 10 km on both sides of an intermediate switch. At 0.25 dB/km, 10.5 dB of intermediate loss allowed up to 8 km per side on the tested grid. At 12 dB, that fell to 2 km. At 14.5 dB no tested length passed. The study assumes amplification after the switch. Shorter spans alone cannot cover the full switching loss range.
 
+## 28 December 2026 | AX2-30 | Planning nine peers per direction
+
+A simulated ten-degree hub assigned 45 direct duplex pairs across nine wavelengths. Each degree reached nine distinct peers in the plan. Cutting either strand disabled its assigned pair without changing the others. A separate optical calculation tested 19 steady-state loading patterns on a degree. With 10 dB intermediate loss, only two of 36 inline gain settings passed every pattern in both directions. None passed at 10.5 dB. Simultaneous operation remains unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
