@@ -185,7 +185,7 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-24** Both monitor sample paths passed the logical connection check. Missing, mismatched and swapped samples triggered rejection. Physical supply and control interfaces remain open.
 
-**AX2-25** The synthetic supervisory channel supply settled at 11.82 V, dipped to 9.82 V and recovered to 11.82 V under a 0.45 A load. An independent ngspice run matched all three readings. Transceiver tolerance remains unverified.
+**AX2-25** The synthetic supervisory channel supply settled at 11.82 V, dipped to 9.82 V and recovered to 11.82 V under a 0.45 A load. An independent circuit simulation matched all three readings. Transceiver tolerance remains unverified.
 
 **AX2-28** The M8 source ledger kept the physical MPO lane mapping unresolved and rejected an invented source for it. This check covers the ledger only. The breakout still needs a selected drawing.
 
@@ -299,15 +299,21 @@ In a separate current simulation, all seven assumed inductance arrangements stay
 
 An extra simulated observation at the intermediate switch accounts for traffic that was still in flight when the original record ended. With the path clear, the final eligible bytes reach the far end 75 microseconds after transmission stops. A cut as the extra observation begins blocks 2.5 million bytes in one direction or 5 million in the other. The calculation preserves the earlier losses and counts a byte only once.
 
-## AX2-30 | Holding both directions through a reset
+## 28 December 2026 | AX2-30 | Holding both directions through a reset
 
 In a simulated 30 ms record, 15 of the 30 intervals carried diagnostic data in each direction. A modeled contact overload blocked one of those intervals. A healthy reset held the next interval closed too. At 100 MB per interval this reduced the eligible count from 1.5 GB to 1.3 GB each way. The test counts the original losses separately and forwards no traffic.
 
-## AX2-30 | Checking where the observation ends
+At a 3.39 V reference, a load rise over 100 ns triggered the overload at one end. An early test stopped enforcing the block too soon. After correction, 536 cases covered faults at either end, overlapping faults and delayed recovery, including 147 deliberately altered current decisions.
+
+## 28 December 2026 | AX2-30 | Checking where the observation ends
+
+We reconstructed 6,000 clock positions from the two P2221 receiver records. Each record spans 5.9994 microseconds. For the direct link we assumed a delay of 50,102 ns and required the last arrival to fall strictly before the end of the 30 ms observation. Moving the simulated start time back by one femtosecond changed the result from one direction fitting to both fitting. This checks the boundary calculation. Physical clock accuracy remains unknown.
 
 In a finite simulation, all 3000 samples in each direction crossed the intermediate optical switch within the observed time. A separate direct-link test placed the last arrival in one direction exactly at the first unobserved instant. That direction was withheld while the other still fit. Crossing a switch alone cannot establish delivery at a receiver. Neither test forwards traffic.
 
-## AX2-30 | Identifying supply contacts on shared nets
+## 28 December 2026 | AX2-30 | Identifying supply contacts on shared nets
+
+The first continuity check read the original Q8 board. We repeated it on the board with the supply tracks added. All 64 selected signal routes still matched the original layout. Removing a track segment broke continuity as expected.
 
 Six contacts on each of eight simulated cages share a supply net. Checking the net name alone misses swaps within a cage. We compared pin numbers and planar pad locations with a 3D assembly. All 48 centres agreed within 0.002 mm on each axis. All 120 possible two-pin swaps within the eight groups were detected. These digital coordinates give no evidence of manufacturing tolerance or equal current sharing.
 

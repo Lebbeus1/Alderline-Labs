@@ -20,7 +20,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Optical pass-through simulated · Automatic restoration still on hold
+**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Contact overload and recovery simulated · Automatic restoration still on hold
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -48,6 +48,8 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **When to start reading traffic.** Waiting for two blocks of data let the simulated receiver fill all 750 output slots in a short test. A clock pause still caused data loss. In a separate shelf study, lower fan power brought input below 500 W but left the access card too hot in some cases. |
 | **28 Dec** | **Passing through a middle site.** We modelled a wavelength crossing two fibre spans without terminating at the middle site. Adding 10 dB of gain brought both directions within the assumed power limits. In a separate hub test, requiring just 0.01 dB of extra power reserve blocked restoration in all five configurations. |
 | **28 Dec** | **Keeping traffic in order.** After a 5.5 microsecond clock pause, a receiver with eight storage banks retained all 750 timing tags. Four banks retained 500. We still need to check the contents of the frames. |
+| **28 Dec** | **Following the last bytes.** On a 15 km route through an optical switch, the last eligible bytes arrived 75 microseconds after transmission stopped. Extending the observation let us distinguish traffic still in flight from traffic lost to a cut. |
+| **28 Dec** | **Testing a sudden load change.** One simulated contact briefly carried 1.623 A before settling below the 1.5 A limit. In a separate two-site test, an overload and reset blocked 200 MB of otherwise eligible traffic in each direction. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -151,7 +153,8 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 ## What we are testing next
 
-- **Two-site restart.** When we combine the power sequence with receiver timing, does traffic stay blocked until both ends are ready?
+- **Two-site restart.** Can we put both receivers and the power sequence on a shared clock and verify when the first frame arrives after reset?
+- **Q8 supply contacts.** The 48 contact positions align in the board and assembly drawings. How do contact height and the speed of a load change affect current sharing?
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?
 - **Client timing.** With eight banks, does every frame arrive intact and exactly once through repeated clock pauses?
 - **Access cooling.** How much does air pressure drop across the installed tray, and can the heat spreader fit once the packages are seated?
