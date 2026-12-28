@@ -337,6 +337,10 @@ The simulated outgoing monitor reported healthy signals in 162 nominal cases. In
 
 In a single-channel simulation with 5 km and 10 km legs, both directions passed at 10 dB of intermediate loss. At 10.5 dB none of the 36 gain settings passed in both directions. With the longer leg first and 10 dB gain, optical signal-to-noise ratio fell from 28.433 to 28.275 dB across that step, below the 28.4 dB requirement. A larger switching hub needs its own route budgets.
 
+## 28 December 2026 | AX2-30 | Shortening the approaches to a switch
+
+A single-channel simulation tested equal spans of 1 to 10 km on both sides of an intermediate switch. At 0.25 dB/km, 10.5 dB of intermediate loss allowed up to 8 km per side on the tested grid. At 12 dB, that fell to 2 km. At 14.5 dB no tested length passed. The study assumes amplification after the switch. Shorter spans alone cannot cover the full switching loss range.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
