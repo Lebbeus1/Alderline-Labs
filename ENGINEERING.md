@@ -245,6 +245,12 @@ We simulated channel 16 crossing a middle site without local termination. The tw
 
 The return path had less signal at the amplifier input. Its simulated optical signal-to-noise ratio cleared the target by only 0.55 dB, compared with 0.79 dB in the other direction. We checked 789 fault and recovery sequences. Losing amplification blocked the route. These were control and optical budget tests. No customer data passed through the model.
 
+## 28 December 2026 | AX2-30 | Cooling behind the tray
+
+The simulated tray covers 55.8 of the 790 square millimetres of intake openings. Assuming 40% of the remainder is free leaves 293.68 square millimetres for airflow. We checked 45 fan settings across 216 conditions with one transmission pair and a dual-uplink access card.
+
+The best setting ran the hypothetical 59 W fans at full speed. Input reached 496.66 W. All 72 cases passed at 25 degrees Celsius, 40 passed at 35 degrees and none passed at 40 degrees. At the hottest inlet, the assumed 4.3 W optic and 7 K/W thermal resistance alone put the case at 70.1 degrees, already above the 70 degree ceiling. Improving the thermal path is necessary even with more airflow.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
