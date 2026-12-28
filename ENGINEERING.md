@@ -54,6 +54,12 @@ We replayed P2157 against 12 loading cases and 120 individual additions, and P21
 
 The receiver checked two local records and an independent third record before accepting a restart. Reverting either the two local records or the third record alone blocked the restart. When all three reverted together from 256 to 255, the receiver accepted 256 a second time. Agreement between the three records cannot establish that they are current. The next check needs an independent way to detect that all three have gone backwards.
 
+### P2215 · How long can the receiver wait for a decision?
+
+The receiver holds a group of data until an external check says which bytes it can release. On the west standby path, a decision arriving two clock cycles after the last write missed the deadline with two memory banks. All six groups were withheld. With three banks, the same trial released 431,648 eligible bytes and withheld 127,216.
+
+At an assumed 500 MHz, the extra bank increased the initial wait from one to two microseconds. It gave the checker more time for each decision, but the checker still had to deliver a decision every 500 cycles. The next step is to test that rate with the checker connected. These counts include internal tags and cannot be used as client delivery totals.
+
 ### P2218 · Following traffic to 42 client outputs
 
 We replayed each direction separately across 24 simulated 1 Gb/s ports, twelve 10 Gb/s ports and six 100 Gb/s ports. Each replay covered six groups of frames. The checks tracked the destination, sequence and contents of each frame.
@@ -73,13 +79,19 @@ We opened one feed while the other stayed connected. The model used a 47 mF capa
 
 Both cases met the electrical reserve rule. The service counts assume optical gain stays within the modelled limits. Keep automatic restoration on hold until the optical response and return to normal load have been checked together.
 
+### P2224 · Inspecting one service in the application
+
+The application now connects each recorded output to a client port and a path. For service 38, the receiver withheld all 12,500 bytes in interval 62. In interval 63 the primary path delivered ten frames totalling 12,500 bytes. Both directions showed the same sequence.
+
+We checked 42 ports across six intervals in each direction. All 504 records matched. The viewer rejected four separate changes to the path, record identity, port and byte count. Changing a route in the application does not recalculate those recorded results.
+
 ### Open findings
 
 | Finding | Next test | Evidence needed to close it |
 | --- | --- | --- |
 | P2176 · Two of eight deliberately incomplete reset combinations exposed a marker from an earlier simulated service. | Repeat the reset sequence with a safeguard that waits for all parts of the receiver. | Reject stale data even when an identifier is reused, then demonstrate a clean restart. |
 | P2219 · The surviving feed met the reserve rule with selected services switched off. | Replay restoration with changing optical gain. | Track both voltage and received light levels throughout the change. |
-| Application integration · The route, hardware and service views are still separate prototypes. | Replay one documented fault from the service view through to recovery. | A second person can repeat the exercise and identify the same affected connections. |
+| P2224 · The service view shows a recorded run. | Repeat a fault after changing the route and regenerate the port records. | A second person can repeat the exercise and identify the same affected connections. |
 
 ## 28 December · AX2 module interfaces
 

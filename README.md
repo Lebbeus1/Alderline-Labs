@@ -14,7 +14,7 @@ Drag to rotate the chassis. Move the slider between **Assembled** and **Exploded
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · Traffic replayed at 42 client outputs · Integrated two-site test still open
+**Project status** · Simulation only · Recorded traffic available for inspection at 42 client outputs · Integrated two-site test still open
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -36,6 +36,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **27 Dec** | **Keeping traffic moving.** We simulated fan failures, hot restarts, shared duct outages and service transfers. We also checked whether engineers could reach and remove the cables. |
 | **28 Dec** | **From a link to a hub.** We modelled ten directions, traced faults to individual services and found a brief loss of optical margin that steady-state checks missed. |
 | **28 Dec** | **Checking what reached the customer.** We followed traffic to 42 simulated outputs and counted which frames arrived, which were withheld and which never played out when a clock stopped. A separate power study tracked the first milliseconds after a supply failed. |
+| **28 Dec** | **Tracing a single service.** The application now shows which path served each client in each recorded interval. We checked 504 records and confirmed that the viewer rejected four deliberately altered examples. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -142,7 +143,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 - **Receiver recovery.** How can the receiver tell that all three restart records have reverted to an earlier state?
 - **Client timing.** Can the output buffers survive a clock interruption without losing the last two groups of traffic?
 - **Power during a fault.** Can optical levels stay within limits while the hub sheds load and restores services after losing a supply?
-- **An investigation from start to finish.** We want someone to select an affected service in the application, trace it to the equipment, replay the fault and verify recovery using the same recorded test.
+- **From inspection to replay.** The application shows recorded results. Can we change a route, rerun the same fault and trace the new outcome to each affected port?
 
 ## Roadmap
 
