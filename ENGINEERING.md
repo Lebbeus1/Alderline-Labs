@@ -425,6 +425,12 @@ The proposed distribution design needs 535.218 W at the bus in the worst recorde
 
 Recounting 90 route examples gave 58 candidates, 31 holds and one rejection. The 0.4 dB through loss pushed four previously passing margin calculations below zero in the four-site, 40 km, 32-channel example. Keep that insertion blocked pending a revised optical budget. Candidate status alone does not admit traffic.
 
+## 2026-12-28 - 800G two-site pair review
+
+[Revision A](docs/manuals/AL-TD-P30.pdf) separates the historical traffic demonstration from the current Q8 receiver check. Assuming a common receiver reference plane, the direct 10 km path reaches -7.700 dBm and the CH16 express path reaches -8.350216 dBm. Both exceed the simulated -9 dBm upper limit. Neither qualifies for duplex service under this assumption. The actual reference planes remain unverified.
+
+We ran 30 input cases against an isolated copy of the optical model. At 30 dB OSNR and -2 dBm launch, the direct calculation permits 7 to 11 dB total loss. The stored 5.7 dB loss falls outside that range. Confirm reference planes and repeat the two-direction test with the current dependencies before crediting traffic. Mechanical fit, thermal limits and integrated service remain unresolved.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
