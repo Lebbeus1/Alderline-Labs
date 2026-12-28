@@ -66,6 +66,20 @@ The simulation used 32 module fixtures. Validator 1.0.1 checked eight single pos
 
 A card can still line up in the drawing and fail to connect. The board study and the chassis drawing disagree by 9 mm on the backplane position. The next test must reconcile the insertion stop with the electrical contact plane and verify withdrawal clearance. The two-site 800G demonstration remains open.
 
+## 28 December · Power, temperature and recovery
+
+### AX2-09 · Sharing current across six contacts
+
+The proposed resistance adjustment brought the highest simulated contact current from 1.540 A to 1.490 A at 3.210409 V. At 3.135 V, the same design still reached 1.526 A against a 1.5 A limit. The replay covered four lanes and four grid sizes per lane. Keep the fourth pair inhibited while the low-voltage case and heat penalty remain open.
+
+### AX2-12 and AX2-13 · Testing migration paths
+
+The A18 test board replay matched 394 symbols and 347 nets. Removing one track from a temporary board produced one unconnected item, as expected. The separate receive selector replay covered 17 cases and 714 service checks. With both inputs stale it withheld all 93,000 bytes in the test window. The next test must check how an independent observer detects incorrect permission to transmit.
+
+### AX2-18 · Detecting the first temperature crossing
+
+A sensor can cool briefly before heating again. Searching the raw readings as if they always increased could miss the first crossing. The revised model tracks the highest reading so far and checks the first crossing against a direct scan. Of 96 grouped trials, 27 still failed. The next study needs to test the sensor and shutdown delay together before allowing traffic.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
