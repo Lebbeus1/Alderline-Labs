@@ -131,6 +131,10 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-06** The simulated D1 duct record lists 9.7 mm nominal lid clearance and 9.5 mm worst case. Replacing the worst case with the nominal value triggered rejection. The check preserves three recorded interference cases. Fan socket alignment and seal compression remain untested.
 
+**AX2-03** The feed record correctly rejected a false direct fit and changes to both contact counts that left the total of 60 virtual matches unchanged. Direct fit still fails and installed compatibility remains open.
+
+**AX2-05** The fan interface simulation now rejects conflicting release text and a nonfinite current limit. Both faults passed the earlier check. The connector table remains a draft and physical mating remains unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
