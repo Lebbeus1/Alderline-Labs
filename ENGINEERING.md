@@ -251,6 +251,12 @@ The simulated tray covers 55.8 of the 790 square millimetres of intake openings.
 
 The best setting ran the hypothetical 59 W fans at full speed. Input reached 496.66 W. All 72 cases passed at 25 degrees Celsius, 40 passed at 35 degrees and none passed at 40 degrees. At the hottest inlet, the assumed 4.3 W optic and 7 K/W thermal resistance alone put the case at 70.1 degrees, already above the 70 degree ceiling. Improving the thermal path is necessary even with more airflow.
 
+## AX2-30 | Mixed clients and express connectivity
+
+A simulated 42-client mix totals 744 Gb/s per direction. Across six sample windows the reference ledger delivers 536,500 bytes and withholds 21,500 bytes each way. A separate eight-bank receiver model preserves 750 ordered timing tags through a 5.5 microsecond pause at the selected clock setting. Faster reads can still exhaust the buffer. Payload recovery remains open.
+
+The simulated hub connects each of ten directions to nine peers. This establishes 45 duplex connections in the wiring model. Simultaneous optical loading and safe restoration remain separate checks. No live traffic or service admission.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
