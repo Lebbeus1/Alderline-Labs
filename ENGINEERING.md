@@ -167,6 +167,10 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-28** The M8 source ledger kept the physical MPO lane mapping unresolved and rejected an invented source for it. This check covers the ledger only. The breakout still needs a selected drawing.
 
+**AX2-26** The two controller tables matched the expected 22 contact assignments. Removing both J2 connectors or swapping signals identically on both controllers triggered rejection. This verifies the table only.
+
+**AX2-27** Both directions of the simulated link followed the expected six segments, including one coil per direction. The test rejected a loopback, an incorrect endpoint, a missing reverse path and nonfinite input values. Physical routing remains unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
