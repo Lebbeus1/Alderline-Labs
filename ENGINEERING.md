@@ -201,7 +201,9 @@ The 17 board layouts each have a front and back copper drawing. Some layouts bel
 
 ### 2026-12-28 | AX2-12 A18 connector visibility
 
-Could we add extraction handles without hiding the port openings or labels? In a Blender simulation we added 20 handles, 20 groups of spring fingers and one cooling fin guard to each of two views of the A18 sled. Both the assembled and exploded scenes retained all 270 original objects and their transforms. A straight-on inspection of the assembled model showed the handles above the openings with the port numbers still visible.
+Could we add extraction handles without hiding the port openings or labels? The first simulation rejected all 20 handles on clearance and bend checks. All 20 spring groups also failed because the fingers were in the wrong length order.
+
+We used the model dimensions to reposition the handles and find clear space for the springs. The revised simulation added 20 handles, 20 groups of spring fingers and one cooling fin guard to each of two views of the A18 sled. Both the assembled and exploded scenes retained all 270 original objects and their transforms. A straight-on inspection of the assembled model showed the handles above the openings with the port numbers still visible.
 
 This checks visibility in a fixed pose. The next step is to check clearance as the handles rotate. The study does not establish physical fit or cooling performance.
 
