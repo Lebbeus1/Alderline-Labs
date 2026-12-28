@@ -149,6 +149,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-16** The 8, 16 and 32 channel filter graphs passed all 112 directional path checks. The test rejected a missing capacity, a swapped path and two internal routing faults that left both endpoints unchanged. Optical performance remains unverified.
 
+**AX2-17** Both rear panel simulations recorded a minimum of 10 duplex links removed from 45 to accommodate the fan. Removing those links interrupts both directions. Eight fault tests passed. The two-dimensional check leaves depth, cooling and service continuity unresolved.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
