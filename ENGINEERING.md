@@ -299,6 +299,10 @@ In a separate current simulation, all seven assumed inductance arrangements stay
 
 An extra simulated observation at the intermediate switch accounts for traffic that was still in flight when the original record ended. With the path clear, the final eligible bytes reach the far end 75 microseconds after transmission stops. A cut as the extra observation begins blocks 2.5 million bytes in one direction or 5 million in the other. The calculation preserves the earlier losses and counts a byte only once.
 
+## AX2-30 | Holding both directions through a reset
+
+In a simulated 30 ms record, 15 of the 30 intervals carried diagnostic data in each direction. A modeled contact overload blocked one of those intervals. A healthy reset held the next interval closed too. At 100 MB per interval this reduced the eligible count from 1.5 GB to 1.3 GB each way. The test counts the original losses separately and forwards no traffic.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
