@@ -143,6 +143,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-10** The Q8 power distribution ledger balanced across six simulated cases with four voltage taps per rail. The check rejected missing data and incorrect power and voltage sums. Electrical limits remain unverified.
 
+**AX2-14** All 57 simulated pin records passed the table checks. Assigning J2 pin 7 to a net with no internal endpoint triggered rejection. This checks the recorded connections only. Electrical behavior remains unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
