@@ -295,6 +295,10 @@ The simulated 10 km link generated 240 short test records. The audit detected a 
 
 In a separate current simulation, all seven assumed inductance arrangements stayed within the 1.5 A limit at a load rise time of 1 microsecond with a 3.34 V reference. At 3.27 V even the slowest tested rise of 10 microseconds exceeded the limit. These are simulation results only.
 
+## AX2-30 | Finishing the optical observation
+
+An extra simulated observation at the intermediate switch accounts for traffic that was still in flight when the original record ended. With the path clear, the final eligible bytes reach the far end 75 microseconds after transmission stops. A cut as the extra observation begins blocks 2.5 million bytes in one direction or 5 million in the other. The calculation preserves the earlier losses and counts a byte only once.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
