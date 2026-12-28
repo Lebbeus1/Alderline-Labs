@@ -321,6 +321,10 @@ Six contacts on each of eight simulated cages share a supply net. Checking the n
 
 On a simulated 16-channel path with 5.8 and 10 km spans, received signal power alone reached 7.991 dBm. Including noise added by the inline amplifier brought the total to 8.013 dBm, above the simulated 8 dBm limit. Reducing gain from 14.5 to 14 dB brought the total to 7.513 dBm. This stress test assumes flat gain and noise figure across 1530 to 1565 nm. It excludes upstream broadband noise and receiver filtering.
 
+## 28 December 2026 | AX2-30 | A fixed gain as channel count increases
+
+The simulated express path used 5 km and 10 km legs in both orders. We tested 27 successive loads and three fibre loss values for each order. Five of 36 net amplifier settings passed all 162 cases. At 10 dB gain the smallest margin was 0.397 dB, limited by channel 32 signal-to-noise ratio at full load. That small reserve applies only to the tested loading sequence and idealised amplifier response.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
