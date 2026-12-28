@@ -1,0 +1,143 @@
+# Alderline
+
+**Optical network engineering in simulation**
+
+![Alderline AX2 chassis with transport cards fitted across the front panel](images/ax2.png)
+
+*AX2 chassis design study · 3D render*
+
+Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
+
+**Project status** · Active development · Simulation only
+
+[Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
+
+The sites, routes, equipment designs and customer services are synthetic. That gives us the freedom to change a board, reroute a wavelength or take a whole site out of service and repeat the experiment under the same conditions.
+
+Alderline is a living engineering project. Some parts run today as interactive exercises. Others exist as circuit designs, simulations or proposals that still need to be brought together.
+
+## Engineering timeline
+
+The first recorded version of Alderline helped an engineer plan a connection. Following that connection into the rack raised a harder question. Could the equipment carry it, keep it running during a change and recover when something failed?
+
+| 2026 | What changed |
+| --- | --- |
+| **7–10 Nov** | **The first recorded network.** We drew circuits, traced connections through racks and linked wavelength availability to the physical filters in the model. |
+| **11 Dec** | **A service from request to revision.** We took a 10 Gb/s connection through reservation, simulated approval, issue and amendment. The application retained revision 6 for review. |
+| **22 Dec** | **Reconstructing the cabling.** We separated recorded connections from the leads we could draw. Conflicting panel references now stop a trace instead of silently sending it to the wrong port. |
+| **23–24 Dec** | **Inside the equipment.** The first hardware checkpoint captured the P800 board work and AX2, Q8 and A18 designs. We tested power monitoring, cooling failures, optical loss and whether saved experiments reopened correctly. |
+| **26 Dec** | **Through an intermediate site.** The R2 model let one direction of a service end locally while the return wavelength continued through the site. |
+| **27 Dec** | **Keeping traffic moving.** We simulated fan failures, hot restarts, shared duct outages and service transfers. We also checked whether engineers could reach and remove the cables. |
+| **28 Dec** | **From a link to a hub.** We modelled ten directions, traced faults to individual services and found a brief loss of optical margin that steady-state checks missed. |
+
+[Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
+
+## Start with one connection
+
+Imagine a customer connecting two buildings over **100 km of fibre**. The route in our simulation has three sections of 10, 30 and 60 km. At the first building, a patch lead connects the customer's equipment to an Alderline card. The card prepares the data for transmission on a particular colour of light, known as a wavelength. Several wavelengths can share a fibre, each carrying its own traffic.
+
+At the far end, the equipment separates the wavelength and delivers the data. The return journey has its own transmitter, fibre path and receiver. Seeing light at one end tells you only half the story.
+
+What happens when more customers join? In our 100 km study, the model allowed all **28 candidate wavelengths** when each new service waited for optical levels to settle. When we required the new receiver to stay within limits from the instant of activation, the model rejected the second wavelength. The route was identical. The rule for starting traffic changed the result.
+
+Now imagine an intermediate site along the route. Some customers need a connection there. Others simply need their wavelength to pass through. That distinction shapes the equipment we design, the ports we reserve and the power we expect the site to use.
+
+## Product range
+
+These are designs for a simulated family of optical transport equipment. Each has a distinct job in delivering a service.
+
+| Design | What it does |
+| --- | --- |
+| **AX2 chassis** | The rack-mounted home for the cards. The design targets two rack units and eight card positions. It supplies power, cooling and supervision. The choice of cards determines what the site can do. |
+| **P800 transport pair** | The basic 800 Gb/s building block. It links a customer-facing optical module to a network-facing module through high-speed electronics. We can study one pair before putting several on a card. |
+| **Q8 transport card** | Groups four independent pairs on one card. The design explores carrying a single 800 Gb/s connection or a compatible group of 100 Gb/s connections on each pair. |
+| **A18 aggregation card** | Brings together up to 18 lower-speed 1 and 10 Gb/s Ethernet connections and hands their traffic to the transport equipment over 100 Gb/s links. It gives existing services a route onto a higher-capacity network. |
+| **R2 optical routing proposal** | Lets selected wavelengths pass through an intermediate site as light while others start or finish there. Through traffic can avoid a local conversion to electronics and back. The design still needs to be integrated with the chassis model. |
+| **Optical line system** | Combines and separates wavelengths, amplifies light along longer routes and controls which wavelengths travel in each direction. Studies cover passive filters, optical switches, amplifiers and monitoring. |
+
+### Two cards, two different jobs
+
+| Q8 transport card | A18 aggregation card |
+| :---: | :---: |
+| ![Q8 render showing four pairs of optical module cages and the electronics behind them](images/q8.png) | ![A18 render showing its access ports and central switching electronics](images/a18.png) |
+| Four independent paths between customer and line optics | Eighteen lower-speed connections feeding higher-speed links |
+
+These 3D studies show the space available for connectors, electronics and cooling. The electrical layout is developed and checked separately.
+
+One proposed configuration shows why the range matters. Each of two A18 cards collects twelve 1 Gb/s and six 10 Gb/s connections. That's 72 Gb/s per card. Add six direct 100 Gb/s connections and **42 customer services share one transport pair, carrying 744 Gb/s in total**. It's an efficient use of capacity. It also means a failure of that pair could affect all 42 services. That gives us a specific protection problem to solve.
+
+## Inside the hardware
+
+![P800 D109 PCB study showing the discharge circuit and two monitoring sections](images/pcb.png)
+
+*P800 D109 · An early printed circuit board (PCB) layout for a captive load test. This is a test circuit, separate from the full transport card.*
+
+We draw circuit schematics, lay out PCBs and model how the electronics behave. We use real component references where available and record assumptions where information is missing. We check whether the connections in a schematic agree with the copper paths on the board and the circuit used in a simulation. We also test digital logic to see whether it handles traffic correctly and finishes its work in time.
+
+<details>
+<summary>Inspect two high-speed signal paths on the P800 board</summary>
+
+![P800 internal routing study comparing the paths taken by lanes seven and eight](images/lanes.png)
+
+The bends and distances in each route matter because the signals must arrive within a narrow timing window.
+
+</details>
+
+### Power and cooling
+
+Two different kinds of power matter here.
+
+- **Electrical power** determines how much energy the equipment draws and how much heat the chassis must remove. Fitting another card into an empty slot raises questions about the power supply, airflow and what happens if a fan fails.
+- **Optical power** determines how much light reaches a receiver. Fibre, connectors and filters reduce signal levels. Amplifiers raise them and introduce noise. We need to know whether the signal stays clear enough to use and whether the receiver gets too little light or too much.
+
+![AX2 chassis with one card partially withdrawn to show the space needed for servicing](images/service.png)
+
+*AX2 service access study · 3D render*
+
+The physical design matters too. Can an engineer reach the connector, route the fibre without bending it too tightly and remove a card without disturbing its neighbours? Rack drawings and 3D models help us investigate those questions alongside the electrical and optical work.
+
+## The optical network
+
+![AX2 chassis with the R2 optical routing design and its east and west fibre connections](images/r2.png)
+
+*R2 design study · A site with two directions can pass a wavelength straight through or connect it to local equipment.*
+
+How does that idea scale to a busy junction? In the hub simulation below, follow the green lines from the highlighted incoming direction. Each carries a different wavelength to one of nine other directions. Two additional wavelengths finish at the hub.
+
+![Ten-direction network diagram with nine onward routes and a table assigning a frequency and ports to each destination](images/hub.png)
+
+*P2118 · Screenshot of the simulated optical hub. This is a network routing study, separate from the two-direction R2 design.*
+
+## Testing a network change
+
+In study **P2157** we started with a single wavelength crossing three 20 km fibre spans. We then switched on 30 more wavelengths together. The original setup passed its power checks. Once the amplifiers settled, the fully loaded setup passed too.
+
+**During the change, the original wavelength fell outside its receiver's permitted power range for 3.5 milliseconds.** Checking only the starting and finishing conditions would have missed it.
+
+That finding led to a follow-up study of adding wavelengths one at a time and checking the impact on existing services before allowing each change. It's an example of how a test can change the way we plan to operate the network.
+
+## How we build with AI
+
+AI has been part of Alderline since the first day. We started without an existing Alderline product catalogue or an installed network to copy. We use AI to turn engineering questions into design options, write simulation code, generate test cases, review results and build the tools that make the network visible.
+
+The important part is how we check that work. We keep the assumptions, inputs and failed cases alongside the results so we can repeat a study after a design changes. When a check wrongly accepts a design, we keep that example and use it to test the check itself. People set the direction, challenge the assumptions and decide what the evidence supports.
+
+## What we are testing next
+
+- **Receiver recovery.** Can we prevent old data from reappearing when parts of a receiver restart at different times?
+- **Power during a fault.** How does the hub behave in the first milliseconds after losing a supply? The steady-state calculation only tells us where it settles.
+- **An investigation from start to finish.** We want someone to select an affected service in the application, trace it to the equipment, replay the fault and verify recovery using the same recorded test.
+
+## Roadmap
+
+The goal is a working optical engineering lab in an **interactive application**. An engineer or learner should be able to start with an empty rack, install cards, patch fibres, provision a service and watch its path through the network. Then they should be able to break something, diagnose the fault, restore service and see what traffic was affected.
+
+| Stage | What we want to demonstrate |
+| --- | --- |
+| 1 · Connect two sites | Follow one 800 Gb/s service from transmitter to receiver and account for lost traffic during a fault. |
+| 2 · Grow the site | Add mixed-speed services while checking port availability, electrical load and cooling. |
+| 3 · Extend the optical line | Route wavelengths through intermediate sites and check signal levels and noise as the network changes. |
+| 4 · Protect services | Break a route in a ring or mesh and establish which services can use the remaining capacity. |
+| 5 · Integrate the application | Let someone build, operate, diagnose and restore the network in one repeatable exercise. |
+
+Today, circuit studies, optical simulations, route-building exercises and service-planning tools cover parts of that journey. Connecting them into one reproducible experience is ongoing work. The figures here describe design targets and simulated results. No physical Alderline hardware has been qualified, and the software does not control a live network.

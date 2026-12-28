@@ -1,0 +1,72 @@
+# Alderline engineering log
+
+[Back to Alderline](README.md) · Recorded through 28 December 2026
+
+This log brings together work on the network, electronics, optics and application. The study numbers identify individual experiments, including experiments that failed. They are neither release numbers nor a measure of completion. All results below come from software or simulation.
+
+## November 2026 · Making a connection traceable
+
+**7 November · First recorded import.** We started with synthetic sites, equipment and customer services. Circuit drawings showed where a wavelength travelled. Rack elevations and panel positions let us ask which physical connector the drawing represented.
+
+**8–10 November · Capacity.** We reconciled the channel list with the filters installed in the model and checked which channels could be reserved. A wavelength appearing in a plan was only the first step towards establishing that a service could use it.
+
+## December 2026 · Following a service through the network
+
+**11 December · A48 service walkthrough.** We followed one 10 Gb/s service from Alder Quay to Rivermere. We held resources, simulated approval and issue, amended the design and retained revision 6. All 38 focused checks on workflow state and status messages passed. That result covers the software scenario. Human acceptance remained open.
+
+**22 December · Recorded cabling.** A patch could disappear from the rack view when its endpoints lacked drawing coordinates. We kept the recorded endpoints visible and read-only in that case. Where a record and its endpoint disagree about the panel, the trace stops for review.
+
+## 23–24 December · From circuit board to service
+
+| Study | What we tried | What we learned |
+| --- | --- | --- |
+| P201–P205 | Connected six current monitors to the controller and simulated lost clocks, bypassed sensors and overloaded contacts. | Two readings can agree and still miss a fault if current bypasses the element they share. |
+| P206 | Requested shutdown during a change in load. | Current at a contact could still rise after the request. We need to check the peak during shutdown as well as the final value. |
+| P240–P243 | Connected rack power, cooling and fibre paths to the two directions of a service. | We could follow a fault into the traffic model, record lost frames and reopen saved fault and energy states. |
+| P249 and P278 | Added a 32-channel passive filter model and tracked energy through interruptions and recovery. | We could account for energy per delivered bit, including periods when equipment drew power while traffic was held. |
+| P322 | Saved and reopened historical experiments offline. | All 24 round trips passed for the tested set. |
+
+## 26–27 December · Routing and recovery
+
+**26 December · P361.** We sent a 193.400 THz wavelength through a middle site in both directions. Diverting the west input to a local port stopped the outward path at the middle site. The return path continued. Blocking the east input stopped both directions. Restoring through routing released the local reservations. We still had to check received power after changing the routing loss.
+
+**27 December · P1268–P1390.** We combined faults that had previously been studied separately. The scenarios included a surviving fan slowing down, equipment restarting while hot, routes sharing a damaged duct and a second interruption during recovery. We also checked cable travel and clearance. A route can look independent on a diagram while sharing the same physical duct.
+
+## 28 December · Scaling up and finding limits
+
+### Optical loading
+
+| Study and conditions | Recorded result | Consequence |
+| --- | --- | --- |
+| P2157 · Three 20 km spans, one existing wavelength, 30 added together | Both settled states passed. The original receiver fell outside its power window for **3.50 ms**. | Check the entire switching interval before admitting traffic. |
+| P2160 · 10 + 30 + 60 km, response sensitivity 0.12 dB/dB | All 28 candidates could be added in order if new traffic waited for settling. Requiring continuous reception from activation blocked the second addition. | Declare when a new service must start carrying traffic. This result is specific to the tested order and assumptions. |
+| P2160 · 50 + 50 + 51 km | All 31 fit at steady state. Adding the second wavelength put the first outside limits for **1.95 ms on the return path only**. Reversing the route reversed the affected direction. | Check both directions independently. |
+
+We replayed P2157 against 12 loading cases and 120 individual additions, and P2160 against 14 two-way studies. Both matched the recorded results, including the rejected configurations. Optical power outside a receiver window does not by itself establish the number of packets lost.
+
+### Hub, power and service impact
+
+- **P2118** modelled an incoming direction with nine onward choices and two local terminations. This modular hub is a separate design from the compact R2.
+- **P2177** checked 32 electrical operating points. With one 48 V feed, 20% reserve and 167 service pairs, the circuit passed at 32 milliohms of loop resistance and failed at 33. At 50 milliohms, removing one more pair brought the model back within its power allowance. The experiment says nothing about how quickly the supply can respond.
+- **P2178** connected the operating conditions to an offline service view. An engineer can select a direction, isolate affected paths and follow the same service when normal conditions return.
+
+### Open findings
+
+| Finding | Next test | Evidence needed to close it |
+| --- | --- | --- |
+| P2176 · Two of eight deliberately incomplete reset combinations exposed a marker from an earlier simulated service. | Repeat the reset sequence with a safeguard that waits for all parts of the receiver. | Reject stale data even when an identifier is reused, then demonstrate a clean restart. |
+| P2177 · The remaining feed has little spare power in some configurations. | Simulate the transition as one feed drops out. | Record the lowest voltage, peak current and affected services over time. |
+| Application integration · The route, hardware and service views are still separate prototypes. | Replay one documented fault from the service view through to recovery. | A second person can repeat the exercise and identify the same affected connections. |
+
+## Keeping the record current
+
+When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
+
+| Field | What to record |
+| --- | --- |
+| Date and study ID | Identify the experiment and any earlier result it revisits. |
+| Question and setup | Specify the equipment, route, assumptions and fault introduced. |
+| Evidence | Give the observed result, units and test coverage. Distinguish a proposal, a simulation and a reproduced result. |
+| Decision and next check | Explain what changed, what remains open and how to verify it. |
+
+Use standalone Alderline descriptions and synthetic examples. Keep raw conversations, private comparisons and unrelated project material outside this repository.
