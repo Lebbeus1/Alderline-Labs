@@ -239,6 +239,12 @@ A separate simulation tested when to start reading six blocks of buffered data. 
 
 In a separate test with an 8.0008 ns output period and a 5.5 microsecond clock pause, both startup rules filled only 500 of 750 slots. The buffer overflowed and later ran out of data. The next test needs to track individual frames across the pause. Counting valid slots alone cannot show whether every frame arrived intact.
 
+## 28 December 2026 | AX2-30 | Passing a wavelength through a middle site
+
+We simulated channel 16 crossing a middle site without local termination. The two fibre spans were 5 km and 10 km. Including the switch, patch leads and monitoring taps, received power fell 5.35 dB below the assumed minimum. Adding 10 dB of gain after the switch brought both directions within the power limits.
+
+The return path had less signal at the amplifier input. Its simulated optical signal-to-noise ratio cleared the target by only 0.55 dB, compared with 0.79 dB in the other direction. We checked 789 fault and recovery sequences. Losing amplification blocked the route. These were control and optical budget tests. No customer data passed through the model.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
