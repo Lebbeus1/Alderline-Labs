@@ -2,7 +2,7 @@
 
 [Engineering log](ENGINEERING.md)
 
-The latest replay checked one declared file from each of **16 module packages**. All 16 files matched the fingerprints recorded when each file was selected. The checker rejected 16 missing paths and 16 deliberately incorrect expected fingerprints.
+The latest replay checked one declared file from each of **26 module packages**. All 26 files matched the fingerprints recorded when each file was selected. The checker rejected 26 missing paths and 26 deliberately incorrect expected fingerprints.
 
 The negative tests leave the original files untouched. These checks detect changes to the selected inputs. They cannot establish that the original files were correct, that all dependencies are available or that any assembly is ready for service.
 
