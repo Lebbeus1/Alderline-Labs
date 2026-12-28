@@ -213,6 +213,12 @@ The draft 10 km link forwarded its configured 800 Gb/s in each direction during 
 
 The first line port still exceeds the 1.5 A contact limit in a separate 3.135 V simulation. Two 10 km spans plus an 8 dB express stage would also need at least 13 dB of optical budget, exceeding the assumed 11 dB available before terminal and patch losses. Integrated throughput remains zero. The next test will tie power faults to traffic inhibition and recovery.
 
+### 2026-12-28 | AX2-30 power and recovery simulation
+
+A fault at either endpoint now inhibits both directions in the isolated service replay. A wrong patch interrupted recovery in one test. The model originally combined two healthy samples across that outage and resumed a millisecond early. It now requires two consecutive healthy samples after restoration and reset. The independent replay covered 120 fault placements and 56 recovery sequences.
+
+In a separate power simulation, all five cases with a 3.27 V reference cleared the 3.135 V line floor, yet the estimated worst contact current exceeded 1.5 A. Voltage alone cannot establish readiness. The next check is to combine receiver timing and power sequencing. Integrated throughput remains zero.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
