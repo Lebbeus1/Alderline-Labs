@@ -231,6 +231,14 @@ Could a lower fan rating bring a mixed shelf under 500 W? With one transmission 
 
 These estimates assume a 540.8 square millimetre access opening and a scaled fan curve. The next check uses the smaller opening behind the access tray. No operating approval follows from this test.
 
+## 28 December 2026 | AX2-30 | Receiver startup and clock pauses
+
+Two earlier P2221 receiver trials each recorded a conversion delay of 30 clock edges and a peak queue of 3,010 bytes. The timing checks rejected 595 altered records, including swapped output identities and incorrect arrival times. Those clock edges still need to be matched to the 30 ms service replay.
+
+A separate simulation tested when to start reading six blocks of buffered data. With an output every 7.6 ns, waiting for two complete blocks instead of one delayed the first output from 1.034 to 2.037 microseconds. That extra wait raised the number of valid output slots from 125 to 750. An independent calculation checked 308 timing cases.
+
+In a separate test with an 8.0008 ns output period and a 5.5 microsecond clock pause, both startup rules filled only 500 of 750 slots. The buffer overflowed and later ran out of data. The next test needs to track individual frames across the pause. Counting valid slots alone cannot show whether every frame arrived intact.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
