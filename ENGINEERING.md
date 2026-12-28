@@ -289,6 +289,12 @@ The simulated 800G link sends traffic through an intermediate optical switch. Th
 
 In a six-contact simulation, one contact settled at 1.480 A but briefly reached 1.623 A when the load rose over 100 nanoseconds. Extending the rise to 10 microseconds reduced the peak to 1.481 A, below the 1.5 A screening limit. Both cases used the same final load and assumed unequal branch inductances. The actual inductances and load waveform remain unknown.
 
+## AX2-30 | Direct-link samples and current sensitivity
+
+The simulated 10 km link generated 240 short test records. The audit detected a deliberately corrupted byte in each record when tested individually. These samples check timing and data consistency. They do not demonstrate sustained throughput.
+
+In a separate current simulation, all seven assumed inductance arrangements stayed within the 1.5 A limit at a load rise time of 1 microsecond with a 3.34 V reference. At 3.27 V even the slowest tested rise of 10 microseconds exceeded the limit. These are simulation results only.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
