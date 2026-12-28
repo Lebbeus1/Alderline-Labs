@@ -261,6 +261,12 @@ The simulated hub connects each of ten directions to nine peers. This establishe
 
 A proposed thermal redesign passed all 216 simulated conditions with 70% of the projected intake area, including a raised tray and 5% less useful flow. Blender sampling showed that internal obstructions reduce straight paths behind the intake. Using those paths as a rough area estimate reduced the stressed pass count to 212. The result depends on how air moves around the obstructions. Pressure losses and mechanical fit remain unresolved.
 
+## AX2-30 | Receiver pauses and optical restoration
+
+In a simulated 42-client replay a 5.5 microsecond pause left two of six data banks incomplete with four banks of storage. Eight banks preserved all 750 timing tags in the same finite test. The two incomplete banks accounted for 186,000 additional withheld bytes in the affected direction.
+
+A separate switching study found that three route profiles could restore four removed bindings only with restored power, synchronized addition and zero extra aggregate power reserve. Requiring 0.01 dB of reserve blocked restoration in all five profiles tested. Automatic restoration remains withheld.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
