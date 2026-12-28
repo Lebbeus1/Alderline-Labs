@@ -359,6 +359,10 @@ We checked the intermediate switch and both endpoints on the 5 km and 10 km rout
 
 We then checked 396 combinations of access faults and route availability for 42 clients at 1, 10 and 100 Gb/s. Each direction started with 558,000 bytes, including 21,500 already withheld. We deducted new access losses before checking the remaining bytes against the route timing. This avoids counting the same loss twice. A two-way connection requires both directions to pass. Switch delay and clock alignment remain open.
 
+## 28 December 2026 | AX2-30 | Replaying a fibre interruption
+
+In the simulated 800G pair, a one-way cut at the intermediate site blocked the affected capture while the reverse window remained eligible. Repatching alone did not restore duplex eligibility. After reset and a second healthy observation, all 42 client identities had at least one eligible bank in both directions. No client traffic terminated at the intermediate site. The finite replay does not establish continuous transmission.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
