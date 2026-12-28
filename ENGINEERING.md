@@ -58,6 +58,14 @@ We replayed P2157 against 12 loading cases and 120 individual additions, and P21
 | P2177 · The remaining feed has little spare power in some configurations. | Simulate the transition as one feed drops out. | Record the lowest voltage, peak current and affected services over time. |
 | Application integration · The route, hardware and service views are still separate prototypes. | Replay one documented fault from the service view through to recovery. | A second person can repeat the exercise and identify the same affected connections. |
 
+## 28 December · AX2 module interfaces
+
+Can independently designed assemblies use the same slot positions and connector references? Study AX2-00 defines a common coordinate system for the chassis, transport cards, optical equipment and test assemblies.
+
+The simulation used 32 module fixtures. Validator 1.0.1 checked eight single positions, six double positions and 14 mating pairs. It rejected 27 deliberately invalid cases. A separate check matched all 60 recorded file hashes for the interface release.
+
+A card can still line up in the drawing and fail to connect. The board study and the chassis drawing disagree by 9 mm on the backplane position. The next test must reconcile the insertion stop with the electrical contact plane and verify withdrawal clearance. The two-site 800G demonstration remains open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
