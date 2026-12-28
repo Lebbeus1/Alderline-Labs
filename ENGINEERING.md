@@ -50,12 +50,35 @@ We replayed P2157 against 12 loading cases and 120 individual additions, and P21
 - **P2177** checked 32 electrical operating points. With one 48 V feed, 20% reserve and 167 service pairs, the circuit passed at 32 milliohms of loop resistance and failed at 33. At 50 milliohms, removing one more pair brought the model back within its power allowance. The experiment says nothing about how quickly the supply can respond.
 - **P2178** connected the operating conditions to an offline service view. An engineer can select a direction, isolate affected paths and follow the same service when normal conditions return.
 
+### P2182 · Restarting with old records
+
+The receiver checked two local records and an independent third record before accepting a restart. Reverting either the two local records or the third record alone blocked the restart. When all three reverted together from 256 to 255, the receiver accepted 256 a second time. Agreement between the three records cannot establish that they are current. The next check needs an independent way to detect that all three have gone backwards.
+
+### P2218 · Following traffic to 42 client outputs
+
+We replayed each direction separately across 24 simulated 1 Gb/s ports, twelve 10 Gb/s ports and six 100 Gb/s ports. Each replay covered six groups of frames. The checks tracked the destination, sequence and contents of each frame.
+
+At both 8 ns and 8.0008 ns per output tick, **548 of 576 frames reached the outputs in each direction**. The per-port records for the slower clock account for 536,500 bytes delivered and 21,500 withheld in each direction.
+
+A 5.5 microsecond pause in the output clock filled the buffer. Four groups drained after the pause, but the remaining two never played out. That left another 186,000 bytes undelivered in each direction. The first observation window ended partway through a read. Extending it exposed both the overflow and the later empty read. Future tests need to follow the queue until it drains and account for unplayed traffic separately from deliberately withheld traffic.
+
+### P2219 · Losing one power feed without warning
+
+We opened one feed while the other stayed connected. The model used a 47 mF capacitor bank with 10 milliohms of internal resistance and a 56.25 A source limit. We required 120% of the surviving feed’s instantaneous input power to stay within 2,700 W throughout the transition.
+
+| Feed loop resistance | Local services switched off | Minimum bus voltage | Peak source current | Service pairs still eligible |
+| --- | --- | --- | --- | --- |
+| 30 milliohms | 3 | 46.598 V | 46.74 A | 159 |
+| 50 milliohms | 4 | 45.696 V | 46.07 A | 158 |
+
+Both cases met the electrical reserve rule. The service counts assume optical gain stays within the modelled limits. Keep automatic restoration on hold until the optical response and return to normal load have been checked together.
+
 ### Open findings
 
 | Finding | Next test | Evidence needed to close it |
 | --- | --- | --- |
 | P2176 · Two of eight deliberately incomplete reset combinations exposed a marker from an earlier simulated service. | Repeat the reset sequence with a safeguard that waits for all parts of the receiver. | Reject stale data even when an identifier is reused, then demonstrate a clean restart. |
-| P2177 · The remaining feed has little spare power in some configurations. | Simulate the transition as one feed drops out. | Record the lowest voltage, peak current and affected services over time. |
+| P2219 · The surviving feed met the reserve rule with selected services switched off. | Replay restoration with changing optical gain. | Track both voltage and received light levels throughout the change. |
 | Application integration · The route, hardware and service views are still separate prototypes. | Replay one documented fault from the service view through to recovery. | A second person can repeat the exercise and identify the same affected connections. |
 
 ## 28 December · AX2 module interfaces
