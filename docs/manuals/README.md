@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | [AX2 transport shelf](AL-TD-AX2.pdf) | A · 10 pages | Front elevation, mounting slots, rack gauge, cabinet clearances, population rules, contact datums and rear carrier |
 | [AX2 frame mechanical supplement](AL-TD-AX2-M1.pdf) | B · 18 pages | Front and plan views, bay tolerances, guide stops, tray travel and interference checks |
+| [Redundant supply cartridges](AL-TD-F03.pdf) | A · 24 pages | A/B power paths, terminal and board views, proposed 30-contact inserts, fault response and distribution losses |
 | [Q8 transport sled](AL-TD-Q8.pdf) | A · 14 pages | Eight-lane pin map, PCB layout, power tree, admission limits, cooling profiles and fault recovery |
 | [A18 aggregation sled](AL-TD-A18.pdf) | A · 31 pages | 1G and 10G client migration, two 100G trunks, port assignments, board layouts, queue limits and cooling |
 | [External passive banks](AL-TD-PB15.pdf) | A · 20 pages | F8, F16 and F32 channel maps, expansion paths, patch polarity, spectral limits and link budgets |

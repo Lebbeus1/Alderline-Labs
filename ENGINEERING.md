@@ -413,6 +413,12 @@ The [passive bank study](docs/manuals/AL-TD-PB15.pdf) assigns 32 channels to a s
 
 We independently recalculated all 240 directed paths. With a launch of -4 dBm, 2 dB in local leads and 7 dB across the 30 km span, the signal reaches the -13 dBm receiver minimum before accounting for either filter. Every passive case falls short by 5.00 to 11.10 dB. The 32 channels at 800 Gb/s give a nominal allocation of 25.6 Tb/s per direction. Check gain placement, noise and receiver limits before admitting traffic.
 
+## 2026-12-28 - F03 redundant supply cartridges
+
+[Revision A](docs/manuals/AL-TD-F03.pdf) distinguishes the shared 500 W bus limit from useful load power. At a simulated 40.5 V input magnitude and 20 milliohm loop resistance, a single feed delivering 500 W to the bus draws 12.422 A and dissipates 3.086 W in the loop. The second feed provides redundancy.
+
+The proposed distribution design needs 535.218 W at the bus in the worst recorded case to deliver 500 W after wiring and conversion. That exceeds the cap by 35.218 W. We checked all 60 proposed contact positions and repeated 57 calculation and record checks. The inserts remain uninstalled in the model. Resolve the replay discrepancy and test branch protection and thermal limits before raising the load.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
