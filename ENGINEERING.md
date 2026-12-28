@@ -419,6 +419,12 @@ We independently recalculated all 240 directed paths. With a launch of -4 dBm, 2
 
 The proposed distribution design needs 535.218 W at the bus in the worst recorded case to deliver 500 W after wiring and conversion. That exceeds the cap by 35.218 W. We checked all 60 proposed contact positions and repeated 57 calculation and record checks. The inserts remain uninstalled in the model. Resolve the replay discrepancy and test branch protection and thermal limits before raising the load.
 
+## 2026-12-28 - Optical channel monitor
+
+[Revision A](docs/manuals/AL-TD-OCM.pdf) documents the simulated two-input monitor. We checked the 31 readable grid centres, the weak and overload thresholds and the 500 ms freshness limit. The lowest grid position remains an edge case without a usable reading. At nominal calibration, a detector reading of -31.86 dBm flags a weak channel while -31.84 dBm rounds to an acceptable -10.0 dBm for a centred, expected tone.
+
+Recounting 90 route examples gave 58 candidates, 31 holds and one rejection. The 0.4 dB through loss pushed four previously passing margin calculations below zero in the four-site, 40 km, 32-channel example. Keep that insertion blocked pending a revised optical budget. Candidate status alone does not admit traffic.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

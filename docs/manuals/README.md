@@ -12,6 +12,7 @@
 | [External passive banks](AL-TD-PB15.pdf) | A · 20 pages | F8, F16 and F32 channel maps, expansion paths, patch polarity, spectral limits and link budgets |
 | [R2 optical switch](AL-TD-R2.pdf) | A · 27 pages | Two-direction express paths, local add/drop, channel plans, protection, thermal limits and shelf conflicts |
 | [Optical switching hub](AL-TD-H21.pdf) | A · 14 pages | Nine peers per direction, wavelength assignment, patch lengths, line and local paths, power, thermal limits and restoration |
+| [Optical channel monitor](AL-TD-OCM.pdf) | A · 30 pages | Dual tap paths, detector response, channel alarms, calibration, tray layout, stale readings and route admission |
 | [Optical supervisory channel](AL-TD-OSC.pdf) | A · 31 pages | Passive cassette, 1510 nm path, receiver filtering, power budget, fault response and recovery |
 
 ### Reading a result
