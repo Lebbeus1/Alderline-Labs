@@ -96,6 +96,10 @@ AX2-18 replayed a temperature trace with six dips. Treating the trace as sorted 
 
 AX2-30 still withheld approval when the card revision alone was corrected. AX2-31 propagated a stale input through two dependent assemblies. Neither exercise admitted a service.
 
+## 28 December · Backplane contacts
+
+**AX2-02** The simulated backplane table passed consistency checks for 350 contacts across 26 connectors. Moving one pin onto another pin's coordinates triggered the expected rejection. Assembly order and mechanical clearance still need separate geometry checks.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
