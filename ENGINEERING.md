@@ -325,6 +325,10 @@ On a simulated 16-channel path with 5.8 and 10 km spans, received signal power a
 
 The simulated express path used 5 km and 10 km legs in both orders. We tested 27 successive loads and three fibre loss values for each order. Five of 36 net amplifier settings passed all 162 cases. At 10 dB gain the smallest margin was 0.397 dB, limited by channel 32 signal-to-noise ratio at full load. That small reserve applies only to the tested loading sequence and idealised amplifier response.
 
+## 28 December 2026 | AX2-30 | Amplifier placement at the express switch
+
+Putting the amplifier after the intermediate switch passed all 162 simulated load and span cases. Moving it before the switch improved signal-to-noise ratio but raised amplifier output by 8 dB. Only 13 cases stayed within the modeled limits. The study used fixed 10 dB gain and an assumed 8 dB switch loss. Actual switch input limits remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
