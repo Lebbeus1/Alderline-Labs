@@ -127,6 +127,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-29** The E24 simulation rejected a false closure while dependencies 00 and 11 remained open. This checks the dependency record only. Trunk capacity and cooling remain unverified.
 
+**AX2-04** The simulated supervisor interface lists ten J3 contacts, including a 3.3 V heartbeat output and input. Removing the input triggered rejection. This static check leaves failover and interlock timing open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
