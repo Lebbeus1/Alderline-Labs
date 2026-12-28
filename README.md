@@ -20,7 +20,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Contact overload and recovery simulated · Automatic restoration still on hold
+**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Ten-direction hub mapped · Simultaneous operation still unverified
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -50,6 +50,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Keeping traffic in order.** After a 5.5 microsecond clock pause, a receiver with eight storage banks retained all 750 timing tags. Four banks retained 500. We still need to check the contents of the frames. |
 | **28 Dec** | **Following the last bytes.** On a 15 km route through an optical switch, the last eligible bytes arrived 75 microseconds after transmission stopped. Extending the observation let us distinguish traffic still in flight from traffic lost to a cut. |
 | **28 Dec** | **Testing a sudden load change.** One simulated contact briefly carried 1.623 A before settling below the 1.5 A limit. In a separate two-site test, an overload and reset blocked 200 MB of otherwise eligible traffic in each direction. |
+| **28 Dec** | **Connecting ten directions.** Nine wavelengths let us assign a direct two-way connection to each of the 45 pairs of directions. In a separate optical test, increasing the loss at the middle site from 10 to 10.5 dB left no amplifier setting that worked across all 19 loading patterns. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -158,7 +159,8 @@ The important part is how we check that work. We keep the assumptions, inputs an
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?
 - **Client timing.** With eight banks, does every frame arrive intact and exactly once through repeated clock pauses?
 - **Access cooling.** How much does air pressure drop across the installed tray, and can the heat spreader fit once the packages are seated?
-- **Optical restoration.** Can we restore routes with spare optical power when the switches finish at different times?
+- **Hub capacity.** How much light does each route lose inside the switch? Can the remaining wavelengths stay within power and noise limits as other channels switch on and off?
+- **Optical restoration.** Can we distinguish a failed monitor from a lost wavelength before switching traffic to another route?
 - **Power during a fault.** Can optical levels stay within limits while the hub sheds load and restores services after losing a supply?
 - **From inspection to replay.** The application shows recorded results. Can we change a route, rerun the same fault and trace the new outcome to each affected port?
 

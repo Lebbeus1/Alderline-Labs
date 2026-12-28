@@ -345,6 +345,20 @@ A single-channel simulation tested equal spans of 1 to 10 km on both sides of an
 
 A simulated ten-degree hub assigned 45 direct duplex pairs across nine wavelengths. Each degree reached nine distinct peers in the plan. Cutting either strand disabled its assigned pair without changing the others. A separate optical calculation tested 19 steady-state loading patterns on a degree. With 10 dB intermediate loss, only two of 36 inline gain settings passed every pattern in both directions. None passed at 10.5 dB. Simultaneous operation remains unverified.
 
+## 28 December 2026 | AX2-30 | Checking both sides of a Q8 package
+
+Moving the connectors and signal processors up by the same amount could not give both a gap of 0 to 20 micrometres above their board pads. In a separate model we raised just the four processor bodies by 47.5 micrometres. This left 10 micrometres above each of the 372 pads but reduced the gap to the heat spreaders from 350 to 302.5 micrometres. A rigid 350 micrometre filler would no longer fit. We still need the solder height and the compression range of the thermal material.
+
+## 28 December 2026 | AX2-30 | When to trust a monitor reading
+
+The simulated monitor accepted readings up to 500 ms old. At 501 ms it rejected an incoming reading and marked a stored one stale. Across 66 fault and input checks, a fault in one sampling branch left the opposite reading independent, while invalid timing for the shared scan invalidated both. A fresh scan allowed recovery. The age limit is an assumption. We still need to measure how long a reading takes to reach the controller.
+
+## 28 December 2026 | AX2-30 | Timing the complete route
+
+We checked the intermediate switch and both endpoints on the 5 km and 10 km route. The model allowed 75 microseconds for fibre propagation and 102 ns for endpoint processing. Of 880 cases chosen to test timing boundaries, 146 fit the recorded windows in both directions and 128 fit in only one. These counts describe the test set. They cannot predict service reliability.
+
+We then checked 396 combinations of access faults and route availability for 42 clients at 1, 10 and 100 Gb/s. Each direction started with 558,000 bytes, including 21,500 already withheld. We deducted new access losses before checking the remaining bytes against the route timing. This avoids counting the same loss twice. A two-way connection requires both directions to pass. Switch delay and clock alignment remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
