@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · Q8 power and R2 restart limits remain open
+**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · Sled fit, Q8 power and R2 restart remain open
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -54,7 +54,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Testing a sudden load change.** One simulated contact briefly carried 1.623 A before settling below the 1.5 A limit. In a separate two-site test, an overload and reset blocked 200 MB of otherwise eligible traffic in each direction. |
 | **28 Dec** | **Connecting ten directions.** Nine wavelengths let us assign a direct two-way connection to each of the 45 pairs of directions. In a separate optical test, increasing the loss at the middle site from 10 to 10.5 dB left no amplifier setting that worked across all 19 loading patterns. |
 | **28 Dec** | **Cutting and restoring a fibre.** We replayed a break on a route through a middle site. The reverse direction stayed available in the model. Reconnecting the fibre alone left two-way service blocked. After reset and a second healthy reading, all 42 clients had at least one usable interval in both directions. |
-| **28 Dec** | **Checking rack fit.** We published illustrated descriptions of the AX2 shelf and optical hub. The shelf study showed how two small mounting offsets can combine to prevent a 6 mm gauge from fitting. |
+| **28 Dec** | **Checking the rack and sleds.** Two small mounting offsets combined to prevent a 6 mm gauge from fitting. Inside the shelf, the [frame study](docs/manuals/AL-TD-AX2-M1.pdf) found that both Q8 and A18 guides could push the connector ridges into each other at the assumed limits. |
 | **28 Dec** | **Finding the limits of the Q8 and R2.** Adding a fourth pair to the Q8 pushed estimated input power 25.4 W over its 228 W allocation. In a separate test, the R2 switch reserved up to 61 routes but delivered no traffic across 15 simulated events. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
@@ -161,6 +161,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 - **Two-site restart.** The replay assumes the clocks share a start time. How does clock drift affect the first frame to reach each receiver after reset?
 - **Shelf mounting.** How much clearance remains when we include rack post rotation, fastener heads and the weight of the installed shelf?
+- **Sled fit.** After reconciling five changed module revisions, can we keep the contacts engaged without the connector ridges colliding?
 - **R2 restart.** With the revised rear interface in the power model, can the shelf restart its fans and keep the switch within its 88 W allocation?
 - **Q8 supply contacts.** The 48 contact positions align in the board and assembly drawings. How do contact height and the speed of a load change affect current sharing?
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?

@@ -389,7 +389,9 @@ The simulated 76 W switched load needs 84.112 W at the feed under the nominal co
 
 The [frame supplement](docs/manuals/AL-TD-AX2-M1.pdf) shows how the Q8 and A18 guides reach the same 261 mm stop position. The Q8 uses a 4 mm extension and a 1 mm landing. The A18 needs only the landing. Under the assumed maximum axial advance, clearance at the retaining ridge becomes negative by 0.030 mm for Q8 and 0.005 mm for A18. Nominal contact alone cannot establish fit.
 
-The recorded assembly check also stops at a changed spine manifest. We compared the stored inputs against the current files. Five module manifests have changed, while the other recorded geometry inputs match. Repeat the integrated check against reconciled revisions before accepting the assembly.
+The earlier test fixture aligned 128 contact pairs and left 0.100 mm between opposing ridges. The assumed offsets could add up to 0.130 mm of extra travel for Q8 and 0.105 mm for A18. In the opposite direction, the rigid contacts separated. The next model needs to include how far the contacts can move while maintaining pressure.
+
+The assembly check stopped when it found a different revision record for the spine. The revision records for Q8, A18, R2 and R3 also changed. The other recorded geometry inputs still match. We need to reconcile all five revisions and repeat the assembly check before accepting the fit.
 
 ## Keeping the record current
 
