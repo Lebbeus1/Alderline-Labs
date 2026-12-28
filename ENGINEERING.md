@@ -80,6 +80,12 @@ The A18 test board replay matched 394 symbols and 347 nets. Removing one track f
 
 A sensor can cool briefly before heating again. Searching the raw readings as if they always increased could miss the first crossing. The revised model tracks the highest reading so far and checks the first crossing against a direct scan. Of 96 grouped trials, 27 still failed. The next study needs to test the sensor and shutdown delay together before allowing traffic.
 
+### AX2-30 and AX2-31 · Why the integrated demonstration is on hold
+
+The two-site example requested Q8 revision 1.0.0 while the supplied card description was at 1.1.0. The replay withheld service approval. The equipment explorer also rejected six dependency faults, including missing assets, mismatched revisions and circular dependencies. A consistent set of file descriptions still requires a review of the models themselves.
+
+See the [module input checks](MODULE-CHECKS.md) for the separate file integrity exercise. The next review needs matching card revisions and the actual exported assemblies.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
