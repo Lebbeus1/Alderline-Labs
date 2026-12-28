@@ -2,9 +2,9 @@
 
 **Optical network engineering in simulation**
 
-![Alderline AX2 chassis with transport cards fitted across the front panel](images/ax2.png)
+![Alderline AX2 optical junction with the lid, fan bank, chassis and plug-in modules separated](images/ax2-exploded.png)
 
-*AX2 chassis design study · 3D render*
+*AX2 optical junction · Exploded view of the chassis in the R2 and R3 configuration.*
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
@@ -44,6 +44,10 @@ Now imagine an intermediate site along the route. Some customers need a connecti
 
 ## Product range
 
+![Alderline AX2 chassis with transport cards fitted across the front panel](images/ax2.png)
+
+*AX2 chassis design study · 3D render*
+
 These are designs for a simulated family of optical transport equipment. Each has a distinct job in delivering a service.
 
 | Design | What it does |
@@ -67,6 +71,10 @@ These 3D studies show the space available for connectors, electronics and coolin
 One proposed configuration shows why the range matters. Each of two A18 cards collects twelve 1 Gb/s and six 10 Gb/s connections. That's 72 Gb/s per card. Add six direct 100 Gb/s connections and **42 customer services share one transport pair, carrying 744 Gb/s in total**. It's an efficient use of capacity. It also means a failure of that pair could affect all 42 services. That gives us a specific protection problem to solve.
 
 ## Inside the hardware
+
+![Exploded Q8 transport card showing the optical modules, cages, processors, heat sinks and main board](images/q8-exploded.png)
+
+*Q8 transport card · The exploded view shows how the parts fit together. The board shows component placement only. The copper paths are studied separately.*
 
 ![P800 D109 PCB study showing the discharge circuit and two monitoring sections](images/pcb.png)
 
