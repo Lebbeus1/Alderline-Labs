@@ -307,6 +307,10 @@ In a simulated 30 ms record, 15 of the 30 intervals carried diagnostic data in e
 
 In a finite simulation, all 3000 samples in each direction crossed the intermediate optical switch within the observed time. A separate direct-link test placed the last arrival in one direction exactly at the first unobserved instant. That direction was withheld while the other still fit. Crossing a switch alone cannot establish delivery at a receiver. Neither test forwards traffic.
 
+## AX2-30 | Identifying supply contacts on shared nets
+
+Six contacts on each of eight simulated cages share a supply net. Checking the net name alone misses swaps within a cage. We compared pin numbers and planar pad locations with a 3D assembly. All 48 centres agreed within 0.002 mm on each axis. All 120 possible two-pin swaps within the eight groups were detected. These digital coordinates give no evidence of manufacturing tolerance or equal current sharing.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
