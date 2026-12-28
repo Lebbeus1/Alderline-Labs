@@ -2,7 +2,7 @@
 
 **Optical network engineering in simulation**
 
-**[Technical library](docs/manuals/README.md)** | [AX2 shelf (PDF)](docs/manuals/AL-TD-AX2.pdf) | [Q8 transport sled (PDF)](docs/manuals/AL-TD-Q8.pdf) | [Optical hub (PDF)](docs/manuals/AL-TD-H21.pdf)
+**[Technical library](docs/manuals/README.md)** | [AX2 shelf (PDF)](docs/manuals/AL-TD-AX2.pdf) | [Q8 transport sled (PDF)](docs/manuals/AL-TD-Q8.pdf) | [R2 optical switch (PDF)](docs/manuals/AL-TD-R2.pdf) | [Optical hub (PDF)](docs/manuals/AL-TD-H21.pdf)
 
 [![Alderline AX2 optical junction with the lid, fan bank, chassis and plug-in modules separated](images/ax2-exploded.png)](https://lebbeus1.github.io/Alderline-Labs/)
 

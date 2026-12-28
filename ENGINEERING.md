@@ -379,6 +379,12 @@ For the [Q8 transport sled](docs/manuals/AL-TD-Q8.pdf) we checked the eight clie
 
 The steady input estimate for three pairs is 191.862 W, leaving 36.138 W of the 228 W allocation. A fourth pair raises the estimate to 253.417 W. We independently counted 216 mixed-insert thermal cases per population. At one, two, three and four pairs, respectively, 0, 0, 34 and 93 cases reached the 75 °C threshold. Two pairs still reached 73.93 °C in profile 214, above the 70 °C target. These are simulated scenarios, not failure probabilities. Recheck the revised fins and duct geometry before changing the operating limits.
 
+## 28 December 2026 | AX2-30 | R2 optical reservations and shelf limits
+
+The [R2 optical switch](docs/manuals/AL-TD-R2.pdf) model reserves 30 express wavelengths in each direction and one local duplex connection. That gives 61 logical routes and 62 one-way optical paths. All 15 recorded service events delivered 0 Gb/s. Channel 1 failed the terminal and patch-band checks. Moving the local connection to channel 5 passed the proposed optical screen, but the shelf still could not admit service.
+
+The simulated 76 W switched load needs 84.112 W at the feed under the nominal conversion and rail assumptions. Reducing conversion efficiency to 85% raises the estimate to 89.812 W before rail losses, above the 88 W allocation. At a 40 degree Celsius inlet, the nominal thermal model leaves just 0.416 degrees of margin. The revised rear interface still needs a powered simulation and a repeat of the fan restart check.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
