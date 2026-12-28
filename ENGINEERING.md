@@ -157,6 +157,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-21** The hub board model passed geometry checks across four meshes and 18,231 triangles. Moving a copper vertex outside its declared bounds triggered rejection. Fan access through the seated panel and circuit connectivity remain unverified.
 
+**AX2-22** The amplifier interface check rejected all ten inconsistent declarations, including false connector approval and electrical ratings on optical ports. Gain, isolation and physical fit remain unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
