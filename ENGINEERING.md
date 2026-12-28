@@ -333,6 +333,10 @@ Putting the amplifier after the intermediate switch passed all 162 simulated loa
 
 The simulated outgoing monitor reported healthy signals in 162 nominal cases. In 72 sample-branch fault tests, the monitor reported degraded or missing evidence while through power stayed unchanged. When only one channel was present, losing it looked the same as disconnecting the monitor. A dark scan alone cannot locate the failure.
 
+## 28 December 2026 | AX2-30 | Intermediate loss budget
+
+In a single-channel simulation with 5 km and 10 km legs, both directions passed at 10 dB of intermediate loss. At 10.5 dB none of the 36 gain settings passed in both directions. With the longer leg first and 10 dB gain, optical signal-to-noise ratio fell from 28.433 to 28.275 dB across that step, below the 28.4 dB requirement. A larger switching hub needs its own route budgets.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
