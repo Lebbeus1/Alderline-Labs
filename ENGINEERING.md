@@ -399,6 +399,12 @@ The [A18 aggregation study](docs/manuals/AL-TD-A18.pdf) maps twelve 1G and six 1
 
 The isolated simulation carried 72 Gb/s at nominal airflow and a 35 °C inlet. At the same inlet it inhibited the dual-trunk 180 Gb/s load at nominal airflow and carried it at high airflow. The installed board models are passive continuity fixtures. The active design and integrated shelf remain unqualified.
 
+## 28 December 2026 | Supervisory channel | Separating management from payload
+
+The [optical supervisory channel study](docs/manuals/AL-TD-OSC.pdf) models a 40 km span followed by a 50 km span. Supervision continued when payload or line gain was absent. A fibre cut interrupted supervision unless an independent management route was available. The passive cassettes draw no shelf power. Four external endpoints add up to 24 W under the model assumptions.
+
+We recalculated the receiver margins across 488 combinations of distance, wavelength, voltage and endpoint load. At 60 km the weakest received signal retained 3.55 dB above sensitivity, just 0.55 dB above the required reserve. In a separate 50 km trial, removing the assumed 30 dB cleanup filter reduced signal-to-interference ratio from 26.25 to -3.75 dB, below the 15 dB criterion. A common attenuator cannot restore that ratio.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
