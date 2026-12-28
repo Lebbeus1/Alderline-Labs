@@ -129,6 +129,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-04** The simulated supervisor interface lists ten J3 contacts, including a 3.3 V heartbeat output and input. Removing the input triggered rejection. This static check leaves failover and interlock timing open.
 
+**AX2-06** The simulated D1 duct record lists 9.7 mm nominal lid clearance and 9.5 mm worst case. Replacing the worst case with the nominal value triggered rejection. The check preserves three recorded interference cases. Fan socket alignment and seal compression remain untested.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
