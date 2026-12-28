@@ -225,6 +225,12 @@ In a simulated two-site startup, we selected a failing power condition, restored
 
 In a mixed shelf with one transmission pair and an access card, both optics stayed below 65 degrees Celsius across 216 simulated cooling cases. Reserving full fan power brought total input to 540.27 W, exceeding the 500 W test limit by 40.27 W. The result depends on the assumed airflow at partial load. Shelf operation remains on hold.
 
+## 28 December 2026 | AX2-30 | Fan power and access cooling
+
+Could a lower fan rating bring a mixed shelf under 500 W? With one transmission pair and one access card, five hypothetical 59 W fans brought reserved input from 540.27 W to 496.66 W. Both transmission optics stayed below 66 degrees Celsius, but the hottest access case reached 86.47 degrees against a 70 degree limit. Only 94 of 216 simulated cases met all the screens.
+
+These estimates assume a 540.8 square millimetre access opening and a scaled fan curve. The next check uses the smaller opening behind the access tray. No operating approval follows from this test.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
