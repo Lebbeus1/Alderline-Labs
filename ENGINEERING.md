@@ -199,6 +199,12 @@ The explorer now separates the chassis overview from 44 individual views across 
 
 The 17 board layouts each have a front and back copper drawing. Some layouts belong to test assemblies. Before using a drawing to assess fit, check that the board revision, orientation and mounting points agree with the mechanical model. The original R2 study showed a mirrored board and a rear clearance conflict.
 
+### 2026-12-28 | AX2-12 A18 connector visibility
+
+Could we add extraction handles without hiding the port openings or labels? In a Blender simulation we added 20 handles, 20 groups of spring fingers and one cooling fin guard to each of two views of the A18 sled. Both the assembled and exploded scenes retained all 270 original objects and their transforms. A straight-on inspection of the assembled model showed the handles above the openings with the port numbers still visible.
+
+This checks visibility in a fixed pose. The next step is to check clearance as the handles rotate. The study does not establish physical fit or cooling performance.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
