@@ -385,6 +385,12 @@ The [R2 optical switch](docs/manuals/AL-TD-R2.pdf) model reserves 30 express wav
 
 The simulated 76 W switched load needs 84.112 W at the feed under the nominal conversion and rail assumptions. Reducing conversion efficiency to 85% raises the estimate to 89.812 W before rail losses, above the 88 W allocation. At a 40 degree Celsius inlet, the nominal thermal model leaves just 0.416 degrees of margin. The revised rear interface still needs a powered simulation and a repeat of the fan restart check.
 
+## 28 December 2026 | AX2 frame | Guide and stop tolerances
+
+The [frame supplement](docs/manuals/AL-TD-AX2-M1.pdf) shows how the Q8 and A18 guides reach the same 261 mm stop position. The Q8 uses a 4 mm extension and a 1 mm landing. The A18 needs only the landing. Under the assumed maximum axial advance, clearance at the retaining ridge becomes negative by 0.030 mm for Q8 and 0.005 mm for A18. Nominal contact alone cannot establish fit.
+
+The recorded assembly check also stops at a changed spine manifest. We compared the stored inputs against the current files. Five module manifests have changed, while the other recorded geometry inputs match. Repeat the integrated check against reconciled revisions before accepting the assembly.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
