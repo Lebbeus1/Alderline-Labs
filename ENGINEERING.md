@@ -123,6 +123,10 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-02** The simulated backplane table passed consistency checks for 350 contacts across 26 connectors. Moving one pin onto another pin's coordinates triggered the expected rejection. Assembly order and mechanical clearance still need separate geometry checks.
 
+**AX2-15** The 8, 16 and 32 channel passive filter records each showed zero residual. The validator rejected a nonzero value injected into the 32 channel record. Rack fit remains untested.
+
+**AX2-29** The E24 simulation rejected a false closure while dependencies 00 and 11 remained open. This checks the dependency record only. Trunk capacity and cooling remain unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
