@@ -165,6 +165,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-25** The synthetic supervisory channel supply settled at 11.82 V, dipped to 9.82 V and recovered to 11.82 V under a 0.45 A load. An independent ngspice run matched all three readings. Transceiver tolerance remains unverified.
 
+**AX2-28** The M8 source ledger kept the physical MPO lane mapping unresolved and rejected an invented source for it. This check covers the ledger only. The breakout still needs a selected drawing.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
