@@ -303,6 +303,10 @@ An extra simulated observation at the intermediate switch accounts for traffic t
 
 In a simulated 30 ms record, 15 of the 30 intervals carried diagnostic data in each direction. A modeled contact overload blocked one of those intervals. A healthy reset held the next interval closed too. At 100 MB per interval this reduced the eligible count from 1.5 GB to 1.3 GB each way. The test counts the original losses separately and forwards no traffic.
 
+## AX2-30 | Checking where the observation ends
+
+In a finite simulation, all 3000 samples in each direction crossed the intermediate optical switch within the observed time. A separate direct-link test placed the last arrival in one direction exactly at the first unobserved instant. That direction was withheld while the other still fit. Crossing a switch alone cannot establish delivery at a receiver. Neither test forwards traffic.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
