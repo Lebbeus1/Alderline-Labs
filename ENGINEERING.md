@@ -281,6 +281,10 @@ A signal diagram for 26 simulated lanes identified 16 connections that had been 
 
 The board trial covers just two conductors from the logic device to one retimer. The first attempt failed the track width rule. Wider tracks then ran too close to three pads. Reducing the assumed pad diameter from 0.45 to 0.40 mm met the spacing rule with no margin. Package fit and signal quality remain open.
 
+## AX2-30 | When the last bytes reach the switch
+
+The simulated 800G link sends traffic through an intermediate optical switch. The two ends are 5 and 10 km from that switch. With both observation windows ending together, the last 25 and 50 microseconds of traffic reach it after the optical record ends. That leaves 2.5 million bytes in one direction and 5 million in the other with unknown status. The simulation keeps them separate from both confirmed losses and traffic eligible for delivery.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
