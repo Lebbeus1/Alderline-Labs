@@ -329,6 +329,10 @@ The simulated express path used 5 km and 10 km legs in both orders. We tested 27
 
 Putting the amplifier after the intermediate switch passed all 162 simulated load and span cases. Moving it before the switch improved signal-to-noise ratio but raised amplifier output by 8 dB. Only 13 cases stayed within the modeled limits. The study used fixed 10 dB gain and an assumed 8 dB switch loss. Actual switch input limits remain open.
 
+## 28 December 2026 | AX2-30 | Observing the express path
+
+The simulated outgoing monitor reported healthy signals in 162 nominal cases. In 72 sample-branch fault tests, the monitor reported degraded or missing evidence while through power stayed unchanged. When only one channel was present, losing it looked the same as disconnecting the monitor. A dark scan alone cannot locate the failure.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
