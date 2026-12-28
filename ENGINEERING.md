@@ -285,6 +285,10 @@ The board trial covers just two conductors from the logic device to one retimer.
 
 The simulated 800G link sends traffic through an intermediate optical switch. The two ends are 5 and 10 km from that switch. With both observation windows ending together, the last 25 and 50 microseconds of traffic reach it after the optical record ends. That leaves 2.5 million bytes in one direction and 5 million in the other with unknown status. The simulation keeps them separate from both confirmed losses and traffic eligible for delivery.
 
+## AX2-30 | Current during a load change
+
+In a six-contact simulation, one contact settled at 1.480 A but briefly reached 1.623 A when the load rose over 100 nanoseconds. Extending the rise to 10 microseconds reduced the peak to 1.481 A, below the 1.5 A screening limit. Both cases used the same final load and assumed unequal branch inductances. The actual inductances and load waveform remain unknown.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
