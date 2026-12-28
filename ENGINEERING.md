@@ -137,6 +137,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-07** The interface table lists seven distinct control nets on each of the two simulated module connectors. Clearing the select net on J2 pin 8 triggered rejection. PCB connectivity remains unverified.
 
+**AX2-09** Across 16 simulated grids with 4,096 resistance combinations each, revised trim reduced peak contact current at 3.135 V from 1.525617 A to 1.523758 A. This still exceeds the 1.5 A limit by 23.758 mA. At 3.210409 V the revised peak was 1.487966 A. The low voltage case remains open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
