@@ -135,6 +135,8 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-05** The fan interface simulation now rejects conflicting release text and a nonfinite current limit. Both faults passed the earlier check. The connector table remains a draft and physical mating remains unverified.
 
+**AX2-07** The interface table lists seven distinct control nets on each of the two simulated module connectors. Clearing the select net on J2 pin 8 triggered rejection. PCB connectivity remains unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
