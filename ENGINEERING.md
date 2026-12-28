@@ -405,6 +405,12 @@ The [optical supervisory channel study](docs/manuals/AL-TD-OSC.pdf) models a 40 
 
 We recalculated the receiver margins across 488 combinations of distance, wavelength, voltage and endpoint load. At 60 km the weakest received signal retained 3.55 dB above sensitivity, just 0.55 dB above the required reserve. In a separate 50 km trial, removing the assumed 30 dB cleanup filter reduced signal-to-interference ratio from 26.25 to -3.75 dB, below the 15 dB criterion. A common attenuator cannot restore that ratio.
 
+## 28 December 2026 | Passive filters | Capacity and expansion loss
+
+The [passive bank study](docs/manuals/AL-TD-PB15.pdf) assigns 32 channels to a standalone F32 pair or to two alternative cascades of banks covering successive bands. Each earlier bank and jumper adds 0.75 dB per terminal. At slot 32 the F32 pair loses 6.60 dB at channel centre. The F8 + F8 + F16 plan loses 9.60 dB and four F8 banks lose 11.10 dB.
+
+We independently recalculated all 240 directed paths. With a launch of -4 dBm, 2 dB in local leads and 7 dB across the 30 km span, the signal reaches the -13 dBm receiver minimum before accounting for either filter. Every passive case falls short by 5.00 to 11.10 dB. The 32 channels at 800 Gb/s give a nominal allocation of 25.6 Tb/s per direction. Check gain placement, noise and receiver limits before admitting traffic.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
