@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · Sustained transmission still unverified
+**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · Q8 power and R2 restart limits remain open
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -55,6 +55,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Connecting ten directions.** Nine wavelengths let us assign a direct two-way connection to each of the 45 pairs of directions. In a separate optical test, increasing the loss at the middle site from 10 to 10.5 dB left no amplifier setting that worked across all 19 loading patterns. |
 | **28 Dec** | **Cutting and restoring a fibre.** We replayed a break on a route through a middle site. The reverse direction stayed available in the model. Reconnecting the fibre alone left two-way service blocked. After reset and a second healthy reading, all 42 clients had at least one usable interval in both directions. |
 | **28 Dec** | **Checking rack fit.** We published illustrated descriptions of the AX2 shelf and optical hub. The shelf study showed how two small mounting offsets can combine to prevent a 6 mm gauge from fitting. |
+| **28 Dec** | **Finding the limits of the Q8 and R2.** Adding a fourth pair to the Q8 pushed estimated input power 25.4 W over its 228 W allocation. In a separate test, the R2 switch reserved up to 61 routes but delivered no traffic across 15 simulated events. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -80,7 +81,7 @@ These are designs for a simulated family of optical transport equipment. Each ha
 | --- | --- |
 | **AX2 chassis** | The rack-mounted home for the cards. The design targets two rack units and eight card positions. It supplies power, cooling and supervision. The choice of cards determines what the site can do. |
 | **P800 transport pair** | The basic 800 Gb/s building block. It links a customer-facing optical module to a network-facing module through high-speed electronics. We can study one pair before putting several on a card. |
-| **Q8 transport card** | Groups four independent pairs on one card. The design explores carrying a single 800 Gb/s connection or a compatible group of 100 Gb/s connections on each pair. |
+| **Q8 transport card** | Has space for four client and line pairs. Each pair targets one 800 Gb/s connection or a compatible group of 100 Gb/s connections. Three pairs fit the steady power budget, though some cooling tests still fail. |
 | **A18 aggregation card** | Brings together up to 18 lower-speed 1 and 10 Gb/s Ethernet connections and hands their traffic to the transport equipment over 100 Gb/s links. It gives existing services a route onto a higher-capacity network. |
 | **R2 optical routing proposal** | Lets selected wavelengths pass through an intermediate site as light while others start or finish there. Through traffic can avoid a local conversion to electronics and back. The design still needs to be integrated with the chassis model. |
 | **Optical line system** | Combines and separates wavelengths, amplifies light along longer routes and controls which wavelengths travel in each direction. Studies cover passive filters, optical switches, amplifiers and monitoring. |
@@ -160,6 +161,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 - **Two-site restart.** The replay assumes the clocks share a start time. How does clock drift affect the first frame to reach each receiver after reset?
 - **Shelf mounting.** How much clearance remains when we include rack post rotation, fastener heads and the weight of the installed shelf?
+- **R2 restart.** With the revised rear interface in the power model, can the shelf restart its fans and keep the switch within its 88 W allocation?
 - **Q8 supply contacts.** The 48 contact positions align in the board and assembly drawings. How do contact height and the speed of a load change affect current sharing?
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?
 - **Client timing.** With eight banks, does every frame arrive intact and exactly once through repeated clock pauses?
