@@ -2,9 +2,15 @@
 
 **Optical network engineering in simulation**
 
-![Alderline AX2 optical junction with the lid, fan bank, chassis and plug-in modules separated](images/ax2-exploded.png)
+[![Alderline AX2 optical junction with the lid, fan bank, chassis and plug-in modules separated](images/ax2-exploded.png)](https://lebbeus1.github.io/Alderline-Labs/)
 
-*AX2 optical junction · Exploded view of the chassis in the R2 and R3 configuration.*
+**[Explore the AX2 chassis in 3D →](https://lebbeus1.github.io/Alderline-Labs/)**
+
+Drag to rotate the chassis. Move the slider between **Assembled** and **Exploded**, then select a card or its label to see what it does. Choose a component to inspect it in isolation.
+
+[Q8 transport](https://lebbeus1.github.io/Alderline-Labs/#Q8) · [A18 access](https://lebbeus1.github.io/Alderline-Labs/#A18) · [R2 transit](https://lebbeus1.github.io/Alderline-Labs/#R2) · [R3 extension](https://lebbeus1.github.io/Alderline-Labs/#R3)
+
+*The interactive model needs WebGL 2. The illustrations below show the equipment without the viewer.*
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
@@ -72,7 +78,7 @@ One proposed configuration shows why the range matters. Each of two A18 cards co
 
 ## Inside the hardware
 
-![Exploded Q8 transport card showing the optical modules, cages, processors, heat sinks and main board](images/q8-exploded.png)
+[![Exploded Q8 transport card showing the optical modules, cages, processors, heat sinks and main board](images/q8-exploded.png)](https://lebbeus1.github.io/Alderline-Labs/#Q8)
 
 *Q8 transport card · The exploded view shows how the parts fit together. The board shows component placement only. The copper paths are studied separately.*
 
