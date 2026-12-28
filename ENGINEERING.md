@@ -151,6 +151,10 @@ AX2-30 still withheld approval when the card revision alone was corrected. AX2-3
 
 **AX2-17** Both rear panel simulations recorded a minimum of 10 duplex links removed from 45 to accommodate the fan. Removing those links interrupts both directions. Eight fault tests passed. The two-dimensional check leaves depth, cooling and service continuity unresolved.
 
+**AX2-19** The 30 interface records include four reciprocal internal pairs. The check caught a missing endpoint, two naming faults and a direction reversal. Sixteen plug references remain open.
+
+**AX2-20** The simulated interface table maps nine express sockets to nine distinct destinations, plus two local sockets and one line socket. Tests rejected a missing ninth socket, a duplicate destination and loss of the select stage. This verifies the allocation only. Optical switching remains unproven.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
