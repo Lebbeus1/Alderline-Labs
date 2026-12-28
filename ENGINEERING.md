@@ -399,6 +399,8 @@ The [A18 aggregation study](docs/manuals/AL-TD-A18.pdf) maps twelve 1G and six 1
 
 The isolated simulation carried 72 Gb/s at nominal airflow and a 35 °C inlet. At the same inlet it inhibited the dual-trunk 180 Gb/s load at nominal airflow and carried it at high airflow. The installed board models are passive continuity fixtures. The active design and integrated shelf remain unqualified.
 
+In a separate A18 fan failure simulation, we assumed two trunks, a clear intake, a 35 °C inlet, 10% airflow bypass and a five-second detection delay. Starting at 55% rotor speed and increasing to 78% after detection gave a peak optical module temperature of 70.523 °C. Starting at 63% and increasing to 67% kept the peak at 68.897 °C. That cleared the 70 °C ceiling but missed the preferred 65 °C target. The model left only 0.036 °C of margin to the restart threshold before the fault. These speeds remain unverified.
+
 ## 28 December 2026 | Supervisory channel | Separating management from payload
 
 The [optical supervisory channel study](docs/manuals/AL-TD-OSC.pdf) models a 40 km span followed by a 50 km span. Supervision continued when payload or line gain was absent. A fibre cut interrupted supervision unless an independent management route was available. The passive cassettes draw no shelf power. Four external endpoints add up to 24 W under the model assumptions.

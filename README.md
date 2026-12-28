@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · Sled fit, Q8 power and R2 restart remain open
+**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · All 240 passive paths fell short in the 30 km test
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -56,6 +56,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Cutting and restoring a fibre.** We replayed a break on a route through a middle site. The reverse direction stayed available in the model. Reconnecting the fibre alone left two-way service blocked. After reset and a second healthy reading, all 42 clients had at least one usable interval in both directions. |
 | **28 Dec** | **Checking the rack and sleds.** Two small mounting offsets combined to prevent a 6 mm gauge from fitting. Inside the shelf, the [frame study](docs/manuals/AL-TD-AX2-M1.pdf) found that both Q8 and A18 guides could push the connector ridges into each other at the assumed limits. |
 | **28 Dec** | **Finding the limits of the Q8 and R2.** Adding a fourth pair to the Q8 pushed estimated input power 25.4 W over its 228 W allocation. In a separate test, the R2 switch reserved up to 61 routes but delivered no traffic across 15 simulated events. |
+| **28 Dec** | **Expanding a filter bank.** We tested five layouts over 30 km without amplification. On channel 32, four linked F8 banks at each end lost 4.5 dB more than a single F32 at each end. Even the strongest signal arrived 5 dB below the receiver minimum. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -85,6 +86,7 @@ These are designs for a simulated family of optical transport equipment. Each ha
 | **A18 aggregation card** | Brings together up to 18 lower-speed 1 and 10 Gb/s Ethernet connections and hands their traffic to the transport equipment over 100 Gb/s links. It gives existing services a route onto a higher-capacity network. |
 | **R2 optical routing proposal** | Lets selected wavelengths pass through an intermediate site as light while others start or finish there. Through traffic can avoid a local conversion to electronics and back. The design still needs to be integrated with the chassis model. |
 | **Optical line system** | Combines and separates wavelengths, amplifies light along longer routes and controls which wavelengths travel in each direction. Studies cover passive filters, optical switches, amplifiers and monitoring. |
+| **[Passive filters](docs/manuals/AL-TD-PB15.pdf)** | F8, F16 and F32 banks separate 8, 16 and 32 wavelengths. Linking banks lets a site add channels in stages. Each earlier bank and jumper costs the later channels another 0.75 dB per end in the model. |
 
 ### Two cards, two different jobs
 
@@ -168,6 +170,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 - **Client timing.** With eight banks, does every frame arrive intact and exactly once through repeated clock pauses?
 - **Access cooling.** How much does air pressure drop across the installed tray, and can the heat spreader fit once the packages are seated?
 - **Hub capacity.** How much light does each route lose inside the switch? Can the remaining wavelengths stay within power and noise limits as other channels switch on and off?
+- **Filter expansion.** Where can we add enough gain for the weakest channel without overloading the receiver or adding too much noise?
 - **Optical restoration.** Can we distinguish a failed monitor from a lost wavelength before switching traffic to another route?
 - **Power during a fault.** Can optical levels stay within limits while the hub sheds load and restores services after losing a supply?
 - **From inspection to replay.** The application shows recorded results. Can we change a route, rerun the same fault and trace the new outcome to each affected port?
