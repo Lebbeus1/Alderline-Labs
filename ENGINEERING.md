@@ -207,6 +207,12 @@ We used the model dimensions to reposition the handles and find clear space for 
 
 This checks visibility in a fixed pose. The next step is to check clearance as the handles rotate. The study does not establish physical fit or cooling performance.
 
+### 2026-12-28 | AX2-30 single-pair simulation
+
+The draft 10 km link forwarded its configured 800 Gb/s in each direction during three clean one-millisecond windows. Across the full 30 ms fault and recovery exercise, each direction delivered 1.5 GB of 3 GB offered. The contact mapping linked 64 signal nets to 128 pad centres in the mechanical model. This verifies planar registration only.
+
+The first line port still exceeds the 1.5 A contact limit in a separate 3.135 V simulation. Two 10 km spans plus an 8 dB express stage would also need at least 13 dB of optical budget, exceeding the assumed 11 dB available before terminal and patch losses. Integrated throughput remains zero. The next test will tie power faults to traffic inhibition and recovery.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
