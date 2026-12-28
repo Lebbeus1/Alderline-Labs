@@ -317,6 +317,10 @@ The first continuity check read the original Q8 board. We repeated it on the boa
 
 Six contacts on each of eight simulated cages share a supply net. Checking the net name alone misses swaps within a cage. We compared pin numbers and planar pad locations with a 3D assembly. All 48 centres agreed within 0.002 mm on each axis. All 120 possible two-pin swaps within the eight groups were detected. These digital coordinates give no evidence of manufacturing tolerance or equal current sharing.
 
+## 28 December 2026 | AX2-30 | Including broadband amplifier noise
+
+On a simulated 16-channel path with 5.8 and 10 km spans, received signal power alone reached 7.991 dBm. Including noise added by the inline amplifier brought the total to 8.013 dBm, above the simulated 8 dBm limit. Reducing gain from 14.5 to 14 dB brought the total to 7.513 dBm. This stress test assumes flat gain and noise figure across 1530 to 1565 nm. It excludes upstream broadband noise and receiver filtering.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
