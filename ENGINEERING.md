@@ -86,6 +86,16 @@ The two-site example requested Q8 revision 1.0.0 while the supplied card descrip
 
 See the [module input checks](MODULE-CHECKS.md) for the separate file integrity exercise. The next review needs matching card revisions and the actual exported assemblies.
 
+## 28 December · Follow-up checks on seven assemblies
+
+AX2-00 rejected a connection whose two ends no longer agreed. AX2-01 caught a change that incorrectly marked an unresolved interface as simulated. AX2-12 rejected changes to the contact table, component list and differential trace length.
+
+AX2-13 detected seven edits to the recorded selector results. Four gaps remain. Two changes to the evidence escaped detection. The model also cannot distinguish a held output from absent input or demonstrate recovery from simultaneous stale signals on both paths.
+
+AX2-18 replayed a temperature trace with six dips. Treating the trace as sorted delayed the first detected crossing by 200 ms in the negative test. At the design threshold, a 300 ms shutdown delay left only 0.022 °C of simulated margin. A 700 ms delay exceeded the 75 °C limit by 0.532 °C.
+
+AX2-30 still withheld approval when the card revision alone was corrected. AX2-31 propagated a stale input through two dependent assemblies. Neither exercise admitted a service.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
