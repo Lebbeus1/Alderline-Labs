@@ -393,6 +393,12 @@ The earlier test fixture aligned 128 contact pairs and left 0.100 mm between opp
 
 The assembly check stopped when it found a different revision record for the spine. The revision records for Q8, A18, R2 and R3 also changed. The other recorded geometry inputs still match. We need to reconcile all five revisions and repeat the assembly check before accepting the fit.
 
+## 28 December 2026 | A18 aggregation | Mixed and full client loads
+
+The [A18 aggregation study](docs/manuals/AL-TD-A18.pdf) maps twelve 1G and six 10G clients to one 72 Gb/s load. With a four-byte service tag on each minimum frame, the required wire rate rises to 75.429 Gb/s. Eighteen 10G clients require both trunks at the full 90 Gb/s planning allowance per trunk. Neither trunk can take the full load alone.
+
+The isolated simulation carried 72 Gb/s at nominal airflow and a 35 °C inlet. At the same inlet it inhibited the dual-trunk 180 Gb/s load at nominal airflow and carried it at high airflow. The installed board models are passive continuity fixtures. The active design and integrated shelf remain unqualified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
