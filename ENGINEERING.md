@@ -219,6 +219,12 @@ A fault at either endpoint now inhibits both directions in the isolated service 
 
 In a separate power simulation, all five cases with a 3.27 V reference cleared the 3.135 V line floor, yet the estimated worst contact current exceeded 1.5 A. At 28 W, the highest estimated contact current was 1.514 A. All ten cases at 3.34 V and 3.39 V met both limits under the same fixed current-sharing assumption. We still need to check how current divides between contacts during startup. The next check is to combine receiver timing and power sequencing. Integrated throughput remains zero.
 
+## 28 December 2026 | AX2-30 | Holding traffic through reset
+
+In a simulated two-site startup, we selected a failing power condition, restored a healthy one and then reset the affected end. The first version counted 100 MB in each direction on the reset sample while reporting that traffic was blocked. The corrected version withholds those bytes until both ends have two consecutive healthy samples. We checked 195 scenarios against the original traffic record. Receiver clock timing remains a separate test.
+
+In a mixed shelf with one transmission pair and an access card, both optics stayed below 65 degrees Celsius across 216 simulated cooling cases. Reserving full fan power brought total input to 540.27 W, exceeding the 500 W test limit by 40.27 W. The result depends on the assumed airflow at partial load. Shelf operation remains on hold.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
