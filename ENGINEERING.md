@@ -211,13 +211,13 @@ This checks visibility in a fixed pose. The next step is to check clearance as t
 
 The draft 10 km link forwarded its configured 800 Gb/s in each direction during three clean one-millisecond windows. Across the full 30 ms fault and recovery exercise, each direction delivered 1.5 GB of 3 GB offered. The contact mapping linked 64 signal nets to 128 pad centres in the mechanical model. This verifies planar registration only.
 
-The first line port still exceeds the 1.5 A contact limit in a separate 3.135 V simulation. Two 10 km spans plus an 8 dB express stage would also need at least 13 dB of optical budget, exceeding the assumed 11 dB available before terminal and patch losses. Integrated throughput remains zero. The next test will tie power faults to traffic inhibition and recovery.
+The first line port still exceeds the 1.5 A contact limit in a separate 3.135 V simulation. Two 10 km spans plus an 8 dB express stage would also need at least 13 dB of optical budget, exceeding the assumed 11 dB available before terminal and patch losses. Integrated throughput remains zero. The follow-up below tested how power faults stop traffic and when it can resume.
 
 ### 2026-12-28 | AX2-30 power and recovery simulation
 
 A fault at either endpoint now inhibits both directions in the isolated service replay. A wrong patch interrupted recovery in one test. The model originally combined two healthy samples across that outage and resumed a millisecond early. It now requires two consecutive healthy samples after restoration and reset. The independent replay covered 120 fault placements and 56 recovery sequences.
 
-In a separate power simulation, all five cases with a 3.27 V reference cleared the 3.135 V line floor, yet the estimated worst contact current exceeded 1.5 A. Voltage alone cannot establish readiness. The next check is to combine receiver timing and power sequencing. Integrated throughput remains zero.
+In a separate power simulation, all five cases with a 3.27 V reference cleared the 3.135 V line floor, yet the estimated worst contact current exceeded 1.5 A. At 28 W, the highest estimated contact current was 1.514 A. All ten cases at 3.34 V and 3.39 V met both limits under the same fixed current-sharing assumption. We still need to check how current divides between contacts during startup. The next check is to combine receiver timing and power sequencing. Integrated throughput remains zero.
 
 ## Keeping the record current
 

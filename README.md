@@ -20,7 +20,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Integrated two-site test still open
+**Project status** · Simulation only · 44 equipment views · Recorded traffic at 42 client outputs · Two-site fault replay complete · Power and receiver integration still open
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -44,6 +44,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Checking what reached the customer.** We followed traffic to 42 simulated outputs and counted which frames arrived, which were withheld and which never played out when a clock stopped. A separate power study tracked the first milliseconds after a supply failed. |
 | **28 Dec** | **Tracing a single service.** The application now shows which path served each client in each recorded interval. We checked 504 records and confirmed that the viewer rejected four deliberately altered examples. |
 | **28 Dec** | **Inspecting the equipment.** We added 44 views across 28 module studies. Select a filter channel to follow its fibre tails, or inspect the outer copper layers on an electrical board. |
+| **28 Dec** | **Restarting a two-site service.** In a separate 10 km simulation, each direction delivered 1.5 GB of the 3 GB offered over 30 ms. A patch fault exposed an early restart. The model now waits for two consecutive healthy samples. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -147,6 +148,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 ## What we are testing next
 
+- **Two-site restart.** When we combine the power sequence with receiver timing, does traffic stay blocked until both ends are ready?
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?
 - **Client timing.** Can the output buffers survive a clock interruption without losing the last two groups of traffic?
 - **Power during a fault.** Can optical levels stay within limits while the hub sheds load and restores services after losing a supply?
