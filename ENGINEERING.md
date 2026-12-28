@@ -267,6 +267,12 @@ In a simulated 42-client replay a 5.5 microsecond pause left two of six data ban
 
 A separate switching study found that three route profiles could restore four removed bindings only with restored power, synchronized addition and zero extra aggregate power reserve. Requiring 0.01 dB of reserve blocked restoration in all five profiles tested. Automatic restoration remains withheld.
 
+## AX2-30 | Package seating and trial lands
+
+The upper bound of a simulated board sits 35 micrometres above the surface at the proposed package centers. That difference shifts the heat spreader thickness window enough to remove any common solution under the tighter tolerance assumptions. Actual package seating remains unresolved.
+
+Two isolated trial patterns reproduced all 1,517 proposed contact centers in copper plots. The trial pads carry no assigned signals. Routing, electrical operation and thermal contact remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
