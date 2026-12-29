@@ -543,6 +543,10 @@ Each of four simulated one-way trunk cuts interrupted 18 services carrying 72 Gb
 
 [Revision A](docs/manuals/AL-TD-F05.pdf) records 295 airflow simulations. Under the historical 2,700 W supply assumption, eight cases met both the 70 degree C target and supply limit. Forty-five met the 75 degree C ceiling and supply limit. The separate 500 W shelf study required 540.27 W for one Q8 pair, an A18, management and the full fan reservation. Reducing the reservation to 59 W per fan brought the total to 496.66 W without establishing adequate cooling.
 
+## 2026-12-29 - Protected receive selector and buffers
+
+[Revision A](docs/manuals/AL-TD-R13.pdf) separates the 25-client protected profile from the 42-service aggregation profile. In the timing replay, revocation at read offset 1140 left 2,304 bytes already released. All 28 exported cords fell below the 24 mm local bend-radius threshold. Full-width gate equivalence and automatic recovery after repeated faults remain unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
