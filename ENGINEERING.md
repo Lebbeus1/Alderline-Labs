@@ -517,6 +517,8 @@ Of the 96 cases, 76 met the loss limit but failed the leakage check. Another 16 
 
 [Revision A](docs/manuals/AL-TD-P09.pdf) compares the four-pair load of 238.21 W with the 228 W downstream allocation. All twelve simulated power cases exceeded that allocation. At the assumed 94% efficiency, the reference case requires 253.42 W at the input against an equivalent allowance of 242.55 W. Replaying 14 circuit simulations reproduced all 231 measurements with stored comparison values. The power and cooling limits remain unresolved.
 
+The earlier Q8 card study applied 228 W at the input, giving a 25.42 W shortfall. The regulated power study applied 228 W after conversion, giving a 10.21 W shortfall at the load. Both reject four pairs. Agree where the allocation applies before using either figure to size a replacement supply.
+
 ## 2026-12-29 - Dispersion compensation cassette
 
 [Revision D](docs/manuals/AL-TD-DCM.pdf) covers the simulated 80 km legacy link. With the cassette inserted, both directions passed the nominal and two tolerance cases at all 36 wavelengths. The model retained 2.3 dB of power margin. An extra 5 dB of loss reduced it to -2.7 dB. Bypass failed the legacy dispersion limit. The integration snapshot still references an older cassette manifest.
@@ -524,6 +526,10 @@ Of the 96 cases, 76 met the loss limit but failed the leakage check. Another 16 
 ## 2026-12-29 - E24 external aggregation option
 
 [Revision A](docs/manuals/AL-TD-E24.pdf) records the simulated migration of 24 one-gigabit, 12 ten-gigabit and six 100-gigabit services. Both configurations mapped 744 Gb/s per direction. Two external boxes freed four AX2 bays but added 2U and 150.43 W per endpoint. A18 remains the default for this service mix. The external enclosure, connectors and cooling remain unverified.
+
+The original migration model estimated 511.22 W of site input for the internal layout. After conversion, the shelf rail had 19.46 W to spare. With external aggregation, the shelf input fell to 361.64 W, but the two external units added 300 W for a site total of 661.64 W. The separate full fan reservation study still needs to be reconciled with these estimates.
+
+Each of four simulated one-way trunk cuts interrupted 18 services carrying 72 Gb/s. That left 672 Gb/s mapped to unaffected services. The study assumed no automatic transfer to a spare trunk. Check both directions after a repair before counting a service as restored.
 
 ## Keeping the record current
 
