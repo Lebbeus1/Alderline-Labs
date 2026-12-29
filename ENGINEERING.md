@@ -555,6 +555,10 @@ In a separate fault test we hid five extra writes from the monitor. When the mod
 
 [Revision D](docs/manuals/AL-TD-CUST.pdf) maps 94 optical positions and 200 simulated routes for 25 clients. Unique payload is 772 Gb/s per direction. Two protected copies reserve 1,550.176 Gb/s including framing across two 800 Gb/s lines. Each line has 24.912 Gb/s of headroom. The route checks rejected all 11 deliberately altered records. Physical integration and lossless switching remain unverified.
 
+## 2026-12-29 - AX2 management and alarms
+
+[Revision 1.0](docs/manuals/AL-TD-DCN.pdf) documents the simulated two-site management network. In 256 fault combinations, 12 writes committed and 244 were blocked. The simulated express path stayed unchanged throughout the sweep. In the startup probe, the controller gained ownership at 10 ms and first accepted a write at 11 ms. Physical interface ratings and field timing remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
