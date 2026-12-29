@@ -24,6 +24,7 @@
 | [Optical switching hub](AL-TD-H21.pdf) | A · 14 pages | Nine peers per direction, wavelength assignment, patch lengths, line and local paths, power, thermal limits and restoration |
 | [Variable attenuation stage](AL-TD-AX2-23.pdf) | A · 43 pages | Carrier layout, loss curve, monitor resolution, control faults and Q8 receive limits |
 | [Optical channel monitor](AL-TD-OCM.pdf) | A · 30 pages | Dual tap paths, detector response, channel alarms, calibration, tray layout, stale readings and route admission |
+| [Single optical hub degree](AL-TD-D20.pdf) | A · 41 pages | Route and select stages, nine peer links, channel allocation, transfer limits and fault cases |
 | [Optical hub interface supplement](AL-TD-H21S.pdf) | A · 31 pages | Peer wiring, packed wavelength allocation, feed zones and failure cases |
 | [Optical supervisory channel](AL-TD-OSC.pdf) | A · 31 pages | Passive cassette, 1510 nm path, receiver filtering, power budget, fault response and recovery |
 
