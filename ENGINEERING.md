@@ -485,6 +485,8 @@ The 167 services are candidates for further checks. In the P2188 optical study, 
 
 [Revision A](docs/manuals/AL-TD-AX2-07-pair.pdf) records a simulated nominal line current of 1.430 A per supply contact. With a 110/95/95 percent bank split, pins 10 and 48 each exceeded the 1.5 A screen at 1.573 A despite total current below 9 A. With pin 10 open, pin 48 carried 2.875 A. The original 20 km optical case exceeded the revised receive limit by 2.2 dB. Pair admission remains open.
 
+In a separate recovery test, we opened pin 10 at 1.250 ms. The simulation began reducing the line load from 28 W to 1 W at 1.300 ms, closed the contact at 1.450 ms and restored the full load by 1.650 ms. The highest contact current peaked at 2.875 A and settled back to 1.430 A. The test prescribed every switching time. We still need to check whether the controller can detect the fault independently and whether the contact can withstand the brief overload.
+
 ## 2026-12-29 - Variable attenuation stage
 
 [Revision A](docs/manuals/AL-TD-AX2-23.pdf) checks 1,080 simulated receiver settings. Of the 503 that passed the earlier study, 342 exceed the Q8 upper limit of -9 dBm if both studies use the same receive plane. All 46 cases with a fitted attenuator exceed that limit under both control policies. The remaining 161 passes use no pad. The receive plane and mechanical support remain unverified.

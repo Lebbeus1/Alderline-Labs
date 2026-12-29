@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · The smallest mixed shelf exceeds its 500 W budget by 213 W with full fan power reserved
+**Project status** · Simulation only · 44 equipment views · Shelf power and individual contact currents exceed limits in separate tests
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -60,6 +60,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Checking for too much light.** The [two-site review](docs/manuals/AL-TD-P30.pdf) found that the 10 km direct route exceeded the Q8 receiver ceiling by 1.30 dB and the 15 km express route by 0.65 dB if the models measure power at the same point. The earlier replay still shows when traffic could arrive. It cannot establish that the receiver could accept it. |
 | **29 Dec** | **Adjusting gain over 60 km.** Assuming the same measurement point as in the Q8 review, reducing gain from 16.5 to 14 dB moved all four simulated channels from 1.5 dB above the receiver limit to 1 dB below it. With a 2 dB difference in gain across the band, the strongest signal reached the limit again. |
 | **29 Dec** | **Checking cooling against available power.** When we limited how much the fans could speed up, 70 of 72 cases passed the initial checks at a 25 °C inlet. Only four passed at 40 °C. Reserving the fans’ full rated power put even the smallest mixed shelf over budget. |
+| **29 Dec** | **Checking individual contacts.** In the [single-pair study](docs/manuals/AL-TD-AX2-07-pair.pdf), two contacts exceeded 1.5 A even though the total stayed below 9 A. Disconnecting one contact in a separate test pushed its partner to 2.875 A. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -169,7 +170,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 - **Shelf mounting.** How much clearance remains when we include rack post rotation, fastener heads and the weight of the installed shelf?
 - **Sled fit.** After reconciling five changed module revisions, can we keep the contacts engaged without the connector ridges colliding?
 - **R2 restart.** With the revised rear interface in the power model, can the shelf restart its fans and keep the switch within its 88 W allocation?
-- **Q8 supply contacts.** The 48 contact positions align in the board and assembly drawings. How do contact height and the speed of a load change affect current sharing?
+- **Q8 supply contacts.** Can the controller detect a failed contact, reduce the load and verify that current is balanced before restoring power?
 - **Receiver recovery.** Can the receiver block data queued before authorisation and detect when all three restart records have reverted to an earlier state?
 - **Client timing.** With eight banks, does every frame arrive intact and exactly once through repeated clock pauses?
 - **Access cooling.** How much does air pressure drop across the installed tray, and can the heat spreader fit once the packages are seated?
