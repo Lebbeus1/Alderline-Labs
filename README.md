@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · The 42-service plan needs a revised fibre map · Receiver recovery remains unverified
+**Project status** · Simulation only · 44 equipment views · None of the six equipment configurations passed the integrated checks
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -65,6 +65,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **29 Dec** | **Planning a 42-service migration.** Both layouts mapped 744 Gb/s in each direction. Moving aggregation outside the shelf freed four bays but added 2U and about 150 W at each site. The A18 layout already had space for all 42 services. |
 | **29 Dec** | **Checking the fibre map.** The 42-service plan needs a second A18 trunk on branch 2. The existing map uses that branch for a direct 100 Gb/s client. We need a separate patch plan before we can test all 42 services together. |
 | **29 Dec** | **Stopping receiver output.** In a separate [receiver simulation](docs/manuals/AL-TD-R13.pdf), withdrawing permission stopped further output. By then the receiver had already released 2,304 bytes. |
+| **29 Dec** | **Testing the assembled shelf.** In the [integration study](docs/manuals/AL-TD-INT.pdf), a single transport pair, its controllers and the fans at full speed needed 456 W. That fit the 500 W electrical budget but exceeded the 400 W cooling limit if all input power became heat inside the shelf. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -184,7 +185,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 - **Hub capacity.** How much light does each route lose inside the switch? Can the remaining wavelengths stay within power and noise limits as other channels switch on and off?
 - **Filter expansion.** Can we keep the weakest channel above the noise and the strongest below the receiver limit as wavelengths are added or removed?
 - **Optical restoration.** Can we distinguish a failed monitor from a lost wavelength before switching traffic to another route?
-- **Cooling and power.** With the revised Q8 heat load and A18 intake, can the shelf stay cool and still reserve enough power for the fans within 500 W?
+- **Cooling and power.** How much heat leaves the shelf through the exhaust? Can we cool the Q8 and A18 together while keeping the fans and electronics within 500 W?
 - **Power during a fault.** Can the hub maintain optical levels and electrical reserve while dropping and restoring services after losing a supply?
 - **From inspection to replay.** The application shows recorded results. Can we change a route, rerun the same fault and trace the new outcome to each affected port?
 

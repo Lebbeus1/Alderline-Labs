@@ -555,6 +555,8 @@ In a separate fault test we hid five extra writes from the monitor. When the mod
 
 [Revision D](docs/manuals/AL-TD-CUST.pdf) maps 94 optical positions and 200 simulated routes for 25 clients. Unique payload is 772 Gb/s per direction. Two protected copies reserve 1,550.176 Gb/s including framing across two 800 Gb/s lines. Each line has 24.912 Gb/s of headroom. The route checks rejected all 11 deliberately altered records. Physical integration and lossless switching remain unverified.
 
+The 200 route records cover two plans, two directions and two copies per direction. Each of those eight groups contains the same 25 client positions totalling 772 Gb/s. Framing adds 3.088 Gb/s to each copy. The second copy protects the same traffic, so it adds no new client capacity. The next check is to interrupt one path and count missing or repeated frames at the receiver.
+
 ## 2026-12-29 - AX2 management and alarms
 
 [Revision 1.0](docs/manuals/AL-TD-DCN.pdf) documents the simulated two-site management network. In 256 fault combinations, 12 writes committed and 244 were blocked. The simulated express path stayed unchanged throughout the sweep. In the startup probe, the controller gained ownership at 10 ms and first accepted a write at 11 ms. Physical interface ratings and field timing remain open.
@@ -562,6 +564,10 @@ In a separate fault test we hid five extra writes from the monitor. When the mod
 ## 2026-12-29 - AX2 integration and dimensioning
 
 [Revision A](docs/manuals/AL-TD-INT.pdf) records why all six simulated loadouts failed integration. The draft pair exceeded the Q8 receive ceiling by 1.3 dB. Adding the patch panel reduced the excess to 0.700 dB. Substituting the modelled fan bank raised the single-pair shelf estimate to 456.373 W, within the 500 W rail limit but 56.373 W above the 400 W thermal screen. No service was admitted.
+
+The original single-pair estimate allowed 100 W for fans and totalled 198.91 W per shelf. Replacing that allowance with 357.46 W for the full-speed fan bank left 43.63 W of electrical headroom. The heat calculation assumes all input power becomes heat inside the shelf.
+
+Reserving the full 228 W for the Q8 instead of the estimated 66.91 W for one pair raised the total to 617.46 W, including 32 W for the supervisors. That exceeds the electrical budget by 117.46 W. Before repeating the test, check where each load is measured so that conversion losses are counted once.
 
 ## 2026-12-29 - Simulated commissioning
 
