@@ -4,6 +4,7 @@
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [AX2 platform baseline](AL-TD-AX2-BASE.pdf) | A · 59 pages | Product register, shelf profiles, slot and connector drawings, power accounting and compatibility tests |
 | [AX2 integration and dimensioning](AL-TD-INT.pdf) | A · 53 pages | Six loadouts, rack and service drawings, optical margins, shelf power, thermal limits and fault tests |
 | [AX2 transport shelf](AL-TD-AX2.pdf) | A · 10 pages | Front elevation, mounting slots, rack gauge, cabinet clearances, population rules, contact datums and rear carrier |
 | [AX2 frame mechanical supplement](AL-TD-AX2-M1.pdf) | B · 18 pages | Front and plan views, bay tolerances, guide stops, tray travel and interference checks |

@@ -577,6 +577,10 @@ Reserving the full 228 W for the Q8 instead of the estimated 66.91 W for one pai
 
 [Revision E](docs/manuals/AL-OM-AX2.pdf) documents 102 two-terminal confirmation trials. At 10 ms all six clean cases opened the gate and all 96 fault cases kept it closed. The model rejected stale reports at 51 ms and required fresh proof from both ends. These checks cover one simulation fixture. Integrated service restoration and software image activation remain unverified.
 
+## 2026-12-29 - AX2 platform baseline
+
+[Revision A](docs/manuals/AL-TD-AX2-BASE.pdf) sets out the interface rules for 32 simulated module records. All 32 passed structural validation, and the validator rejected all 27 adverse cases. All six integrated configurations still failed their dependency checks. The 334.6 W example covers one Q8, one A18 and two supervisors. It excludes fans and cannot establish a complete shelf budget.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
