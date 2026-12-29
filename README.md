@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Shelf power and individual contact currents exceed limits in separate tests
+**Project status** · Simulation only · 44 equipment views · Fault tests showed both shelf controllers could take control at once
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -61,6 +61,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **29 Dec** | **Adjusting gain over 60 km.** Assuming the same measurement point as in the Q8 review, reducing gain from 16.5 to 14 dB moved all four simulated channels from 1.5 dB above the receiver limit to 1 dB below it. With a 2 dB difference in gain across the band, the strongest signal reached the limit again. |
 | **29 Dec** | **Checking cooling against available power.** When we limited how much the fans could speed up, 70 of 72 cases passed the initial checks at a 25 °C inlet. Only four passed at 40 °C. Reserving the fans’ full rated power put even the smallest mixed shelf over budget. |
 | **29 Dec** | **Checking individual contacts.** In the [single-pair study](docs/manuals/AL-TD-AX2-07-pair.pdf), two contacts exceeded 1.5 A even though the total stayed below 9 A. Disconnecting one contact in a separate test pushed its partner to 2.875 A. |
+| **29 Dec** | **Testing who controls the shelf.** When the heartbeat between the [two supervisors](docs/manuals/AL-TD-S04.pdf) disappeared, three simulated faults made the readings at both ends look valid. Both controllers received permission to use the shared bus at the same time. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -167,6 +168,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 - **Q8 receiver power.** Do the route and card models measure power at the same point, and do both directions meet the power and noise limits there?
 - **Two-site restart.** The replay assumes the clocks share a start time. How does clock drift affect the first frame to reach each receiver after reset?
+- **Controller handover.** How can the standby controller verify that the other controller has stopped driving the bus before taking over?
 - **Shelf mounting.** How much clearance remains when we include rack post rotation, fastener heads and the weight of the installed shelf?
 - **Sled fit.** After reconciling five changed module revisions, can we keep the contacts engaged without the connector ridges colliding?
 - **R2 restart.** With the revised rear interface in the power model, can the shelf restart its fans and keep the switch within its 88 W allocation?

@@ -499,9 +499,15 @@ In a separate recovery test, we opened pin 10 at 1.250 ms. The simulation began 
 
 [Revision 1.0](docs/manuals/AL-TD-S04.pdf) maps both 52-position docks. In the watchdog simulation, supervisor B released control at 114 ms and A took over at 117 ms. In a separate fault test with both ends falsely terminated, both controllers received permission to drive the bus at 16 through 19 ms. Exclusive control failed in that case. The restart test retained shelf slot identities and did not demonstrate controller replacement or configuration recovery.
 
+Across 192 trials we varied at most one reading in each local pair. None produced simultaneous outputs. In three other tests with the heartbeat absent, both controllers drove the bus from 16 through 19 ms. Welded contacts could still look idle, both controllers could falsely appear absent to each other, or both sets of readings could freeze at plausible values.
+
+In a separate test we forced B’s output to stay active without permission. From 12 through 19 ms only A had permission, yet both outputs were active. The next test must check that the outgoing controller has actually released the bus even when its status readings are wrong.
+
 ## 2026-12-29 - Single optical hub degree
 
 [Revision A](docs/manuals/AL-TD-D20.pdf) maps 12 duplex sockets per direction, including nine rear peer links. In the ten-direction simulation, 150 express and 20 local connections occupied the grid. This was an allocation exercise. Only four of 96 passive optical cases met both loss and leakage criteria. Three source records still differ from the pinned versions, so the baseline replay remains unresolved.
+
+Of the 96 cases, 76 met the loss limit but failed the leakage check. Another 16 failed both. All four passes used just two directions and one switching stage. The next study needs to check how much light from other channels reaches the receiver as more directions are connected.
 
 ## 2026-12-29 - Cabling and patch register
 
