@@ -457,6 +457,12 @@ The 1 dB margin on the four-channel route assumes equal gain across the channels
 
 At 10 km and 30 dB OSNR, both directions reach -8.300216 dBm under the assumed losses. This exceeds the Q8 study cap by 0.699784 dB if the receive planes coincide. The calculated no-pad span range is approximately 12.799 to 28.799 km. Verify plane identity and connector registration before considering an integrated route.
 
+## 2026-12-29 - Mixed shelf cooling and fan reservation
+
+[Revision A](docs/manuals/AL-TD-A06.pdf) covers the common plenum. We independently checked 1,728 main profiles and 216 limited-boost profiles from the simulated thermal records. At limited boost, 80 profiles failed the 75 °C test. Another 34 stayed below 75 °C but reached or exceeded the 70 °C A18 access limit. The remaining 102 met the original screening criteria.
+
+None of the 36 main-sweep candidates qualifies for release. Even with the original payload estimates, reserving full fan power brings the smallest mixed shelf to 713.42 W against the shared 500 W cap. Three frame inputs have changed. Reconcile those versions and repeat the study with revised Q8 heat and A18 intake geometry before drawing a cooling conclusion.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

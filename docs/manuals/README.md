@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | [AX2 transport shelf](AL-TD-AX2.pdf) | A · 10 pages | Front elevation, mounting slots, rack gauge, cabinet clearances, population rules, contact datums and rear carrier |
 | [AX2 frame mechanical supplement](AL-TD-AX2-M1.pdf) | B · 18 pages | Front and plan views, bay tolerances, guide stops, tray travel and interference checks |
+| [Ducts, baffles and heat paths](AL-TD-A06.pdf) | A · 40 pages | Common plenum geometry, Q8 and A18 loading, airflow, fan failures, thermal margins and power reservations |
 | [Redundant supply cartridges](AL-TD-F03.pdf) | A · 24 pages | A/B power paths, terminal and board views, proposed 30-contact inserts, fault response and distribution losses |
 | [800G two-site pair](AL-TD-P30.pdf) | A · 40 pages | Direct and CH16 express paths, patch geometry, traffic recovery, power and Q8 receiver limits. Both stored paths fail the current optical screen under the common-plane assumption. |
 | [Q8 transport sled](AL-TD-Q8.pdf) | A · 14 pages | Eight-lane pin map, PCB layout, power tree, admission limits, cooling profiles and fault recovery |
