@@ -503,6 +503,10 @@ In a separate recovery test, we opened pin 10 at 1.250 ms. The simulation began 
 
 [Revision A](docs/manuals/AL-TD-D20.pdf) maps 12 duplex sockets per direction, including nine rear peer links. In the ten-direction simulation, 150 express and 20 local connections occupied the grid. This was an allocation exercise. Only four of 96 passive optical cases met both loss and leakage criteria. Three source records still differ from the pinned versions, so the baseline replay remains unresolved.
 
+## 2026-12-29 - Cabling and patch register
+
+[Revision D](docs/manuals/AL-IC-CAB.pdf) traces the outbound and return fibres separately. The 10 km reference case gives -8.300216 dBm in both directions, 0.699784 dB above the Q8 upper limit. The panel and socket pitches match at 6.25 mm, but the two axes are displaced by 50 mm horizontally and 2 mm vertically. Both alignment and optical level checks fail.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
