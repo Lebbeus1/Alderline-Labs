@@ -14,6 +14,7 @@
 | [A18 aggregation sled](AL-TD-A18.pdf) | A · 31 pages | 1G and 10G client migration, two 100G trunks, port assignments, board layouts, queue limits and cooling |
 | [D1 site fibre panel](AL-TD-AX2-17-patch.pdf) | A · 28 pages | Front and rear port maps, sixteen fibre segments, bend and loss budgets, connector pitch and two-site optical limits |
 | [External passive banks](AL-TD-PB15.pdf) | A · 20 pages | F8, F16 and F32 channel maps, expansion paths, patch polarity, spectral limits and link budgets |
+| [X8 expansion and express cassette](AL-TD-X16.pdf) | A · 26 pages | Eight-channel additions, express patch directions, strand schedules, staged loss, mounting and migration limits |
 | [Optional line gain](AL-TD-A22.pdf) | A · 27 pages | Amplifier placement, noise and saturation, interlocks, thermal limits and Q8 receiver compatibility |
 | [R2 optical switch](AL-TD-R2.pdf) | A · 27 pages | Two-direction express paths, local add/drop, channel plans, protection, thermal limits and shelf conflicts |
 | [Optical switching hub](AL-TD-H21.pdf) | A · 14 pages | Nine peers per direction, wavelength assignment, patch lengths, line and local paths, power, thermal limits and restoration |

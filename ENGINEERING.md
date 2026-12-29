@@ -463,6 +463,12 @@ At 10 km and 30 dB OSNR, both directions reach -8.300216 dBm under the assumed l
 
 None of the 36 main-sweep candidates qualifies for release. Even with the original payload estimates, reserving full fan power brings the smallest mixed shelf to 713.42 W against the shared 500 W cap. Three frame inputs have changed. Reconcile those versions and repeat the study with revised Q8 heat and A18 intake geometry before drawing a cooling conclusion.
 
+## 2026-12-29 - X8 passive expansion and express routing
+
+[Revision A](docs/manuals/AL-TD-X16.pdf) follows a wavelength through successive eight-channel banks. We replayed 112 directional paths at 8, 16 and 32 channels. The tests rejected 129 adverse optical cases and 16 invalid strand schedules. The 24-channel row is calculated only. Its peak paired loss is 8.8312 dB at slot 24.
+
+At 32 channels the peak paired loss reaches 11.1312 dB, leaving 0.8688 dB against the 12 dB filter allocation. That reserve cannot establish a working link. All passive paths in the 30 km study fall below the assumed receiver floor. Reconcile the proposed rack allocation and recheck gain, noise and transient loading before admitting service.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
