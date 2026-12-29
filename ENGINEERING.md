@@ -477,6 +477,10 @@ At 32 channels the peak paired loss reaches 11.1312 dB, leaving 0.8688 dB agains
 
 The 167 services are candidates for further checks. In the P2188 optical study, the direct 40 km route and the switched route with 22 km and 18 km spans each went from 170 candidates to 167 after three removals. Adding amplification to the switched route excluded ten local services outside the amplifier band. That plan started with 160 candidates and retained 157 after three removals. None of these counts establishes delivered traffic.
 
+## 2026-12-29 - AX2 power and management spine
+
+[Revision A](docs/manuals/AL-TD-AX2-02-spine.pdf) maps 350 contact positions across 26 headers. The one-Q8 simulation passed all 108 electrical cases. All 108 full-population cases exceeded the power limits. All 60 flexible power routes failed the 22 mm bend-radius check. A revised route and a new clearance check are required before accepting that option.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
