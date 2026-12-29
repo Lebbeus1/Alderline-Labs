@@ -531,6 +531,10 @@ The original migration model estimated 511.22 W of site input for the internal l
 
 Each of four simulated one-way trunk cuts interrupted 18 services carrying 72 Gb/s. That left 672 Gb/s mapped to unaffected services. The study assumed no automatic transfer to a spare trunk. Check both directions after a repair before counting a service as restored.
 
+## 2026-12-29 - M8 eight-client rate mapping
+
+[Revision C](docs/manuals/AL-TD-M8.pdf) maps 42 services to 744 Gb/s per direction in the logical replay. Losing one access trunk left 24 services at 672 Gb/s. The access fibre register assigns branch 2 to Direct 07, while the two-trunk model needs that branch for the second A18 uplink. The patch conflict prevents integration of this configuration.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
