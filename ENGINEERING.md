@@ -461,7 +461,9 @@ At 10 km and 30 dB OSNR, both directions reach -8.300216 dBm under the assumed l
 
 [Revision A](docs/manuals/AL-TD-A06.pdf) covers the common plenum. We independently checked 1,728 main profiles and 216 limited-boost profiles from the simulated thermal records. At limited boost, 80 profiles failed the 75 °C test. Another 34 stayed below 75 °C but reached or exceeded the 70 °C A18 access limit. The remaining 102 met the original screening criteria.
 
-None of the 36 main-sweep candidates qualifies for release. Even with the original payload estimates, reserving full fan power brings the smallest mixed shelf to 713.42 W against the shared 500 W cap. Three frame inputs have changed. Reconcile those versions and repeat the study with revised Q8 heat and A18 intake geometry before drawing a cooling conclusion.
+Each inlet temperature accounted for 72 of the 216 limited-boost cases. The original checks passed 70 cases at 25 °C, 28 at 35 °C and four at 40 °C. These counts use the original heat and airflow assumptions.
+
+None of the 36 candidates from the main study qualifies for release. Reserving 357.46 W for the fans leaves 142.54 W of the 500 W budget for everything else. Even with the original payload estimates, the smallest mixed shelf requires 713.42 W in total. Three frame inputs have changed. Reconcile those versions and repeat the study with revised Q8 heat and A18 intake geometry before drawing a cooling conclusion.
 
 ## 2026-12-29 - X8 passive expansion and express routing
 
@@ -472,6 +474,8 @@ At 32 channels the peak paired loss reaches 11.1312 dB, leaving 0.8688 dB agains
 ## 2026-12-29 - Optical hub interface and allocation audit
 
 [Revision A](docs/manuals/AL-TD-H21S.pdf) distinguishes the proposed nine-channel example from the packed simulation. The ten directions each reach nine peers over 90 directional jumpers. The packed case uses all 320 direction and frequency combinations for 150 express and 20 local services. The simulated loss of feed A retains 167 services. The severe thermal case exceeds the 70 degree C switch limit by 2.51 degrees. Cooling and optical extinction remain open.
+
+The 167 services are candidates for further checks. In the P2188 optical study, the direct 40 km route and the switched route with 22 km and 18 km spans each went from 170 candidates to 167 after three removals. Adding amplification to the switched route excluded ten local services outside the amplifier band. That plan started with 160 candidates and retained 157 after three removals. None of these counts establishes delivered traffic.
 
 ## Keeping the record current
 
