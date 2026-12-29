@@ -559,6 +559,10 @@ In a separate fault test we hid five extra writes from the monitor. When the mod
 
 [Revision 1.0](docs/manuals/AL-TD-DCN.pdf) documents the simulated two-site management network. In 256 fault combinations, 12 writes committed and 244 were blocked. The simulated express path stayed unchanged throughout the sweep. In the startup probe, the controller gained ownership at 10 ms and first accepted a write at 11 ms. Physical interface ratings and field timing remain open.
 
+## 2026-12-29 - AX2 integration and dimensioning
+
+[Revision A](docs/manuals/AL-TD-INT.pdf) records why all six simulated loadouts failed integration. The draft pair exceeded the Q8 receive ceiling by 1.3 dB. Adding the patch panel reduced the excess to 0.700 dB. Substituting the modelled fan bank raised the single-pair shelf estimate to 456.373 W, within the 500 W rail limit but 56.373 W above the 400 W thermal screen. No service was admitted.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

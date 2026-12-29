@@ -4,6 +4,7 @@
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [AX2 integration and dimensioning](AL-TD-INT.pdf) | A · 53 pages | Six loadouts, rack and service drawings, optical margins, shelf power, thermal limits and fault tests |
 | [AX2 transport shelf](AL-TD-AX2.pdf) | A · 10 pages | Front elevation, mounting slots, rack gauge, cabinet clearances, population rules, contact datums and rear carrier |
 | [AX2 frame mechanical supplement](AL-TD-AX2-M1.pdf) | B · 18 pages | Front and plan views, bay tolerances, guide stops, tray travel and interference checks |
 | [Five-fan exhaust assembly](AL-TD-F05.pdf) | A · 58 pages | Rear cartridge drawings, control and tachometer interfaces, restart limits, pressure and cooling cases |
