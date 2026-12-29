@@ -15,6 +15,7 @@
 | [Q8 regulated power stage](AL-TD-P09.pdf) | A · 32 pages | Regulator circuits, stored energy, startup current, fault isolation, thermal limits and four-pair power budget |
 | [Q8 transport sled](AL-TD-Q8.pdf) | A · 14 pages | Eight-lane pin map, PCB layout, power tree, admission limits, cooling profiles and fault recovery |
 | [Removable 800G optics](AL-TD-O08.pdf) | D · 37 pages | Client and line connectors, eight-lane mapping, contact currents, optical limits, thermal profiles and directional faults |
+| [E24 external aggregation option](AL-TD-E24.pdf) | A · 50 pages | Legacy service mapping, eight-lane allocation, power, cooling and fault limits for the external shelf study |
 | [A18 aggregation sled](AL-TD-A18.pdf) | A · 31 pages | 1G and 10G client migration, two 100G trunks, port assignments, board layouts, queue limits and cooling |
 | [Cabling and patch register](AL-IC-CAB.pdf) | D · 31 pages | Duplex polarity, panel coordinates, passive bank routing, expansion tails and simulated patch checks |
 | [D1 site fibre panel](AL-TD-AX2-17-patch.pdf) | A · 28 pages | Front and rear port maps, sixteen fibre segments, bend and loss budgets, connector pitch and two-site optical limits |

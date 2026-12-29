@@ -521,6 +521,10 @@ Of the 96 cases, 76 met the loss limit but failed the leakage check. Another 16 
 
 [Revision D](docs/manuals/AL-TD-DCM.pdf) covers the simulated 80 km legacy link. With the cassette inserted, both directions passed the nominal and two tolerance cases at all 36 wavelengths. The model retained 2.3 dB of power margin. An extra 5 dB of loss reduced it to -2.7 dB. Bypass failed the legacy dispersion limit. The integration snapshot still references an older cassette manifest.
 
+## 2026-12-29 - E24 external aggregation option
+
+[Revision A](docs/manuals/AL-TD-E24.pdf) records the simulated migration of 24 one-gigabit, 12 ten-gigabit and six 100-gigabit services. Both configurations mapped 744 Gb/s per direction. Two external boxes freed four AX2 bays but added 2U and 150.43 W per endpoint. A18 remains the default for this service mix. The external enclosure, connectors and cooling remain unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
