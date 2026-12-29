@@ -447,6 +447,12 @@ With a 28 W load and 3.35 V source, one 10 milliohm branch in parallel with five
 
 For the simulated 60 km, four-channel path at 0.20 dB/km, 16.5 dB inline gain gives -7.5 dBm at the receiver. Reducing gain to 14 dB gives -10 dBm, leaving 1 dB below the cap and 3 dB above the floor. Check reference planes, loading transients and protection faults before considering a revised configuration.
 
+## 2026-12-29 - D1 site fibre panel
+
+[Revision A](docs/manuals/AL-TD-AX2-17-patch.pdf) traces eight directional paths through four local circuits. The 16 fibre segments total 3.451 m. An isolated replay reproduced 11 of 12 output files byte for byte. The remaining difference was the recorded R2 revision, with numerical results unchanged. The 6.25 mm panel pitch still fails rigid registration with the 8 mm interface.
+
+At 10 km and 30 dB OSNR, both directions reach -8.300216 dBm under the assumed losses. This exceeds the Q8 study cap by 0.699784 dB if the receive planes coincide. The calculated no-pad span range is approximately 12.799 to 28.799 km. Verify plane identity and connector registration before considering an integrated route.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
