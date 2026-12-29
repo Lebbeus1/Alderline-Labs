@@ -495,6 +495,10 @@ In a separate recovery test, we opened pin 10 at 1.250 ms. The simulation began 
 
 [Revision C](docs/manuals/AL-TD-R3.pdf) documents six directed transit paths. Four simplex jumpers connect the two switching cards. The north branch adds 2 dB of modelled loss. Of 60 optical cases, 44 had positive margin, four had zero and 12 had negative margin. Six of 16 thermal cases reached the trip threshold. The R2-X manifest differs from the recorded dependency. Integration remains open and the simulation demonstrated no payload delivery.
 
+## 2026-12-29 - AX2 supervisor pair
+
+[Revision 1.0](docs/manuals/AL-TD-S04.pdf) maps both 52-position docks. In the watchdog simulation, supervisor B released control at 114 ms and A took over at 117 ms. In a separate fault test with both ends falsely terminated, both controllers received permission to drive the bus at 16 through 19 ms. Exclusive control failed in that case. The restart test retained shelf slot identities and did not demonstrate controller replacement or configuration recovery.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

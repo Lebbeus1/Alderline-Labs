@@ -8,6 +8,7 @@
 | [AX2 frame mechanical supplement](AL-TD-AX2-M1.pdf) | B · 18 pages | Front and plan views, bay tolerances, guide stops, tray travel and interference checks |
 | [Ducts, baffles and heat paths](AL-TD-A06.pdf) | A · 40 pages | Common plenum geometry, Q8 and A18 loading, airflow, fan failures, thermal margins and power reservations |
 | [AX2 power and management spine](AL-TD-AX2-02-spine.pdf) | A · 35 pages | Mating sequence, contact maps, harness geometry, voltage drop and fault cases |
+| [AX2 supervisor pair](AL-TD-S04.pdf) | 1.0 · 46 pages | Carrier layout, active dock pin assignments, watchdog timing, authority transfer and replacement limits |
 | [Redundant supply cartridges](AL-TD-F03.pdf) | A · 24 pages | A/B power paths, terminal and board views, proposed 30-contact inserts, fault response and distribution losses |
 | [AX2 single 800G pair contact and protection study](AL-TD-AX2-07-pair.pdf) | A · 45 pages | Two 76-contact sockets, current sharing, startup and restart, stored energy, optical loss and service admission |
 | [800G two-site pair](AL-TD-P30.pdf) | A · 40 pages | Direct and CH16 express paths, patch geometry, traffic recovery, power and Q8 receiver limits. Both stored paths fail the current optical screen under the common-plane assumption. |
