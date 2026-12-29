@@ -517,6 +517,10 @@ Of the 96 cases, 76 met the loss limit but failed the leakage check. Another 16 
 
 [Revision A](docs/manuals/AL-TD-P09.pdf) compares the four-pair load of 238.21 W with the 228 W downstream allocation. All twelve simulated power cases exceeded that allocation. At the assumed 94% efficiency, the reference case requires 253.42 W at the input against an equivalent allowance of 242.55 W. Replaying 14 circuit simulations reproduced all 231 measurements with stored comparison values. The power and cooling limits remain unresolved.
 
+## 2026-12-29 - Dispersion compensation cassette
+
+[Revision D](docs/manuals/AL-TD-DCM.pdf) covers the simulated 80 km legacy link. With the cassette inserted, both directions passed the nominal and two tolerance cases at all 36 wavelengths. The model retained 2.3 dB of power margin. An extra 5 dB of loss reduced it to -2.7 dB. Bypass failed the legacy dispersion limit. The integration snapshot still references an older cassette manifest.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
