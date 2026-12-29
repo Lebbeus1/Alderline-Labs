@@ -563,6 +563,10 @@ In a separate fault test we hid five extra writes from the monitor. When the mod
 
 [Revision A](docs/manuals/AL-TD-INT.pdf) records why all six simulated loadouts failed integration. The draft pair exceeded the Q8 receive ceiling by 1.3 dB. Adding the patch panel reduced the excess to 0.700 dB. Substituting the modelled fan bank raised the single-pair shelf estimate to 456.373 W, within the 500 W rail limit but 56.373 W above the 400 W thermal screen. No service was admitted.
 
+## 2026-12-29 - Simulated commissioning
+
+[Revision C](docs/manuals/AL-IC-AX2.pdf) records a 30-tick simulation of the direct pair. Both directions matched the expected response, including 1.5 GB lost per direction during the test sequence. Five additional thermal rollback ticks delivered zero bytes. With 10 dB inline gain and coincident receiver reference planes, the CH16 study permits 8.650 to 10.107 dB of intermediate loss. The actual reference planes and upper receive limit remain open. Neither route is admitted for service.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

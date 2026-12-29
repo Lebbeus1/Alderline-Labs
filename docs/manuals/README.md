@@ -23,6 +23,7 @@
 | [E24 external aggregation option](AL-TD-E24.pdf) | A · 50 pages | Legacy service mapping, eight-lane allocation, power, cooling and fault limits for the external shelf study |
 | [Low-rate access optics and port map](AL-TD-A11.pdf) | A · 43 pages | Dual-rate access ports, uplink polarity, host contact maps, cage clearance, diagnostic readings and service profiles |
 | [A18 aggregation sled](AL-TD-A18.pdf) | A · 31 pages | 1G and 10G client migration, two 100G trunks, port assignments, board layouts, queue limits and cooling |
+| [Simulated commissioning](AL-IC-AX2.pdf) | C · 52 pages | Direct 800G pair and CH16 express procedures, optical limits, fault injection, rollback and stop conditions |
 | [Cabling and patch register](AL-IC-CAB.pdf) | D · 31 pages | Duplex polarity, panel coordinates, passive bank routing, expansion tails and simulated patch checks |
 | [D1 site fibre panel](AL-TD-AX2-17-patch.pdf) | A · 28 pages | Front and rear port maps, sixteen fibre segments, bend and loss budgets, connector pitch and two-site optical limits |
 | [Dispersion compensation cassette](AL-TD-DCM.pdf) | D · 34 pages | Legacy 10 Gb/s paths, coil selection, bypass behaviour, patch geometry, loss and dispersion budgets |
