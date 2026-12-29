@@ -535,6 +535,10 @@ Each of four simulated one-way trunk cuts interrupted 18 services carrying 72 Gb
 
 [Revision C](docs/manuals/AL-TD-M8.pdf) maps 42 services to 744 Gb/s per direction in the logical replay. Losing one access trunk left 24 services at 672 Gb/s. The access fibre register assigns branch 2 to Direct 07, while the two-trunk model needs that branch for the second A18 uplink. The patch conflict prevents integration of this configuration.
 
+## 2026-12-29 - Low-rate access optics and port map
+
+[Revision A](docs/manuals/AL-TD-A11.pdf) maps 18 access positions and two uplink cages. The single-bank simulation combines 12 one-gigabit and six ten-gigabit clients on one 72 Gb/s trunk with seven direct 100 Gb/s clients. The resulting 772 Gb/s profile uses branch 2 for Direct 07. The separate 744 Gb/s profile needs a second trunk there. The contact checks rejected 232 altered pad patterns. Installed clearance and thermal performance remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
