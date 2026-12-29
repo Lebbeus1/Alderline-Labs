@@ -539,6 +539,10 @@ Each of four simulated one-way trunk cuts interrupted 18 services carrying 72 Gb
 
 [Revision A](docs/manuals/AL-TD-A11.pdf) maps 18 access positions and two uplink cages. The single-bank simulation combines 12 one-gigabit and six ten-gigabit clients on one 72 Gb/s trunk with seven direct 100 Gb/s clients. The resulting 772 Gb/s profile uses branch 2 for Direct 07. The separate 744 Gb/s profile needs a second trunk there. The contact checks rejected 232 altered pad patterns. Installed clearance and thermal performance remain open.
 
+## 2026-12-29 - Five-fan exhaust assembly
+
+[Revision A](docs/manuals/AL-TD-F05.pdf) records 295 airflow simulations. Under the historical 2,700 W supply assumption, eight cases met both the 70 degree C target and supply limit. Forty-five met the 75 degree C ceiling and supply limit. The separate 500 W shelf study required 540.27 W for one Q8 pair, an A18, management and the full fan reservation. Reducing the reservation to 59 W per fan brought the total to 496.66 W without establishing adequate cooling.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

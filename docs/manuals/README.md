@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | [AX2 transport shelf](AL-TD-AX2.pdf) | A · 10 pages | Front elevation, mounting slots, rack gauge, cabinet clearances, population rules, contact datums and rear carrier |
 | [AX2 frame mechanical supplement](AL-TD-AX2-M1.pdf) | B · 18 pages | Front and plan views, bay tolerances, guide stops, tray travel and interference checks |
+| [Five-fan exhaust assembly](AL-TD-F05.pdf) | A · 58 pages | Rear cartridge drawings, control and tachometer interfaces, restart limits, pressure and cooling cases |
 | [Ducts, baffles and heat paths](AL-TD-A06.pdf) | A · 40 pages | Common plenum geometry, Q8 and A18 loading, airflow, fan failures, thermal margins and power reservations |
 | [AX2 power and management spine](AL-TD-AX2-02-spine.pdf) | A · 35 pages | Mating sequence, contact maps, harness geometry, voltage drop and fault cases |
 | [AX2 supervisor pair](AL-TD-S04.pdf) | 1.0 · 46 pages | Carrier layout, active dock pin assignments, watchdog timing, authority transfer and replacement limits |
