@@ -19,6 +19,7 @@
 | [X8 expansion and express cassette](AL-TD-X16.pdf) | A · 26 pages | Eight-channel additions, express patch directions, strand schedules, staged loss, mounting and migration limits |
 | [Optional line gain](AL-TD-A22.pdf) | A · 27 pages | Amplifier placement, noise and saturation, interlocks, thermal limits and Q8 receiver compatibility |
 | [R2 optical switch](AL-TD-R2.pdf) | A · 27 pages | Two-direction express paths, local add/drop, channel plans, protection, thermal limits and shelf conflicts |
+| [R3 north extension](AL-TD-R3.pdf) | C · 34 pages | Four passive jumpers, three-direction routing, optical margins, thermal trips and integration limits |
 | [Optical switching hub](AL-TD-H21.pdf) | A · 14 pages | Nine peers per direction, wavelength assignment, patch lengths, line and local paths, power, thermal limits and restoration |
 | [Variable attenuation stage](AL-TD-AX2-23.pdf) | A · 43 pages | Carrier layout, loss curve, monitor resolution, control faults and Q8 receive limits |
 | [Optical channel monitor](AL-TD-OCM.pdf) | A · 30 pages | Dual tap paths, detector response, channel alarms, calibration, tray layout, stale readings and route admission |

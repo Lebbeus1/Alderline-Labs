@@ -491,6 +491,10 @@ In a separate recovery test, we opened pin 10 at 1.250 ms. The simulation began 
 
 [Revision A](docs/manuals/AL-TD-AX2-23.pdf) checks 1,080 simulated receiver settings. Of the 503 that passed the earlier study, 342 exceed the Q8 upper limit of -9 dBm if both studies use the same receive plane. All 46 cases with a fitted attenuator exceed that limit under both control policies. The remaining 161 passes use no pad. The receive plane and mechanical support remain unverified.
 
+## 2026-12-29 - R3 north extension
+
+[Revision C](docs/manuals/AL-TD-R3.pdf) documents six directed transit paths. Four simplex jumpers connect the two switching cards. The north branch adds 2 dB of modelled loss. Of 60 optical cases, 44 had positive margin, four had zero and 12 had negative margin. Six of 16 thermal cases reached the trip threshold. The R2-X manifest differs from the recorded dependency. Integration remains open and the simulation demonstrated no payload delivery.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
