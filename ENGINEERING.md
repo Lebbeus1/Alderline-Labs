@@ -435,6 +435,12 @@ The difference matters even on a short route. With 6 dB of loss and a launch of 
 
 In a separate check of eight lanes in each direction, we accounted for all 144 test tags across nine scenarios. **72 reached the far end.** The healthy and recovered cases each delivered all 16 tags. Five one-way faults each delivered eight. A frequency mismatch and a removed optic each delivered none. These counts check how the model handles specific faults. They cannot establish a sustained delivery rate.
 
+## 2026-12-29 - Removable 800G optics
+
+[Revision D](docs/manuals/AL-TD-O08.pdf) maps eight client lanes to the line interface. An isolated replay of nine simulated states reproduced the traffic record exactly. Of 144 lane tags, 72 arrived, 32 were blocked at the sink, 24 had no launch and 16 failed on frequency mismatch. These counts describe selected fault cases and do not estimate a network loss rate.
+
+With a 28 W load and 3.35 V source, one 10 milliohm branch in parallel with five 12 milliohm branches drew 1.660 A. That exceeds the 1.5 A contact screen even though the module rail stayed within limits at 3.265 V. Check current sharing as well as rail voltage before accepting the interface. The recorded module grade remains FAIL. Physical qualification remains open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
