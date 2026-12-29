@@ -485,6 +485,10 @@ The 167 services are candidates for further checks. In the P2188 optical study, 
 
 [Revision A](docs/manuals/AL-TD-AX2-07-pair.pdf) records a simulated nominal line current of 1.430 A per supply contact. With a 110/95/95 percent bank split, pins 10 and 48 each exceeded the 1.5 A screen at 1.573 A despite total current below 9 A. With pin 10 open, pin 48 carried 2.875 A. The original 20 km optical case exceeded the revised receive limit by 2.2 dB. Pair admission remains open.
 
+## 2026-12-29 - Variable attenuation stage
+
+[Revision A](docs/manuals/AL-TD-AX2-23.pdf) checks 1,080 simulated receiver settings. Of the 503 that passed the earlier study, 342 exceed the Q8 upper limit of -9 dBm if both studies use the same receive plane. All 46 cases with a fitted attenuator exceed that limit under both control policies. The remaining 161 passes use no pad. The receive plane and mechanical support remain unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
