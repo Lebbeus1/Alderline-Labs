@@ -12,6 +12,7 @@
 | [Redundant supply cartridges](AL-TD-F03.pdf) | A · 24 pages | A/B power paths, terminal and board views, proposed 30-contact inserts, fault response and distribution losses |
 | [AX2 single 800G pair contact and protection study](AL-TD-AX2-07-pair.pdf) | A · 45 pages | Two 76-contact sockets, current sharing, startup and restart, stored energy, optical loss and service admission |
 | [800G two-site pair](AL-TD-P30.pdf) | A · 40 pages | Direct and CH16 express paths, patch geometry, traffic recovery, power and Q8 receiver limits. Both stored paths fail the current optical screen under the common-plane assumption. |
+| [Q8 regulated power stage](AL-TD-P09.pdf) | A · 32 pages | Regulator circuits, stored energy, startup current, fault isolation, thermal limits and four-pair power budget |
 | [Q8 transport sled](AL-TD-Q8.pdf) | A · 14 pages | Eight-lane pin map, PCB layout, power tree, admission limits, cooling profiles and fault recovery |
 | [Removable 800G optics](AL-TD-O08.pdf) | D · 37 pages | Client and line connectors, eight-lane mapping, contact currents, optical limits, thermal profiles and directional faults |
 | [A18 aggregation sled](AL-TD-A18.pdf) | A · 31 pages | 1G and 10G client migration, two 100G trunks, port assignments, board layouts, queue limits and cooling |

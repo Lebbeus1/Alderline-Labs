@@ -513,6 +513,10 @@ Of the 96 cases, 76 met the loss limit but failed the leakage check. Another 16 
 
 [Revision D](docs/manuals/AL-IC-CAB.pdf) traces the outbound and return fibres separately. The 10 km reference case gives -8.300216 dBm in both directions, 0.699784 dB above the Q8 upper limit. The panel and socket pitches match at 6.25 mm, but the two axes are displaced by 50 mm horizontally and 2 mm vertically. Both alignment and optical level checks fail.
 
+## 2026-12-29 - Q8 regulated power stage
+
+[Revision A](docs/manuals/AL-TD-P09.pdf) compares the four-pair load of 238.21 W with the 228 W downstream allocation. All twelve simulated power cases exceeded that allocation. At the assumed 94% efficiency, the reference case requires 253.42 W at the input against an equivalent allowance of 242.55 W. Replaying 14 circuit simulations reproduced all 231 measurements with stored comparison values. The power and cooling limits remain unresolved.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
