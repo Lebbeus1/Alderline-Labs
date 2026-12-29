@@ -547,6 +547,10 @@ Each of four simulated one-way trunk cuts interrupted 18 services carrying 72 Gb
 
 [Revision A](docs/manuals/AL-TD-R13.pdf) separates the 25-client protected profile from the 42-service aggregation profile. In the timing replay, revocation at read offset 1140 left 2,304 bytes already released. All 28 exported cords fell below the 24 mm local bend-radius threshold. Full-width gate equivalence and automatic recovery after repeated faults remain unverified.
 
+The P2171 and P2165 timing test used one read every 2 ns. The receiver released 32 samples of 72 bytes each from read 1,012 through read 1,136. Withdrawing permission at read 1,140 stopped the next sample. When permission expired at the first release instead, no bytes left the receiver.
+
+In a separate fault test we hid five extra writes from the monitor. When the model required independent confirmation and had none, it withheld all output. When it incorrectly trusted the monitor, it released all 18,000 bytes. The output had the same checksum as the normal recovery case. Checking the returned data alone could not reveal the missed writes. The next test needs an independent record of writes before release.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
