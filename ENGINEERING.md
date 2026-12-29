@@ -447,6 +447,10 @@ With a 28 W load and 3.35 V source, one 10 milliohm branch in parallel with five
 
 For the simulated 60 km, four-channel path at 0.20 dB/km, 16.5 dB inline gain gives -7.5 dBm at the receiver. Reducing gain to 14 dB gives -10 dBm, leaving 1 dB below the cap and 3 dB above the floor. Check reference planes, loading transients and protection faults before considering a revised configuration.
 
+Under the same assumption, the 46 cases above the ceiling included 27 of 48 inline amplifier choices and 19 of 30 receiver preamplifier choices. All four transmitter booster choices stayed at or below the ceiling. The groups cover different routes and loads, so these counts cannot establish which placement works best.
+
+The 1 dB margin on the four-channel route assumes equal gain across the channels. At 14 dB gain, both tested slopes across the band (−2 and +2 dB of tilt) brought the strongest channel to −9 dBm. That leaves no room for a further power increase when another channel switches off.
+
 ## 2026-12-29 - D1 site fibre panel
 
 [Revision A](docs/manuals/AL-TD-AX2-17-patch.pdf) traces eight directional paths through four local circuits. The 16 fibre segments total 3.451 m. An isolated replay reproduced 11 of 12 output files byte for byte. The remaining difference was the recorded R2 revision, with numerical results unchanged. The 6.25 mm panel pitch still fails rigid registration with the 8 mm interface.
