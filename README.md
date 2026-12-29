@@ -22,7 +22,7 @@ The models vary in detail. Some show individual contacts and traces, while other
 
 Alderline is a simulated optical network with its own family of equipment. We're designing the electronics inside each card, the chassis that powers and cools it, and the fibre routes that carry customer traffic between sites. We've worked with AI from day one, starting with a blank sheet.
 
-**Project status** · Simulation only · 44 equipment views · Direct and express paths replayed for 42 clients · All 240 passive paths fell short in the 30 km test
+**Project status** · Simulation only · 44 equipment views · Both replayed routes exceed the Q8 power limit if measured at the same receiver input
 
 [Timeline](#engineering-timeline) · [Engineering log](ENGINEERING.md) · [Product range](#product-range) · [Inside the hardware](#inside-the-hardware) · [Network](#the-optical-network) · [Testing](#testing-a-network-change) · [Roadmap](#roadmap)
 
@@ -48,7 +48,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Inspecting the equipment.** We added 44 views across 28 module studies. Select a filter channel to follow its fibre tails, or inspect the outer copper layers on an electrical board. |
 | **28 Dec** | **Restarting a two-site service.** In a separate 10 km simulation, each direction delivered 1.5 GB of the 3 GB offered over 30 ms. A patch fault exposed an early restart. The model now waits for two consecutive healthy samples. |
 | **28 Dec** | **When to start reading traffic.** Waiting for two blocks of data let the simulated receiver fill all 750 output slots in a short test. A clock pause still caused data loss. In a separate shelf study, lower fan power brought input below 500 W but left the access card too hot in some cases. |
-| **28 Dec** | **Passing through a middle site.** We modelled a wavelength crossing two fibre spans without terminating at the middle site. Adding 10 dB of gain brought both directions within the assumed power limits. In a separate hub test, requiring just 0.01 dB of extra power reserve blocked restoration in all five configurations. |
+| **28 Dec** | **Passing through a middle site.** A wavelength crossed two fibre spans without terminating at the middle site. Adding 10 dB of gain met the original model’s power limits. In a separate hub test, requiring just 0.01 dB of extra power reserve blocked restoration in all five configurations. |
 | **28 Dec** | **Keeping traffic in order.** After a 5.5 microsecond clock pause, a receiver with eight storage banks retained all 750 timing tags. Four banks retained 500. We still need to check the contents of the frames. |
 | **28 Dec** | **Following the last bytes.** On a 15 km route through an optical switch, the last eligible bytes arrived 75 microseconds after transmission stopped. Extending the observation let us distinguish traffic still in flight from traffic lost to a cut. |
 | **28 Dec** | **Testing a sudden load change.** One simulated contact briefly carried 1.623 A before settling below the 1.5 A limit. In a separate two-site test, an overload and reset blocked 200 MB of otherwise eligible traffic in each direction. |
@@ -57,6 +57,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **28 Dec** | **Checking the rack and sleds.** Two small mounting offsets combined to prevent a 6 mm gauge from fitting. Inside the shelf, the [frame study](docs/manuals/AL-TD-AX2-M1.pdf) found that both Q8 and A18 guides could push the connector ridges into each other at the assumed limits. |
 | **28 Dec** | **Finding the limits of the Q8 and R2.** Adding a fourth pair to the Q8 pushed estimated input power 25.4 W over its 228 W allocation. In a separate test, the R2 switch reserved up to 61 routes but delivered no traffic across 15 simulated events. |
 | **28 Dec** | **Expanding a filter bank.** We tested five layouts over 30 km without amplification. On channel 32, four linked F8 banks at each end lost 4.5 dB more than a single F32 at each end. Even the strongest signal arrived 5 dB below the receiver minimum. |
+| **28 Dec** | **Checking for too much light.** The [two-site review](docs/manuals/AL-TD-P30.pdf) found that the 10 km direct route exceeded the Q8 receiver ceiling by 1.30 dB and the 15 km express route by 0.65 dB if the models measure power at the same point. The earlier replay still shows when traffic could arrive. It cannot establish that the receiver could accept it. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
@@ -161,6 +162,7 @@ The important part is how we check that work. We keep the assumptions, inputs an
 
 ## What we are testing next
 
+- **Q8 receiver power.** Do the route and card models measure power at the same point, and do both directions meet the power and noise limits there?
 - **Two-site restart.** The replay assumes the clocks share a start time. How does clock drift affect the first frame to reach each receiver after reset?
 - **Shelf mounting.** How much clearance remains when we include rack post rotation, fastener heads and the weight of the installed shelf?
 - **Sled fit.** After reconciling five changed module revisions, can we keep the contacts engaged without the connector ridges colliding?

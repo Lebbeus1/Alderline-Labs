@@ -241,7 +241,7 @@ In a separate test with an 8.0008 ns output period and a 5.5 microsecond clock p
 
 ## 28 December 2026 | AX2-30 | Passing a wavelength through a middle site
 
-We simulated channel 16 crossing a middle site without local termination. The two fibre spans were 5 km and 10 km. Including the switch, patch leads and monitoring taps, received power fell 5.35 dB below the assumed minimum. Adding 10 dB of gain after the switch brought both directions within the power limits.
+We simulated channel 16 crossing a middle site without local termination. The two fibre spans were 5 km and 10 km. Including the switch, patch leads and monitoring taps, received power fell 5.35 dB below the assumed minimum. Adding 10 dB of gain after the switch met the original model’s limits. The later two-site review found that the resulting signal would exceed the Q8 ceiling at a common receiver input.
 
 The return path had less signal at the amplifier input. Its simulated optical signal-to-noise ratio cleared the target by only 0.55 dB, compared with 0.79 dB in the other direction. We checked 789 fault and recovery sequences. Losing amplification blocked the route. These were control and optical budget tests. No customer data passed through the model.
 
@@ -430,6 +430,10 @@ Recounting 90 route examples gave 58 candidates, 31 holds and one rejection. The
 [Revision A](docs/manuals/AL-TD-P30.pdf) separates the historical traffic demonstration from the current Q8 receiver check. Assuming a common receiver reference plane, the direct 10 km path reaches -7.700 dBm and the CH16 express path reaches -8.350216 dBm. Both exceed the simulated -9 dBm upper limit. Neither qualifies for duplex service under this assumption. The actual reference planes remain unverified.
 
 We ran 30 input cases against an isolated copy of the optical model. At 30 dB OSNR and -2 dBm launch, the direct calculation permits 7 to 11 dB total loss. The stored 5.7 dB loss falls outside that range. Confirm reference planes and repeat the two-direction test with the current dependencies before crediting traffic. Mechanical fit, thermal limits and integrated service remain unresolved.
+
+The difference matters even on a short route. With 6 dB of loss and a launch of -2 dBm, the simulated receiver sees -8 dBm. The earlier calculation allowed 800 Gb/s. Applying the Q8 ceiling blocked one direction, so the model could no longer count a two-way service.
+
+In a separate check of eight lanes in each direction, we accounted for all 144 test tags across nine scenarios. **72 reached the far end.** The healthy and recovered cases each delivered all 16 tags. Five one-way faults each delivered eight. A frequency mismatch and a removed optic each delivered none. These counts check how the model handles specific faults. They cannot establish a sustained delivery rate.
 
 ## Keeping the record current
 
