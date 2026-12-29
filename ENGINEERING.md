@@ -481,6 +481,10 @@ The 167 services are candidates for further checks. In the P2188 optical study, 
 
 [Revision A](docs/manuals/AL-TD-AX2-02-spine.pdf) maps 350 contact positions across 26 headers. The one-Q8 simulation passed all 108 electrical cases. All 108 full-population cases exceeded the power limits. All 60 flexible power routes failed the 22 mm bend-radius check. A revised route and a new clearance check are required before accepting that option.
 
+## 2026-12-29 - AX2 single 800G pair contact and protection study
+
+[Revision A](docs/manuals/AL-TD-AX2-07-pair.pdf) records a simulated nominal line current of 1.430 A per supply contact. With a 110/95/95 percent bank split, pins 10 and 48 each exceeded the 1.5 A screen at 1.573 A despite total current below 9 A. With pin 10 open, pin 48 carried 2.875 A. The original 20 km optical case exceeded the revised receive limit by 2.2 dB. Pair admission remains open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
