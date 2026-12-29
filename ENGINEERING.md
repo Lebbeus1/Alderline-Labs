@@ -469,6 +469,10 @@ None of the 36 main-sweep candidates qualifies for release. Even with the origin
 
 At 32 channels the peak paired loss reaches 11.1312 dB, leaving 0.8688 dB against the 12 dB filter allocation. That reserve cannot establish a working link. All passive paths in the 30 km study fall below the assumed receiver floor. Reconcile the proposed rack allocation and recheck gain, noise and transient loading before admitting service.
 
+## 2026-12-29 - Optical hub interface and allocation audit
+
+[Revision A](docs/manuals/AL-TD-H21S.pdf) distinguishes the proposed nine-channel example from the packed simulation. The ten directions each reach nine peers over 90 directional jumpers. The packed case uses all 320 direction and frequency combinations for 150 express and 20 local services. The simulated loss of feed A retains 167 services. The severe thermal case exceeds the 70 degree C switch limit by 2.51 degrees. Cooling and optical extinction remain open.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
