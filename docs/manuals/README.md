@@ -12,6 +12,7 @@
 | [Removable 800G optics](AL-TD-O08.pdf) | D · 37 pages | Client and line connectors, eight-lane mapping, contact currents, optical limits, thermal profiles and directional faults |
 | [A18 aggregation sled](AL-TD-A18.pdf) | A · 31 pages | 1G and 10G client migration, two 100G trunks, port assignments, board layouts, queue limits and cooling |
 | [External passive banks](AL-TD-PB15.pdf) | A · 20 pages | F8, F16 and F32 channel maps, expansion paths, patch polarity, spectral limits and link budgets |
+| [Optional line gain](AL-TD-A22.pdf) | A · 27 pages | Amplifier placement, noise and saturation, interlocks, thermal limits and Q8 receiver compatibility |
 | [R2 optical switch](AL-TD-R2.pdf) | A · 27 pages | Two-direction express paths, local add/drop, channel plans, protection, thermal limits and shelf conflicts |
 | [Optical switching hub](AL-TD-H21.pdf) | A · 14 pages | Nine peers per direction, wavelength assignment, patch lengths, line and local paths, power, thermal limits and restoration |
 | [Optical channel monitor](AL-TD-OCM.pdf) | A · 30 pages | Dual tap paths, detector response, channel alarms, calibration, tray layout, stale readings and route admission |

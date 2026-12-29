@@ -441,6 +441,12 @@ In a separate check of eight lanes in each direction, we accounted for all 144 t
 
 With a 28 W load and 3.35 V source, one 10 milliohm branch in parallel with five 12 milliohm branches drew 1.660 A. That exceeds the 1.5 A contact screen even though the module rail stayed within limits at 3.265 V. Check current sharing as well as rail voltage before accepting the interface. The recorded module grade remains FAIL. Physical qualification remains open.
 
+## 2026-12-29 - Optional line gain and Q8 compatibility
+
+[Revision A](docs/manuals/AL-TD-A22.pdf) records the historical amplifier choices and a separate Q8 receiver check. We reproduced all 180 planning decisions and 9,075 sweep settings. Of 82 selected active configurations, 46 exceed the Q8 study cap of -9 dBm if both models use the same receive plane. That assumption remains open.
+
+For the simulated 60 km, four-channel path at 0.20 dB/km, 16.5 dB inline gain gives -7.5 dBm at the receiver. Reducing gain to 14 dB gives -10 dBm, leaving 1 dB below the cap and 3 dB above the floor. Check reference planes, loading transients and protection faults before considering a revised configuration.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
