@@ -16,6 +16,7 @@
 | [Q8 regulated power stage](AL-TD-P09.pdf) | A · 32 pages | Regulator circuits, stored energy, startup current, fault isolation, thermal limits and four-pair power budget |
 | [Q8 transport sled](AL-TD-Q8.pdf) | A · 14 pages | Eight-lane pin map, PCB layout, power tree, admission limits, cooling profiles and fault recovery |
 | [Removable 800G optics](AL-TD-O08.pdf) | D · 37 pages | Client and line connectors, eight-lane mapping, contact currents, optical limits, thermal profiles and directional faults |
+| [Customer distribution shelf](AL-TD-CUST.pdf) | D · 59 pages | Front and rear optical positions, protected client routes, migration, thermal limits and service isolation |
 | [Protected receive selector and buffers](AL-TD-R13.pdf) | A · 66 pages | Dual receive paths, timing, buffer depth, repair behaviour, fault exposure and cable clearance |
 | [M8 eight-client rate mapping](AL-TD-M8.pdf) | C · 46 pages | Two access trunks, six native clients, lane maps, frame overhead, fault isolation and patch conflicts |
 | [E24 external aggregation option](AL-TD-E24.pdf) | A · 50 pages | Legacy service mapping, eight-lane allocation, power, cooling and fault limits for the external shelf study |

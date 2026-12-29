@@ -551,6 +551,10 @@ The P2171 and P2165 timing test used one read every 2 ns. The receiver released 
 
 In a separate fault test we hid five extra writes from the monitor. When the model required independent confirmation and had none, it withheld all output. When it incorrectly trusted the monitor, it released all 18,000 bytes. The output had the same checksum as the normal recovery case. Checking the returned data alone could not reveal the missed writes. The next test needs an independent record of writes before release.
 
+## 2026-12-29 - Customer distribution shelf
+
+[Revision D](docs/manuals/AL-TD-CUST.pdf) maps 94 optical positions and 200 simulated routes for 25 clients. Unique payload is 772 Gb/s per direction. Two protected copies reserve 1,550.176 Gb/s including framing across two 800 Gb/s lines. Each line has 24.912 Gb/s of headroom. The route checks rejected all 11 deliberately altered records. Physical integration and lossless switching remain unverified.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
