@@ -2,6 +2,18 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Search all 38 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+
+## Equipment revisions
+
+A revision applies only to the named component. The earlier platform and integration reports remain available below.
+
+| Document | Revision | Contents |
+| --- | --- | --- |
+| [DC transfer deck](AL-TD-DB13F.pdf) | A · 19 pages | Six-layer storage board, formed capacitor leads, isolated transfer terminals, 4 and 8 ms interruptions and ageing limits. |
+
+## Platform and subsystem studies
+
 | Document | Revision | Contents |
 | --- | --- | --- |
 | [AX2 platform baseline](AL-TD-AX2-BASE.pdf) | A · 59 pages | Product register, shelf profiles, slot and connector drawings, power accounting and compatibility tests |

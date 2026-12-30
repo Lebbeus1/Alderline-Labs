@@ -1,6 +1,6 @@
 # Alderline engineering log
 
-[Back to Alderline](README.md) · Recorded through 28 December 2026
+[Back to Alderline](README.md) · Recorded through 30 December 2026
 
 This log brings together work on the network, electronics, optics and application. The study numbers identify individual experiments, including experiments that failed. They are neither release numbers nor a measure of completion. All results below come from software or simulation.
 
@@ -580,6 +580,16 @@ Reserving the full 228 W for the Q8 instead of the estimated 66.91 W for one pai
 ## 2026-12-29 - AX2 platform baseline
 
 [Revision A](docs/manuals/AL-TD-AX2-BASE.pdf) sets out the interface rules for 32 simulated module records. All 32 passed structural validation, and the validator rejected all 27 adverse cases. All six integrated configurations still failed their dependency checks. The 334.6 W example covers one Q8, one A18 and two supervisors. It excludes fans and cannot establish a complete shelf budget.
+
+## 30 Dec 2026 · DB13F · DC transfer deck
+
+The upper transfer deck carries four 2,200 µF capacitor positions and separates the input link, secondary bus and floating store. An independent refill and board-to-schematic check reported no findings on the enabled rules. Section 11 lists nine disabled checks.
+
+The proposed 15 mm formed lead has 0.048 mm of remaining length at the limiting corner. The tighter pitch screen cleared 4,096 samples. The wider pitch case missed 1,640. The projected vent clearance is 4.35 mm after allowances. Body-to-copper distance is 1.185 mm against a 2 mm preference.
+
+With 88–90% transfer efficiency imposed, 73 of 8,448 tray results reached the storage cutoff, all during 8 ms interruptions. With 94–96% imposed, 25,344 pairs settled across six controller settings. These are different input groups. The latter still includes a 4.752 mF low-capacity corner below the separate 4.985 mF admission floor. Retain the rejection and test the complete charge and transfer circuit. The earlier shelf integration result is unchanged.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#DB13F) · [Illustrated manual, issue A](docs/manuals/AL-TD-DB13F.pdf)
 
 ## Keeping the record current
 

@@ -2,7 +2,7 @@
 
 **Optical network engineering in simulation**
 
-**[Technical library](docs/manuals/README.md)** | [AX2 shelf (PDF)](docs/manuals/AL-TD-AX2.pdf) | [Q8 transport sled (PDF)](docs/manuals/AL-TD-Q8.pdf) | [R2 optical switch (PDF)](docs/manuals/AL-TD-R2.pdf) | [Optical hub (PDF)](docs/manuals/AL-TD-H21.pdf)
+**[Equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** | [Technical library](docs/manuals/README.md) | [AX2 shelf (PDF)](docs/manuals/AL-TD-AX2.pdf) | [Q8 transport sled (PDF)](docs/manuals/AL-TD-Q8.pdf) | [R2 optical switch (PDF)](docs/manuals/AL-TD-R2.pdf) | [Optical hub (PDF)](docs/manuals/AL-TD-H21.pdf)
 
 [![Alderline AX2 optical junction with the lid, fan bank, chassis and plug-in modules separated](images/ax2-exploded.png)](https://lebbeus1.github.io/Alderline-Labs/)
 
@@ -29,6 +29,14 @@ Alderline is a simulated optical network with its own family of equipment. We're
 The sites, routes, equipment designs and customer services are synthetic. That gives us the freedom to change a board, reroute a wavelength or take a whole site out of service and repeat the experiment under the same conditions.
 
 Alderline is a living engineering project. Some parts run today as interactive exercises. Others exist as circuit designs, simulations or proposals that still need to be brought together.
+
+## Component development
+
+[Search the 38 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,410 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
+
+| New equipment study | What the drawings and tests cover |
+| --- | --- |
+| **[DB13F · DC transfer deck](https://lebbeus1.github.io/Alderline-Labs/equipment/#DB13F)** | Six-layer storage board, formed capacitor leads, isolated transfer terminals, 4 and 8 ms interruptions and ageing limits. [Open PDF](docs/manuals/AL-TD-DB13F.pdf) |
 
 ## Engineering timeline
 
@@ -66,6 +74,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **29 Dec** | **Checking the fibre map.** The 42-service plan needs a second A18 trunk on branch 2. The existing map uses that branch for a direct 100 Gb/s client. We need a separate patch plan before we can test all 42 services together. |
 | **29 Dec** | **Stopping receiver output.** In a separate [receiver simulation](docs/manuals/AL-TD-R13.pdf), withdrawing permission stopped further output. By then the receiver had already released 2,304 bytes. |
 | **29 Dec** | **Testing the assembled shelf.** In the [integration study](docs/manuals/AL-TD-INT.pdf), a single transport pair, its controllers and the fans at full speed needed 456 W. That fit the 500 W electrical budget but exceeded the 400 W cooling limit if all input power became heat inside the shelf. |
+| **30 Dec** | The [six-layer transfer deck](docs/manuals/AL-TD-DB13F.pdf) cleared the tighter lead-pitch screen. A whole-bank reading missed 36 disconnect profiles. Individual branch checks caught them in simulation. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
