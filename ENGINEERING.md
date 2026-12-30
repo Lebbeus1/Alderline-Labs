@@ -621,6 +621,16 @@ No 80 × 52 × 7.8 mm box cleared the 152,628 sampled positions on side A. Eight
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH3) · [Illustrated manual, issue A](docs/manuals/AL-TD-CH3.pdf)
 
+## 30 Dec 2026 · LD3 · L9D line degree
+
+The D03 assembly checks 465 installed bodies and 31,287 selected comparisons. LC1 agrees at 539 electrical pads and two isolated anchors. The key rejects reversal, but the 16 mm tool strikes the right side and 16 of 72 bore trials touch or bind. Enabled layout and electrical checks returned no findings.
+
+The 2,376 selected optical cases meet the scalar windows. The broad set holds 5,712 of 10,206. A second supervisory filter improves the pilot-to-leakage ratio by 29.4 dB in one test. The weaker pilot still misses its reserve. Confirm the physical switch map, broadband response, receiver and cooling before integration.
+
+Replayed 184 rejected starts. A separate 82 W staged-load proposal clears 2,304 normal calculations, then misses 1,161 with a 1 V dip. The 33 mΩ subset with ideal reverse blocking leaves 2.18 μs beyond a proposed 10 μs turn-off. Verify the switch, supply transient and receiver protection in hardware.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#LD3) · [Illustrated manual, issue A](docs/manuals/AL-TD-LD3.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

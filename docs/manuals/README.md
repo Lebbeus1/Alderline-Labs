@@ -2,7 +2,7 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
-**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Search all 41 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Search all 42 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
 ## Equipment revisions
 
@@ -10,6 +10,7 @@ A revision applies only to the named component. The earlier platform and integra
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [L9D line degree](AL-TD-LD3.pdf) | A · 21 pages | A two-position optical module with nine branches, two gain engines and a separate controller. Board orientation, receiver isolation, power sequencing and tool access. |
 | [Storage charger](AL-TD-CH3.pdf) | A · 17 pages | One four-layer charger per tray. Control inputs, first charge, reset timing, shared power, metering errors and the failed installation search. |
 | [Storage transfer converter](AL-TD-B13J.pdf) | A · 17 pages | Four-switch transfer path, two filtered ports, disconnects, component placement, heat and installed airflow. Includes six circuit and test drawings. |
 | [Cooling return and inlet seals](AL-TD-D13S.pdf) | A · 14 pages | Fixed guide, stepped opening, two frame seals and eight-contact entry. Includes the section study, load cases and original full-size drawings. |
