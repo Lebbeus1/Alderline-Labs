@@ -649,6 +649,16 @@ The three-layer CL4 floor preserves the 1 mm envelope. At sustained loss with 0.
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH4) · [Illustrated manual, issue A](docs/manuals/AL-TD-CH4.pdf)
 
+## 30 Dec 2026 · TP8 · T8 and T8D transport
+
+The 675 and 687 solid transport assemblies clear their local rigid envelopes. The two carriers, three host generations, supply and interlock returned no findings on the enabled electrical and layout checks. The selected host gives a calculated 102.75 fF per signal land. The nominal 70 Ω transition with 170 pH series compensation passes, but only 79 of 243 variations clear the same limits.
+
+A 70 fF target with 58 Ω and 125 pH passes 243 calculated combinations. Shortening the land sufficiently has no joint qualification. Retain the existing land until the actual socket, joint and field solution are available.
+
+All 2,304 selected static line-feed cases pass. A fast step exceeds 1.50 A. The interlock eliminates static overlap in 2,097,152 vectors but misses six short inhibits. Only 12 of 24 thermal cases pass. Verify power, loss of feedback, heat removal and both electrical groups before service testing.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#TP8) · [Illustrated manual, issue A](docs/manuals/AL-TD-TP8.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

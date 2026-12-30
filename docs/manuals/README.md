@@ -2,7 +2,7 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
-**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Search all 44 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Search all 45 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
 ## Equipment revisions
 
@@ -10,6 +10,7 @@ A revision applies only to the named component. The earlier platform and integra
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [T8 and T8D transport](AL-TD-TP8.pdf) | A · 21 pages | 800G coherent transport, two 400G client interfaces, host geometry, supply limits and optical interlocks. |
 | [CH4 under-tray charger](AL-TD-CH4.pdf) | A · 21 pages | Revised four-layer storage charger, staged installation under the transfer stage, sensing accuracy, recovery and a three-layer floor option. |
 | [F48 passive filter banks](AL-TD-F48.pdf) | A · 17 pages | Two fixed 48-channel banks. Complete channel register, removable case, duplex adapter sections, line limits, signal width and aggregate isolation. |
 | [L9D line degree](AL-TD-LD3.pdf) | A · 21 pages | A two-position optical module with nine branches, two gain engines and a separate controller. Board orientation, receiver isolation, power sequencing and tool access. |
