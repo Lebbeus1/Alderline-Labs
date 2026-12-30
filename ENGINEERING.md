@@ -719,6 +719,16 @@ The DG1 circuit has 128 contacts. Enabled board and schematic checks have no fin
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#SA2) · [Illustrated manual, issue A](docs/manuals/AL-TD-SA2.pdf)
 
+## 30 Dec 2026 · B13K · Storage protection
+
+The revised upper circuit has 77 parts and 28 lower contacts. Both 1,188-solid assemblies reopen with 0.510 mm nearest clearance, but a rigid rotation shifts all 11 interfaces by up to 33.90 mm. The lower circuit needs a new power and return layout.
+
+The selected aged storage and 4.86 W charger clear 15,104 averaged interruptions and 3,648 selected switched witnesses. Peak LINK current reaches 11.5 A. At 0.7455 fan command the 2,268 airflow cases leave 0.042 K of exhaust margin. The faster command, 41 °C inlet and loss of a third barrier expose failures.
+
+One of 87 intended switching cases fails in the revised set. The 72.909 V cold winding result changes with time step. The forced output fault and delayed winding trip also remain open.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13K) · [Illustrated manual, issue A](docs/manuals/AL-TD-B13K.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
