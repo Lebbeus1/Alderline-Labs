@@ -729,6 +729,16 @@ One of 87 intended switching cases fails in the revised set. The 72.909 V cold w
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13K) · [Illustrated manual, issue A](docs/manuals/AL-TD-B13K.pdf)
 
+## 30 Dec 2026 · EC1 · Equipment shutdown
+
+Both host board pairs reopen in the carrier. Changed LS4D bodies have a nearest nominal separation of 1.940 mm. The buffered LS4C alternative has 1.160 mm. The proposed 220 Ω source passes 36 of 36 driven cases but leaves LS4C below its input threshold. LS4D remains the candidate. The carrier still lacks that resistor.
+
+PR1 blocks the six earlier unintended starts across the recorded recovery traces. The logic comparison covers 66,432 transitions. PR1B tolerates a single lost pull-up. A final pad break, simultaneous bias loss or a short to return defeats this circuit.
+
+B13P reduces the severe live-short peak from 33.830 to 19.870 A. It still misses the 11.5 A operating limit for 8.882 µs. At 0.82 W bias the low ceiling leaves only 0.247 mA per tray. The earlier cold peak changes with simulation settings and remains unresolved.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#EC1) · [Illustrated manual, issue A](docs/manuals/AL-TD-EC1.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

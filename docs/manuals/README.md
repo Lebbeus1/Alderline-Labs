@@ -2,7 +2,7 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
-**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 53 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 54 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
 ## Equipment revisions
 
@@ -10,6 +10,7 @@ A revision applies only to the named component. The earlier platform and integra
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [Equipment shutdown](AL-TD-EC1.pdf) | A · 20 pages | LS4D and LS4C host boards, PR1 selector control, PR1B terminal bias and B13P power protection. |
 | [Storage protection](AL-TD-B13K.pdf) | A · 16 pages | B13K transfer guard, upper board, lower electrical interfaces, aged storage and two-tray airflow. |
 | [Selective add and drop](AL-TD-SA2.pdf) | A · 19 pages | SA2 active receive option for one of six local users, shared direction loading and the DG1 interlock circuit. |
 | [Client and line cards](AL-TD-MP1.pdf) | A · 23 pages | L100 and LS4 module hosts, T1 dedicated transport, T4 and F4 client mapping, R4 regeneration and power limits. |
