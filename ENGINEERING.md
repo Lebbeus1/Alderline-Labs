@@ -591,6 +591,16 @@ With 88–90% transfer efficiency imposed, 73 of 8,448 tray results reached the 
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#DB13F) · [Illustrated manual, issue A](docs/manuals/AL-TD-DB13F.pdf)
 
+## 30 Dec 2026 · D13S · Cooling return and inlet seals
+
+The revised inlet keeps the original blade and pin positions. A recess preserves the eight contacts while a thicker perimeter supports the groove. The model checked 3,759 pairs around the six changed solids and a further 1,548 against the tray assembly. It found no positive interference above the stated threshold.
+
+With a 0.040 mm height loss the earlier D13R calculation counted eight zero-compression contacts. Correcting it gives 40 of 64. D13S meets all section criteria at the 256 specified, lift, set and combined corners. Both more severe probes still fail.
+
+The separate D13R pressure model passes 8,748 selected points for the transfer deck under assumed joint leakage. The 0.03724 K minimum rise margin and 32 failures in 102 additional probes prevent admission. Verify leakage, sealing force, thermal loads and service motion with the production geometry.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#D13S) · [Illustrated manual, issue A](docs/manuals/AL-TD-D13S.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
