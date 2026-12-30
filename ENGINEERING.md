@@ -601,6 +601,16 @@ The separate D13R pressure model passes 8,748 selected points for the transfer d
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#D13S) · [Illustrated manual, issue A](docs/manuals/AL-TD-D13S.pdf)
 
+## 30 Dec 2026 · B13J · Storage transfer converter
+
+The period model settled 345,168 distinct state and controller combinations. Adding both port filters and a 2 W loss allowance gave a minimum bridge energy ratio of 96.10% over 2,724 selected replays. Six switching windows exceeded the earlier local loss estimate. The undamped case reached 104.23 V and the shorted high side reached 24.75 A in 10 µs.
+
+The placement model has 100 body and mounting positions. Its physical pads, routing and power pin assignments remain open. Checking 107 groups against the revised 887-solid assembly found ten intended contacts and no unexpected interference. The wider tolerance case misses by 0.04 mm.
+
+The fitted airflow calculation accounts for the smaller lower passage and the feed-seal perimeter. All 2,916 reference cases retained the 4.6 W charging grant. A third jam failed eight cases. A 5 W request fell short in 324. Include the charging assembly in the physical model, coordinate the disconnect with its clamp and repeat the coupled fault and thermal tests.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13J) · [Illustrated manual, issue A](docs/manuals/AL-TD-B13J.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
