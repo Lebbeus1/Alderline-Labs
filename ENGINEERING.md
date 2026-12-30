@@ -631,6 +631,14 @@ Replayed 184 rejected starts. A separate 82 W staged-load proposal clears 2,304 
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#LD3) · [Illustrated manual, issue A](docs/manuals/AL-TD-LD3.pdf)
 
+## 30 Dec 2026 · F48 · F48 passive filter banks
+
+Both external 1U banks keep all 48 fixed channel pairs and a common pair. The revised 532-solid tray uses the original openings. The first adapter, filter-stop and lid trials held 10,682, four and 54 cases. Revised geometry clears the 15,876 adapter, 192 filter-case and 54 lid calculations. Confirm structural retention, load transfer and axial tolerances.
+
+The active interval admits 87 of 96 full 50 GHz allocations. At 193.300 THz a 200 GHz carrier on the same fibre removes five more positions. The 82 remaining are frequency candidates only. A 37.5 GHz signal exceeds the trial 1 dB width with the wider offsets. The 5,760 width cases, 588 rejection cases and 108 loss comparisons leave joint response, power under load and receiver testing open.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#F48) · [Illustrated manual, issue A](docs/manuals/AL-TD-F48.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

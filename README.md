@@ -32,10 +32,11 @@ Alderline is a living engineering project. Some parts run today as interactive e
 
 ## Component development
 
-[Search the 42 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,479 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
+[Search the 43 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,496 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
 
 | New equipment study | What the drawings and tests cover |
 | --- | --- |
+| **[F48 · F48 passive filter banks](https://lebbeus1.github.io/Alderline-Labs/equipment/#F48)** | Two fixed 48-channel banks. Complete channel register, removable case, duplex adapter sections, line limits, signal width and aggregate isolation. [Open PDF](docs/manuals/AL-TD-F48.pdf) |
 | **[LD3 · L9D line degree](https://lebbeus1.github.io/Alderline-Labs/equipment/#LD3)** | A two-position optical module with nine branches, two gain engines and a separate controller. Board orientation, receiver isolation, power sequencing and tool access. [Open PDF](docs/manuals/AL-TD-LD3.pdf) |
 | **[CH3 · Storage charger](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH3)** | One four-layer charger per tray. Control inputs, first charge, reset timing, shared power, metering errors and the failed installation search. [Open PDF](docs/manuals/AL-TD-CH3.pdf) |
 | **[B13J · Storage transfer converter](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13J)** | Four-switch transfer path, two filtered ports, disconnects, component placement, heat and installed airflow. Includes six circuit and test drawings. [Open PDF](docs/manuals/AL-TD-B13J.pdf) |
@@ -83,6 +84,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **30 Dec** | The [storage transfer converter](docs/manuals/AL-TD-B13J.pdf) settled through the selected 4 and 8 ms gaps. The fitted cooling study retained a 0.0453 K rise margin at the 4.60 W charging request. The disconnect fault remains open. |
 | **30 Dec** | The [storage charger](docs/manuals/AL-TD-CH3.pdf) passed the selected electrical recovery tests with a shorter reset. The board still clashes with the tray. The manual records all eight rejected placements. |
 | **30 Dec** | The [L9D line degree](docs/manuals/AL-TD-LD3.pdf) now has a corrected control-board orientation, a numbered port map and separate tests for gain, pilot isolation and power interruption. |
+| **30 Dec** | [F48 passive filter banks](docs/manuals/AL-TD-F48.pdf) now include a 96-position frequency register. The shared line interval covers 87 complete allocations. Five overlap the 200 GHz example. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
