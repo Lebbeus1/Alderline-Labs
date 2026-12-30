@@ -32,16 +32,16 @@ Alderline is a living engineering project. Some parts run today as interactive e
 
 ## Component development
 
-[Search the 51 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,707 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
+[Search the 52 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,726 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
 
 | New equipment study | What the drawings and tests cover |
 | --- | --- |
+| **[SA2 · Selective add and drop](https://lebbeus1.github.io/Alderline-Labs/equipment/#SA2)** | SA2 active receive option for one of six local users, shared direction loading and the DG1 interlock circuit. [Open PDF](docs/manuals/AL-TD-SA2.pdf) |
 | **[MP1 · Client and line cards](https://lebbeus1.github.io/Alderline-Labs/equipment/#MP1)** | L100 and LS4 module hosts, T1 dedicated transport, T4 and F4 client mapping, R4 regeneration and power limits. [Open PDF](docs/manuals/AL-TD-MP1.pdf) |
 | **[BP1 · Photonics development](https://lebbeus1.github.io/Alderline-Labs/equipment/#BP1)** | Modulator control and RF transitions for LN6, PHC, HT6, HT12, RF4, T8X and T8L. [Open PDF](docs/manuals/AL-TD-BP1.pdf) |
 | **[BT1 · Transport carriers](https://lebbeus1.github.io/Alderline-Labs/equipment/#BT1)** | Client adaptation and regeneration for T8, T8D, T4, F4, T1, L100, R4 and M8. [Open PDF](docs/manuals/AL-TD-BT1.pdf) |
 | **[BS1 · Shelf control boards](https://lebbeus1.github.io/Alderline-Labs/equipment/#BS1)** | Control, power sensing and cooling for CTRL, SP8, FENCE, PWR, FAN, AIR, DCN, CP8, R2, R3 and SG2. [Open PDF](docs/manuals/AL-TD-BS1.pdf) |
 | **[BO1 · Optical control boards](https://lebbeus1.github.io/Alderline-Labs/equipment/#BO1)** | Line control and shared optical functions for L9, L20, M6, W24, MON, GAIN, ATT, OSC, SEL and DEG. [Open PDF](docs/manuals/AL-TD-BO1.pdf) |
-| **[AD1 · M6D shared access](https://lebbeus1.github.io/Alderline-Labs/equipment/#AD1)** | Eight degree pairs and six tunable local pairs, switch selection, AC1 electronics, retention, power and unwanted light. [Open PDF](docs/manuals/AL-TD-AD1.pdf) |
 
 ## Engineering timeline
 
@@ -93,6 +93,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **30 Dec** | The [transport carriers reference](docs/manuals/AL-TD-BT1.pdf) adds 8 board profiles, 904 contact positions and 8 dimension sheets. |
 | **30 Dec** | The [photonics development reference](docs/manuals/AL-TD-BP1.pdf) adds 7 board profiles, 556 contact positions and 7 dimension sheets. |
 | **30 Dec** | The [service-card manual](docs/manuals/AL-TD-MP1.pdf) adds five service functions, eight circuit variants, two seated client hosts and the clock and payload tests. |
+| **30 Dec** | The [SA2 selector guide](docs/manuals/AL-TD-SA2.pdf) examines a receive stage on one local port. It preserves failed mixed loads, active-stage restart and regulator limits. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 

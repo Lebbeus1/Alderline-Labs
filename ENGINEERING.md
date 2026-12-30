@@ -709,6 +709,16 @@ The original four-pair line interface carries 103.125 Gb/s against 111.809974 Gb
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#MP1) · [Illustrated manual, issue A](docs/manuals/AL-TD-MP1.pdf)
 
+## 30 Dec 2026 · SA2 · Selective add and drop
+
+A 280-solid study adds DG1 and an optional receive stage after selection at T01. A new line command law clears 192 of 192 assisted T4 and 136 of 192 assisted T8 drops before interference. The revised input boundary is unqualified. A shared direction with one T8 and up to five T4 users passes 114 of 270 scalar cases. Requiring another 0.50 dB in both receiver level and quality leaves 87.
+
+The adaptive six-slot detector screen requires 57.0 dB of absolute blocking. The separate single-slot interference bound reaches 61.75 dB for a 0.50 dB depression. Reproduce both on the ordered optical parts.
+
+The DG1 circuit has 128 contacts. Enabled board and schematic checks have no findings. The original logic still restarts in six steps without a fresh acknowledgement. Ten of 144 rail combinations fail and the proposed U8 hole has insufficient margin.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#SA2) · [Illustrated manual, issue A](docs/manuals/AL-TD-SA2.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

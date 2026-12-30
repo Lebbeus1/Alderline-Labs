@@ -2,7 +2,7 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
-**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 51 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 52 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
 ## Equipment revisions
 
@@ -10,6 +10,7 @@ A revision applies only to the named component. The earlier platform and integra
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [Selective add and drop](AL-TD-SA2.pdf) | A · 19 pages | SA2 active receive option for one of six local users, shared direction loading and the DG1 interlock circuit. |
 | [Client and line cards](AL-TD-MP1.pdf) | A · 23 pages | L100 and LS4 module hosts, T1 dedicated transport, T4 and F4 client mapping, R4 regeneration and power limits. |
 | [Photonics development](AL-TD-BP1.pdf) | A · 25 pages | Modulator control and RF transitions for LN6, PHC, HT6, HT12, RF4, T8X and T8L. |
 | [Transport carriers](AL-TD-BT1.pdf) | A · 29 pages | Client adaptation and regeneration for T8, T8D, T4, F4, T1, L100, R4 and M8. |
