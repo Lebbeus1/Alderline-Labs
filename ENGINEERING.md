@@ -659,6 +659,14 @@ All 2,304 selected static line-feed cases pass. A fast step exceeds 1.50 A. The 
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#TP8) · [Illustrated manual, issue A](docs/manuals/AL-TD-TP8.pdf)
 
+## 30 Dec 2026 · AD1 · M6D shared access
+
+Both shared and unicast packages clear the nominal local study. The two optical functions are distinct. The 192 stage cases retain the corrected line assembly. The shared configuration fails both directions. The single-user alternative clears 19 drop and 24 add cases but cannot share a degree. A weak monitored 800G drop needs 13.45 dB more power and 1.94 dB more noise margin.
+
+The AC1 board has 526 electrical contacts and two attachment tabs. Enabled rule checks returned no findings. The power converter, protection and controller behaviour remain open. A 727-point blocking study evaluates all 1,024 detector thresholds per point. At eight degrees the required absolute rejection increases from 42.4 dB with one wavelength to 51.9 dB with nine. Verify loaded blocking, detector faults and assembly restraint before admitting an engine.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#AD1) · [Illustrated manual, issue A](docs/manuals/AL-TD-AD1.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

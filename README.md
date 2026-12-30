@@ -32,16 +32,16 @@ Alderline is a living engineering project. Some parts run today as interactive e
 
 ## Component development
 
-[Search the 45 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,538 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
+[Search the 46 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,559 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
 
 | New equipment study | What the drawings and tests cover |
 | --- | --- |
+| **[AD1 · M6D shared access](https://lebbeus1.github.io/Alderline-Labs/equipment/#AD1)** | Eight degree pairs and six tunable local pairs, switch selection, AC1 electronics, retention, power and unwanted light. [Open PDF](docs/manuals/AL-TD-AD1.pdf) |
 | **[TP8 · T8 and T8D transport](https://lebbeus1.github.io/Alderline-Labs/equipment/#TP8)** | 800G coherent transport, two 400G client interfaces, host geometry, supply limits and optical interlocks. [Open PDF](docs/manuals/AL-TD-TP8.pdf) |
 | **[CH4 · CH4 under-tray charger](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH4)** | Revised four-layer storage charger, staged installation under the transfer stage, sensing accuracy, recovery and a three-layer floor option. [Open PDF](docs/manuals/AL-TD-CH4.pdf) |
 | **[F48 · F48 passive filter banks](https://lebbeus1.github.io/Alderline-Labs/equipment/#F48)** | Two fixed 48-channel banks. Complete channel register, removable case, duplex adapter sections, line limits, signal width and aggregate isolation. [Open PDF](docs/manuals/AL-TD-F48.pdf) |
 | **[LD3 · L9D line degree](https://lebbeus1.github.io/Alderline-Labs/equipment/#LD3)** | A two-position optical module with nine branches, two gain engines and a separate controller. Board orientation, receiver isolation, power sequencing and tool access. [Open PDF](docs/manuals/AL-TD-LD3.pdf) |
 | **[CH3 · Storage charger](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH3)** | One four-layer charger per tray. Control inputs, first charge, reset timing, shared power, metering errors and the failed installation search. [Open PDF](docs/manuals/AL-TD-CH3.pdf) |
-| **[B13J · Storage transfer converter](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13J)** | Four-switch transfer path, two filtered ports, disconnects, component placement, heat and installed airflow. Includes six circuit and test drawings. [Open PDF](docs/manuals/AL-TD-B13J.pdf) |
 
 ## Engineering timeline
 
@@ -87,6 +87,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **30 Dec** | [F48 passive filter banks](docs/manuals/AL-TD-F48.pdf) now include a 96-position frequency register. The shared line interval covers 87 complete allocations. Five overlap the 200 GHz example. |
 | **30 Dec** | The [revised CH4 charger](docs/manuals/AL-TD-CH4.pdf) fits both nominal trays after a staged join. The new manual retains the failed straight approach and compares steel and layered floors. |
 | **30 Dec** | The [T8 and T8D transport guide](docs/manuals/AL-TD-TP8.pdf) covers the single-engine 800G sleds, client groups and controller. Contact, transient and hot-inlet tests remain open. |
+| **30 Dec** | The [M6D shared-access guide](docs/manuals/AL-TD-AD1.pdf) compares two fitted engine concepts, controller boards, optical margins and detector limits across eight directions. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 
