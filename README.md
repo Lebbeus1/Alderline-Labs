@@ -32,10 +32,11 @@ Alderline is a living engineering project. Some parts run today as interactive e
 
 ## Component development
 
-[Search the 40 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,441 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
+[Search the 41 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,458 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
 
 | New equipment study | What the drawings and tests cover |
 | --- | --- |
+| **[CH3 · Storage charger](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH3)** | One four-layer charger per tray. Control inputs, first charge, reset timing, shared power, metering errors and the failed installation search. [Open PDF](docs/manuals/AL-TD-CH3.pdf) |
 | **[B13J · Storage transfer converter](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13J)** | Four-switch transfer path, two filtered ports, disconnects, component placement, heat and installed airflow. Includes six circuit and test drawings. [Open PDF](docs/manuals/AL-TD-B13J.pdf) |
 | **[D13S · Cooling return and inlet seals](https://lebbeus1.github.io/Alderline-Labs/equipment/#D13S)** | Fixed guide, stepped opening, two frame seals and eight-contact entry. Includes the section study, load cases and original full-size drawings. [Open PDF](docs/manuals/AL-TD-D13S.pdf) |
 | **[DB13F · DC transfer deck](https://lebbeus1.github.io/Alderline-Labs/equipment/#DB13F)** | Six-layer storage board, formed capacitor leads, isolated transfer terminals, 4 and 8 ms interruptions and ageing limits. [Open PDF](docs/manuals/AL-TD-DB13F.pdf) |
@@ -79,6 +80,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **30 Dec** | The [six-layer transfer deck](docs/manuals/AL-TD-DB13F.pdf) cleared the tighter lead-pitch screen. A whole-bank reading missed 36 disconnect profiles. Individual branch checks caught them in simulation. |
 | **30 Dec** | The [cooling return study](docs/manuals/AL-TD-D13S.pdf) corrects the original seal count. The deeper section held contact through all 64 combined design cases. The calculated airflow reserve remains small. |
 | **30 Dec** | The [storage transfer converter](docs/manuals/AL-TD-B13J.pdf) settled through the selected 4 and 8 ms gaps. The fitted cooling study retained a 0.0453 K rise margin at the 4.60 W charging request. The disconnect fault remains open. |
+| **30 Dec** | The [storage charger](docs/manuals/AL-TD-CH3.pdf) passed the selected electrical recovery tests with a shorter reset. The board still clashes with the tray. The manual records all eight rejected placements. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 

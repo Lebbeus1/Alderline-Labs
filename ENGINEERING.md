@@ -611,6 +611,16 @@ The fitted airflow calculation accounts for the smaller lower passage and the fe
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13J) · [Illustrated manual, issue A](docs/manuals/AL-TD-B13J.pdf)
 
+## 30 Dec 2026 · CH3 · Storage charger
+
+Each of two chargers receives a 2.30 W average allowance. The four-layer board has 217 lands, 47 nets, 476 traces and 125 vias. Refilled copper and board-to-schematic checks returned no findings on the enabled rules. The charging controller and physical interfaces remain unqualified.
+
+Keeping R17 open reduces the upper reset delay to 28 ms. The 420 ms option left 2,728 matched pairs below the storage floor after 8 ms. The simulated first permission takes up to 41.09 seconds. After both trays settle the sequential model takes up to 16.92 or 21.62 seconds for the 4 or 8 ms sets. Seven of 79 missing-inhibit comparisons timed out.
+
+No 80 × 52 × 7.8 mm box cleared the 152,628 sampled positions on side A. Eight detailed placements yielded 531 intersections. A smaller assembly must clear both trays and the separate transfer converter. Repeat the pressure, startup reserve and thermal checks with both channels fitted.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH3) · [Illustrated manual, issue A](docs/manuals/AL-TD-CH3.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
