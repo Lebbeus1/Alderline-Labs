@@ -639,6 +639,16 @@ The active interval admits 87 of 96 full 50 GHz allocations. At 193.300 THz a 20
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#F48) · [Illustrated manual, issue A](docs/manuals/AL-TD-F48.pdf)
 
+## 30 Dec 2026 · CH4 · CH4 under-tray charger
+
+A 52 × 61 mm board now clears both models under the transfer stage. A staged approach avoids eight direct clashes. The 274 selected fit cases pass and 18 doubled-error cases fail. Revised shunt pickups remove shared track error in the pad model. Enabled circuit and layout checks report no findings.
+
+A 16-interval launch leaves 0.619 W in the limiting supply check. The normal stop and protective trip can overlap. A late pause proposal with a 56.026 V stop replays 53,412 saved endpoints and increases the first permission estimate to 44.05 s. The proposal needs 4.60 W. Replay a new interruption from the lower starting voltage and verify the actual host before accepting it.
+
+The three-layer CL4 floor preserves the 1 mm envelope. At sustained loss with 0.50 W of extra heat it gives 101.87 °C with two walls. The combined adverse case reaches 108.21 °C and poor interlayer contact reaches 105.90 °C. Establish bond, isolation, protection and installed airflow in hardware.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CH4) · [Illustrated manual, issue A](docs/manuals/AL-TD-CH4.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
