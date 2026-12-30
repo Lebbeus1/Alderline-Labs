@@ -2,7 +2,7 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
-**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Search all 46 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 50 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
 ## Equipment revisions
 
@@ -10,6 +10,10 @@ A revision applies only to the named component. The earlier platform and integra
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [Photonics development](AL-TD-BP1.pdf) | A · 25 pages | Modulator control and RF transitions for LN6, PHC, HT6, HT12, RF4, T8X and T8L. |
+| [Transport carriers](AL-TD-BT1.pdf) | A · 29 pages | Client adaptation and regeneration for T8, T8D, T4, F4, T1, L100, R4 and M8. |
+| [Shelf control boards](AL-TD-BS1.pdf) | A · 38 pages | Control, power sensing and cooling for CTRL, SP8, FENCE, PWR, FAN, AIR, DCN, CP8, R2, R3 and SG2. |
+| [Optical control boards](AL-TD-BO1.pdf) | A · 33 pages | Line control and shared optical functions for L9, L20, M6, W24, MON, GAIN, ATT, OSC, SEL and DEG. |
 | [M6D shared access](AL-TD-AD1.pdf) | A · 21 pages | Eight degree pairs and six tunable local pairs, switch selection, AC1 electronics, retention, power and unwanted light. |
 | [T8 and T8D transport](AL-TD-TP8.pdf) | A · 21 pages | 800G coherent transport, two 400G client interfaces, host geometry, supply limits and optical interlocks. |
 | [CH4 under-tray charger](AL-TD-CH4.pdf) | A · 21 pages | Revised four-layer storage charger, staged installation under the transfer stage, sensing accuracy, recovery and a three-layer floor option. |

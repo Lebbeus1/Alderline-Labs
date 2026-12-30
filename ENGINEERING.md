@@ -667,6 +667,38 @@ The AC1 board has 526 electrical contacts and two attachment tabs. Enabled rule 
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#AD1) · [Illustrated manual, issue A](docs/manuals/AL-TD-AD1.pdf)
 
+## 30 Dec 2026 · BO1 · Optical control boards
+
+Compared the layouts, schematic pairs and mechanical records for L9, L20, M6, W24, MON, GAIN, ATT, OSC, SEL and DEG. The 10 boards have 904 placed references, 3,212 lands and 932 positions in the selected interface registers. Enabled rule checks found no issues. The manual lists exclusions and separates original board concepts from any later equipment revisions.
+
+From single-degree switching to channel monitoring, amplification, attenuation and supervision. Each page separates a control board from the optical function it would command.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#BO1) · [Illustrated manual, issue A](docs/manuals/AL-TD-BO1.pdf)
+
+## 30 Dec 2026 · BS1 · Shelf control boards
+
+Compared the layouts, schematic pairs and mechanical records for CTRL, SP8, FENCE, PWR, FAN, AIR, DCN, CP8, R2, R3 and SG2. The 11 boards have 708 placed references, 2,592 lands and 810 positions in the selected interface registers. Enabled rule checks found no issues. The manual lists exclusions and separates original board concepts from any later equipment revisions.
+
+The eight-position service plane, paired supervisors, slot isolation, branch sensing and two rotor commands. The last three boards cover coordinated direction control and the selector interlock.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#BS1) · [Illustrated manual, issue A](docs/manuals/AL-TD-BS1.pdf)
+
+## 30 Dec 2026 · BT1 · Transport carriers
+
+Compared the layouts, schematic pairs and mechanical records for T8, T8D, T4, F4, T1, L100, R4 and M8. The 8 boards have 810 placed references, 5,024 lands and 904 positions in the selected interface registers. Enabled rule checks found no issues. The manual lists exclusions and separates original board concepts from any later equipment revisions.
+
+Compare the original carrier interfaces for eight transport functions. The layouts identify electrical endpoints. They require separate optical engines, processing and local power.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#BT1) · [Illustrated manual, issue A](docs/manuals/AL-TD-BT1.pdf)
+
+## 30 Dec 2026 · BP1 · Photonics development
+
+Compared the layouts, schematic pairs and mechanical records for LN6, PHC, HT6, HT12, RF4, T8X and T8L. The 7 boards have 1,011 placed references, 3,813 lands and 556 positions in the selected interface registers. Enabled rule checks found no issues. The manual lists exclusions and separates original board concepts from any later equipment revisions.
+
+The bias, control, heating and radio-frequency studies identify the electrical interfaces for a future modulator. Two alternative 800G carrier designs explore integration and grant capture.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#BP1) · [Illustrated manual, issue A](docs/manuals/AL-TD-BP1.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
