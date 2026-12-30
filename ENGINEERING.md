@@ -699,6 +699,16 @@ The bias, control, heating and radio-frequency studies identify the electrical i
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#BP1) · [Illustrated manual, issue A](docs/manuals/AL-TD-BP1.pdf)
 
+## 30 Dec 2026 · MP1 · Client and line cards
+
+The low-rate carrier holds two LS4 banks in a 489-solid local model. Re-import and 28 nominal deck positions clear. The supports intrude on an earlier reservation. LS4 misses the 10 ns/V edge limit. LS4B clears 12 of 24 tests with a higher driver load.
+
+Paired digital tests compared 17,885,150 bytes. All 92 selected fault injections inhibit and recover. Five counterexamples still pass incorrect payloads. Four independent-clock storage tests compared 14,531,840 bytes. Without tracking, the first queue underflow occurs at 4.732 ms.
+
+The original four-pair line interface carries 103.125 Gb/s against 111.809974 Gb/s for the framed 100G study. Review the host mode, clock margin, framing and physical power limits. The digital study establishes no optical service.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#MP1) · [Illustrated manual, issue A](docs/manuals/AL-TD-MP1.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
