@@ -739,6 +739,16 @@ B13P reduces the severe live-short peak from 33.830 to 19.870 A. It still misses
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#EC1) · [Illustrated manual, issue A](docs/manuals/AL-TD-EC1.pdf)
 
+## 30 Dec 2026 · RA1 · Loaded equipment
+
+The L100SE revision has 140 parts and 645 contacts. The 497-solid assembly clears the nominal checks. With the routed branches, 220 Ω passes 24 of 36 cases. A 330 Ω trial clears all 36 but has only 0.123 mA margin. SR1 at 3.400 V clears the static grid with 6.084 mV above the falling threshold. A 12 µs response fails.
+
+The original interruption generator could change the selected board during an airflow sweep. Mixed runs were discarded. With DB13F bound throughout, 45,312 averaged interruption replays settle. The new 2.80 mm profile clears both tray models. The 20,412 selected air cases leave only 0.026 K exhaust reserve. The 41 °C inlet and loss of a third barrier expose failures.
+
+The original 72.909 V result is highly sensitive to numerical integration. At 100 ps and 20 ppm the solver gives 43.201 V against 43.067 V from a midpoint reconstruction. A separate hard fault still reaches 98.810 V. The loaded circuit, thermal and hardware decisions remain open.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#RA1) · [Illustrated manual, issue A](docs/manuals/AL-TD-RA1.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
