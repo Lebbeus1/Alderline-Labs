@@ -16,6 +16,8 @@ These dated notes follow Errata 01. They record changes under test, including fa
 
 - 31 Dec 2026 · [04 · Combined equipment tests](AX2-study-04.md)
 
+- 31 Dec 2026 · [05 · Integration decisions](AX2-study-05.md)
+
 ## Manual review · 31 December 2026
 
 [Manual review and roadmap](https://lebbeus1.github.io/Alderline-Labs/review/) · [Corrections by page](https://lebbeus1.github.io/Alderline-Labs/review/#updated) · [Register](https://lebbeus1.github.io/Alderline-Labs/review/register.csv) · [SHA-256](https://lebbeus1.github.io/Alderline-Labs/review/sha256.txt)

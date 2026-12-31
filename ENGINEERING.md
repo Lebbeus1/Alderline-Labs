@@ -803,6 +803,12 @@ The A–B simulation pinned the receiver to Path 0. Path 1 received duplicate fr
 
 This test uses a simulated service stream. It leaves all six shelf decisions unchanged.
 
+## 31 Dec 2026 · AX2 integration decisions
+
+The independent review accepted **0 of 6** integrated AX2 configurations. Five failed admission and the ten-direction hub was blocked. The full system remains blocked with 16 distinct failed criteria. The separate A–B traffic demonstration exercised simulated frames with protection disabled. The integrated shelf delivered 0 Gb/s.
+
+[Read the six decisions and next checks](docs/manuals/AX2-study-05.md)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
