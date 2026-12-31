@@ -4,6 +4,14 @@
 
 **[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 57 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
+## Manual review · 31 December 2026
+
+[Manual review and roadmap](https://lebbeus1.github.io/Alderline-Labs/review/) · [Corrections by page](https://lebbeus1.github.io/Alderline-Labs/review/#updated) · [Register](https://lebbeus1.github.io/Alderline-Labs/review/register.csv) · [SHA-256](https://lebbeus1.github.io/Alderline-Labs/review/sha256.txt)
+
+Errata 01 updates 49 technical pages across 31 of the 57 manuals. Covers and corrected pages carry the issue date. The document revisions still identify the underlying engineering study. [Original editions](https://github.com/Lebbeus1/Alderline-Labs/tree/96b0c5b3b21b37a3cb120f9dc9094fd3301e8048/docs/manuals) remain available. All results are simulation studies. The complete shelf still has six unresolved configurations.
+
+The spine, single-pair and patch guides print AL-TD-AX2-02, AL-TD-AX2-07 and AL-TD-AX2-17 respectively. Their filenames retain the descriptive suffixes so existing links keep working.
+
 ## Equipment revisions
 
 A revision applies only to the named component. The earlier platform and integration reports remain available below.

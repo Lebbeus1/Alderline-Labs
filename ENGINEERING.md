@@ -765,6 +765,14 @@ The first geometry test compared identical dimensions stored in different format
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CX2) · [Illustrated manual, issue A](docs/manuals/AL-TD-CX2.pdf)
 
+## 31 Dec 2026 · AX2 manual review and Errata 01
+
+The [review and roadmap](https://lebbeus1.github.io/Alderline-Labs/review/) covers 57 manuals and 1,809 pages. The [register](https://lebbeus1.github.io/Alderline-Labs/review/register.csv) records a page-specific check and a limitation for each manual. We verified internal PDF destinations, checked the source records against their saved versions and compared selected rack, power, optical grid, connector and transport values with their published interface specifications. This review establishes neither physical qualification nor full standards compliance.
+
+[Errata 01](https://lebbeus1.github.io/Alderline-Labs/review/#updated) amends 49 technical pages in 31 manuals. The changes include the supervisor plate labels, customer divider corner, initial fault energies, receiver pad condition and channel-loading calculation. The Q8 studies use 228 W at two different points. At 94% efficiency the four-pair case exceeds the downstream target by 10.21 W and exceeds the separate input screen by 25.42 W. These are alternative tests.
+
+The 87 usable F48 intervals are conditional on the stated active band. The short interruption tests leave the longer supply disturbances open. Six of eight host-rate cases show a deficit. The last complete integration study still rejects six configurations. Freeze the next assembly, resolve board access and registration, check actual power and heat together, then repeat the route and restoration tests in both directions.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

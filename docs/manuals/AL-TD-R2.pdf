@@ -3,7 +3,7 @@
 % Written by MuPDF 1.28.6
 
 1 0 obj
-<</F1 2 0 R/F2+0 51 0 R/F3+0 55 0 R/F4+0 59 0 R>>
+<</F1 2 0 R/F2+0 51 0 R/F3+0 55 0 R/F4+0 59 0 R/hebo 103 0 R/helv 107 0 R>>
 endobj
 
 2 0 obj
@@ -25,7 +25,7 @@ endstream
 endobj
 
 5 0 obj
-<</Type/Page/Contents 76 0 R/MediaBox[0 0 595.2756 841.8898]/Parent 75 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/XObject<</FormXob.ed0b23871ecc2cec9a7875fba49ab1f3 3 0 R>>>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents[104 0 R 76 0 R 105 0 R 106 0 R]/MediaBox[0 0 595.2756 841.8898]/Parent 75 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/XObject<</FormXob.ed0b23871ecc2cec9a7875fba49ab1f3 3 0 R>>>>/Rotate 0/Trans<<>>>>
 endobj
 
 6 0 obj
@@ -119,7 +119,7 @@ endobj
 endobj
 
 27 0 obj
-<</Type/Page/Contents 86 0 R/MediaBox[0 0 595.2756 841.8898]/Parent 75 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents[104 0 R 86 0 R 105 0 R 108 0 R 106 0 R]/MediaBox[0 0 595.2756 841.8898]/Parent 75 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
 endobj
 
 28 0 obj
@@ -481,7 +481,7 @@ endobj
 endobj
 
 61 0 obj
-<</Author(Alderline Labs)/CreationDate(D:20000101000000+00'00')/Creator(anonymous)/Keywords()/ModDate(D:20000101000000+00'00')/Producer(ReportLab PDF Library - \(opensource\))/Subject(Simulation-only working draft for the AX2 R2 two-direction optical switch)/Title(R2 two-direction optical switch | Technical description)/Trapped/False>>
+<</Author(Alderline Labs)/CreationDate(D:20000101000000+00'00')/Creator(anonymous)/Keywords null/ModDate(D:20000101000000+00'00')/Producer(ReportLab PDF Library - \(opensource\))/Subject(Alderline simulation study. Errata 01, 31 Dec 2026. Corrected pages 11.)/Title(R2 two-direction optical switch | Technical description)/Trapped null>>
 endobj
 
 62 0 obj
@@ -638,9 +638,16 @@ endstream
 endobj
 
 86 0 obj
-<</Filter[/ASCII85Decode/FlateDecode]/Length 4010>>
+<</Filter/FlateDecode/Length 3196>>
 stream
-Gatm>gN)&i&UihDb[YfJ_/g^6>>@dCbDm4;Pt4TW;X8a]8Vi$/!F,W1f(o17>QKp##r&f(RF;;McZGfDklukb$pV].?9BA&Ar^33,D]/Q^INrI*6k\7ja;e[`$JDg_#K?I`DF7:_8X@K0//9gLuLCNdJO#eckdNF7L>)aXlN7of5E<\YHL,p,(s:>^PhFLq:kLFq?*197e7_0Q&*GE$&0W>lORAr@1gOa[c#>"0c=n4A31P1=Lm+lq'%Ce;)JeTb9a/H=e3!H\O'Hp2(N(e"7Z2ZM;Gt=Obfa0=fH&5&oMPM+9<:4@=diYs+L7oR:)1K'Ib?=+pailJk5_7"jtpPl0]'LHiH&1J/ZG_I:haaVB5'&-]p5A^V0P(\j4Qgka.dn^L)D6O5A`"]UK/jh:9jO]"XP=h0_IH+0PXmo>7b?o/MS[9\:C#_Z18-N)A,d13UfsEtO*T;SHun5t]KU7T$8[;gr2#,Fi^>@^$,fTCK"WFGj,:(tD7\N6\%FY[NMT<6M?CZZV#:A=F>lfd6m_=bPr'%+Wn'_-sK5MflK'dNCf!^.I':g8%H,J'Au&<LT7K$PPcJIXK5&@!!l9*(T"6grhWiO_u_UAs4h#)CEf^l7<%,Rn]#X!!>+EFJFh:N8FU-^Z[j7g8mbdenh@laj*_FQPiEM2Cflca]3Tjh^pUN7u]ELQ9Khjq`Lq*-=W=GMWjZae((JD<o@)eWLgniNcVf0S1_+Q4`?4X77EMk8QQdE.jQRDb3]$TrJ%\SRg?^,^u%1Dc*suaB+R/"U!.NoeL54eoM^l2C[H\P^f;!ncN@OPp%$4,#*4CL(<1(9KVbP_^abFu<Bs(h]DP@hH5D]MC&dC<WlUL,X<+k;T)2,m0'P0YUgTLf(fhtK8>93_Ld&EME<c:Dr+lBMOapZ!Lljmn==5M\+ddE"gDh'[!p=[0H>*';Uj/]`Gud-dkTc2git"Y%15\TeXBJ^\UNCN=;Wia<m'&7+WDk+?rc;8Hno>OZPaL*t-kR/<XoF`m1j"*4X'tWT!N(c<d6G??%!8!>doC=_lp/>`"*-r]SE]^)@/Wi'MiJ^rNSHj$c4H$jH3*iQ!:K*f'N:#Ha%aP%oK(PCf*e4J.97[Ao7@Gd#9MS0"$27*7YJ%1kl<eF,`+L6k.3;eHaYt&bIZE#$53AZ3Lpj/9\hknm:,Hb!Jq(G6S,*u@Y?0o9s5k^#ed-u@YE_W@YjgZbTfGPf]pTC`0!We,TE"=dNoSS9a9jiR8a>NhAj"8PDSWR'7!2*).AEL;mOL^`MX=2\DiPd1B<Ek?!LYG>-+JNP,F+ROa=p%/X#&'DBaiYcCsaNO=m,BD6\P-MtLBWL$g,QkRD7Z02s-;<C18%6@uep5667V6()N94]J9?rld8)^7L,V5$pX-l5G<AV<,n]k#Y?;_$&bM^=R=?*c"J!o]mN0^I9B6nc&"`U#Rq]jiV!T;I'VlbQMS7Y^dlrUfb]5VL)Q#A40m#h*BY3(,O_F.L;3L=V%46:C'HVPCOVrXX;U.()f[[_7e38-Cjh5`][V;1BTSq%RXYp*hH<YJa^j+0jDu\r&D!+Q!b2FHXk[#l\?o98D&++m2D@r>/,[3h<mE%pM78KUZIu;OSSKUbIQ6e2?Z[1RdXT.]iW*_PM9i&`Y2gPnN=1qn%GnE1n@<H_e3s#)E1a^*TL+4cqiW<cqO2HW#j.U'k/"k2VFj4/cfO%I/+//M6.ci#:LSmR\V=)Otu$P;7Weua-,)rTKcZ$fZ"lki$$pPe_+T)7m;>':_,RnCfNL:O.kts]-]h9D-EaN;edh%!BVZPgST8[1i=X*D+8iQUt^ri/eGU6^%:a(7!L-=VUNG0i1Uqlp_`r=i"Kd[3G`grD3uK!j_5O)Ir[Fsrt03"Kk(@lQ<O_*`d0BiiqE0ZSrAgeE'teG&Y+^mHl\888gbk6Bk`+I#Ymf<=N&6'jcbfV$*l`m,<-De'H_Q>;E5V/U/uIZW=bYX1m)0c'[h4U;G(pNV]MFcOqJXh7'FV*.*:Q36oc,;-S%.k.Z5N,''dbg)Ab0NhuY2::&92q1DWZUN;`@VCRlJiT!9,2,*?!H+U(@=)BEQTP;pndaq4L\/1s:<q(S%Rb<Pl(DRkNh,t>jSG)+5[HH+KhH7'n@FbAL8N`>riC*V"@KG2fd)p3IKC/F6p\LhT)BA##GpM&gI2_KhSB'You_P!K.8`GY']sNqt:k1f"MC,]o\YT[$=G"sSD.ncjXlZ('3'e,Z7(:&^.--&-L"^,U/f^l6!"JEp.OYP5Hh=2u24Dj^I6GN>F[CF_]qTC&6P$\)oN?qZ3a$2E:3T`tYe5ejP:F8N"/B.)\P)7`brL\k,oFQh*@"+"YiG#j>uNYb0LpKgS(lNTRBQ;s7WsFs$*8b%.#]9'K^gf!"IE_6@pk(l$^_[I?-&POKf:E=IIOA`G`+7Acm)5.O/>4u&LNmOKF)T;@H7o,jH)'9QS8Z7433*19`GB8D"nEUCrq/.D.KFB&:ikPo*S0>QSZsba926_LG:>6L2sAj`r]bX^]rH7gh+Q2&DWA&LcL"l1%PGchbKl<?D4VQ[M^=`0Lk[P,C5:\6cSU=A(V9$fT7h(%qA)r5$XK.+!HS]NIWap?Z[OkJ7oI7`j@QrDkDf3)R/q/HH>cSR]!0?B#aMGD<5,S(AU>SN\mqb'8Hob+%#2A2gWRCE*@D%TZ)"iNV_LK%4A0:;@cPkab^jmEcOeT:%eQ5$r9:ufkVkUamG%;L"8VjLF8f1Yi8-HghC=h"q+HVU_kLmqdna#Ed$s#:p5iV9B+U1D!711b^aMS]7*eh%ZM^l*mlWBp*o7j"X4?-)tq7R`-I_i#+8Ji:/oGZMNAPH.O!)N7,13cV7\0`p0#^N(.:3#Gt"8pnV!Q1ZOWn`m*'gm_?0AI@]&m2.&CK&K>\A@S^MD3SH:>2d#&rbi&cpIIKQ39-l=rX&JI'UiZK\D;AAX21QQTF7LV%:e2H'Wguc[X;\eH-`:r6sMcnsDUkhFE:'@8UY_>rQ21eLdp*8uLbE3q*JKnKcYeZBmaDrP>p3gL+mff"%@G'U2OP,^#V;6++OT;Kh!k-(10Y`07VJnq=12[ZD35VCXmGup[*.]uDPd$Y:6&s`3AWsV!f=_(Uh,kkH?jW&n:dU"6#18,S%V+>XGaXj'J!K+e-P:nX6)Jm78mc20'!s1J[<i<S%(N%M/m#^0L#-V4L-r+gFFbrk!hDeFaan*%E.r'9fZ*Jq6:k]CR4K%e>04Tj>TG!2Kg/'#h5J3.M_GVp.&WW70VS[XhT>E@^thFse+!LmD)tE;7(;E&,0Q.B3P6!ok.SQm`"2_jnM1o%YI#5Y8`HEIP'HJe7R+Y=:F9p>%%9:n6?mn,+k&@j+<_s:+Og)k7rI`YgjV2.;!I5<hZh)XM,'pT4[SuJ-[%7rAVC"^`lC6!ndObnYa8h&X!]^^m'JS1[<i<U%7n@c/kN_"`S>7rL-q,KFFb]d!hDeFaan(OO@3KL\915fN$Y^c@WkYs%(e>rA;__]^0XmfYhKCbfmWb?TC;.h);&Kmp,R]YI'n]e,sBij]XCSlraZCRHW$N]TK-l@Fk3Xp@bI9FZ>.daY*P-,G'JPEM$A#?fl(9^dWt<#n(r[!n+,"=D3%*?eG77oc!LKm<MRMoXkO-7a]J@G'C*IE40K!D$d*+nn17kHK4@Y:%mcm;BCWg%D>d60%"[6r)jj4[qsJ"a<YWd"M)07/`UNZ@LpOp^d&dE'M+ol2HQq^lf^VW#.X0YnrD\3i:p(==LU6"!2)2*Q$[91pbl.TckVLQL&n&/[a1BUDdlI`cVTfpZD40;=B6@7`';n-Z,SE]jR`=fWi&#uY$9dJhDGfUrfRnn)kk!aB=?f/G#e=jQbZXPDE0/hHiBBUo+F@R0o@Wb3I#!pJAX,2nHTUVJW1HTi29=_&d`th'@len;9kaHJNW')e+FEf)/^<O.j7@5KhaJ&pJh+V;pM!t#Ns[EaF*h4GTl=:$K"Jab)pKs[3H\5W77,p"P7$L9q\2N+rrN-2MMV~>
+x⁄≠Z[w€∆~ÁØÿ«&ñ‡Ω/‡∑G>ñµä’Jlszí<¿$D¬Ü Ä,ªøæ≥W $Eå„ƒ·ÅôogæùùY.A˛Û˜‚°7sÙÚAÑ¢˘="<‚h~ç.Á3å".©‚˛œS’´<L‹˚£ã(éìÕ@}ÅQbî‡(÷J˛rq˝ˆÚˆ˙Í˝%BË%¸wq}>{~KøCÛèh˛Ω∂—ò2¡Pƒb˝l),‚xÀ|)&„-ãl«¢ +7õ6_§*™¶AiπD’&´”6/W(+?g{ ˛ÿ3—€g$¢ËiVÍY™Ñ[õH¿CaX†ªŸø‡˝H&ò$EJIÆ(† R˛}AÙÛJ∫˜√–æ?Œ†Ü1˜ûô:á©«zÍI$ÕÃo/ˇÉ.ês4˙ÂÊˆWÔDoo/ﬁÕÉÙÓÍÁ__ÃØnﬁ£õ˜◊ˇÌy·X∞yúDB&läa q∆®ÍG;Âƒπà¬)ﬂ6í %Ë£(÷˙)?1ºN8!1XÑüÒ¨¢tãTƒ’KåŒü*∞aç>TÀ¨ ≥uÜ>eõ5Ÿ&„YÑÊÎ’’£¡aûBãu∂¯‘ @wæI€5⁄§MìŒUöóM@ ~|»ñ`t*nG‚y‹À7hën,≤fì-⁄&–,Í,õõMëg 5Ît£çså~¸ÈË>/⁄¨Fu÷l™≤…ŒPëóJ€6+¡…Uyﬂ-2òGç6uñ>Äû˚<´œ&bó∞äËÛÿ”’™ŒV‡X¥©û¿îés∫¸ò.≤≤=oä™EEñ~JWj+$)™ Ï¸)˝ä¥£õΩ©¿ﬂ:HÕ◊≤]g;£°Ãr’(k⁄ÙCë7kÌÅ©¿U%œ_ßıÚ…XèÉg∆i—Ñ•¶m¿*êÉU@Hª¸LÏzë^iˇÏs™»ñ´¨∑Ïû˚Jg.È3ó§`ñ©V&@H¢XPà>∫ˇ~˚¸Ÿ."Ø$#}Ë±NP&C0Î¢∑90®ŒÈ`ı–Ó”IÒH•Û¨~h–o@˙ﬂæ;¢ìQ<Rg’¬ä•ì„ë:/‹báïyL•9ıü”zïóª8£ƒƒEâ†¿k˝KC∑ÁæF`∫ÿ˝„Îƒ@«	0]ıV ÙÀ/êCöÊLØ_Îw Zt‘8n‰≤rÜxÑ—»◊pO¶òrå9n*û¶◊±Ê∏^¯4M±Èõt†8–~–Aƒ4"åùLÿ©"Iƒ!4◊ïŸÿ≥’Z÷’Uê¯óÀÈ§aÍÓ)ok«
+HDb1ù#LÒiz-)FË=ç#øCƒ2èIa´'ßG&ëílTIóPò4§◊&;Å7«-Ÿd"˚…DûíLFò"Ùîl2FÒiƒ9Æ¯7åÄFÔ.ÆÆ-÷—…SD∑HΩ·ƒIp]7ëCÁP¯eHO∑∂X?∑≈zØÄB˜êwÙÜ¥Ï*∫*°2.!A›ÁÄø∫†ÃµË™RÛ~f_œC}ü/°@uçAˆ“ÚerÛ´'∆`ÒAﬂk86èµ¶˙ı≥ﬂ£ëÀxxÑ–Òô¡rÂ∞©.fÇ≥nX¿*R,d'”=.2"1¶n†Ï7ãôÌ…Ω¨á–⁄'Ñ£†I@éêVÎç#å‡]Ë8Œ{O„û.‹ôÅqá°∞#œ)È¿˜Ê∫ò≠goæŸªJ∞àπ}±k–ıaä	∂›qª&¨÷Ø†r∑;è˛˚5<á—ÚÕ»¸Û`Àπ◊Ê5KäöÔ_#ΩW√cì€jÄ∆bùÒ<¥¬ÔΩØ4ùL^√gq7OÈ„Th–O·√–L˜º®Àˆbe6Ÿ£_.eo|˘åâ≠Ù( ö§'°í2‚áQπ≠F«íÿ»†øZ«ÿ∆‰‡!›§’ŸGõG>|P9¥lU9»è°Ó2ª&AmZ§¿Sj+p;'v€¶9t7†6#=V“Ìc£Ñn\Ô<<óán:=ºΩ8¿«ËÔ ü@CÃa´≥i√,Oª˝…Ÿ®¸G¿©íƒZn-0Î…®à€Û!<%c‡à>N#8)¯:áîNF™”“ ©úäT∞àèC '#Ud}§Fp*R(>8§r2“DØÍ>R#8i"¡‚(§ÒT§î‚>N=<%%2â^çGQí…Àâr2\NVp*TGd$‘ùı4.dí¡J"öÙ˜nf,ò<˚Û∂kùwŒXå)ëH¨‚êÇ#ç5ûIúg~eà˛ó!î|JπÂü˝*∑‹C°£b+ªCec=„ÍBΩë≠∫¡n G™~	µg¬âÈñeΩ5®ı˛‹ñ5∞≥ÏòŸ{⁄π˜C#≥ıÕaPO∞$ÒEß^ZI'(@†"E⁄…‹“Ö!,AÈó6¥D ÷rN@ú†¢€arBΩBm3UÄ¯(î›;z”ÛÕÁŒæ‚Œ:°=∞^Q7õ°\)˙¨Cù,5ß;+FX^ƒ˛§JoÏ¿hWVÓ“˙hsŒ¢X	qQ«v\=πk ÊÊhØˇÊ∂5yÊ´ΩÑëaDÎ 
+#Haºå ¡•⁄ÿ°Ífq2'p·
+c|k3ﬁ"LÙ”Ω£iwÑ	Ê,aGπC9$å‹%ÃÁ2!7”?B>C[Úü@) `˘ÿºSﬂÂÃ≥)Ú@>ﬁaå°ÎË±¿-∞ˆ2∑ô17‰!bN BÃº¿∆∑S(®Whläm∆à=å}∆àcƒê1|»∂√6d€√òQªfˆG„[#`åÓ›HÌaŒòñÜÈÌÛpO÷ﬁWπ>™y™jhf\ﬂ⁄V˛Áœ"»€ëÊ5o‚P·ËKΩ˙FôN´n¥òÆ≠Qﬂ∫≠·DıQÍ·â(9cQNni†…†Ñ·©(!{çD9πù∞–z(ıDîV‹HîÚ§r÷‘!êb†úG Ÿ¡èÜzeÏ_«Œ≤°[Ê1≤·Ì˙YŸ:4éÑ;¢_ÆÏ)ÈÈ"Ÿˆ≈ÆƒyòqôU®NTÃtäê˜*!ŒhD‹C1•º'`ˆ¨g1"ù∂º¢N§xBPßYá”jvÊΩ`a˙a1”˚2î“≤ìA‚à‚Ni7ƒNÅxhE8ùF?øÅO&åúâà	BqêîP)äXNÁàåd~®mƒé\5UaÓK|+é∞òé@äH$ÎDZ	[ÖZ#»Ù±qYéÒ¢ÑéÙDñ#A≥Ô+Éy/∞	√GÇÃÜ<(ÌÜéhE∞-éÑ˘|2Ö#ZìqÉ8∆%äOÁ¨)•Ñ›r‰.+õºÕ?ÁÌ◊o∆…K†|ÇJt2à.TqÎ>«À¥D¯ß,O:âD	2≈S˙2Kï†]	Ø›cPb¿%vπ‚e.Ù^k7r≈£\ÒË4˙I<3Ö+\c¿6ñGJ"ì…d°P”J„ÍYnø†«Õfp'Íœ1Öáﬂ¡8††úv¢¬à,x'”;wπ=«d∑Á8ë›û”â,IÇÊãÄ7Ôé#~ÿÁàóπê{•›p»-pƒÉÔ4˙˘|2iœa–„Q¡„{ôæÁ Q ô∆G(rs˜˛ˆõ—É 3)Ï¶±b¢ìÈ_!{Ç;ô¿2¬˛)„„ûDyÜt2ÿJ±◊’ìôpv⁄ôÚ⁄=¶$ajó$^ÊbÓµv√!I<∫@?ÅN£ü‰¿3H"0P‹∫">∆ÿn1;©fÜMö*≤S-K´?qì≤˚ˆïøﬁ€ø1 πe˚ö¿mæZ√√íûÎÛÆ≠ã∑?ÿ:€^h3ËM€uù5Î™X6g®¨Z¥©´Â„¢ﬁm¢¡‹Fﬂ†∞d|≤œª|ıX€7uæ2]Ûg¿\’h±NÎ6BvÚ’æ_	ı›Üù_
+É gö,]¨ÉcNπA°&gÒ¡ãm˝FˇÅ›ÂòIÁ˚ÓbVÃ≈â3tá≈ˆƒà´¡î–≠˚ÿâM6{"ÈªÿÒKÎ*w€$˝P}ŒPÆÔbá´‚·WbT?Óryô}vË+œÈ`∂ª∑∫œ–”:◊¶Õ'≠môﬂﬂguV∂ßAí$Jö∆è‡4Ä˜
+=ÂnQËKÿÉÖ–ËÎ·X?CKπÓ˛ÃUÛ≥pè€_·>C@ {afÛÿˆ.|áãÊeï7z;ÌÇ®ûJ%»‡Œ“ŒT∫[:y≠Mh¸vç˛] {ı -ÕÂ}„ÛpãﬂEpÇ+¿˜i^Ïè
+,%Ûz^.°n]>ÇªæöÕ+y9uRäEB‡Cì
+◊Á˚F≥ˇ∂ä
 endstream
 endobj
 
@@ -756,114 +763,160 @@ Gatm?>Bcl$&q9SYW5m_1>=JZci-B@_T#<#%N7W69h0mCBKBOZE('3gH^Y][Nm;Bt!L@OfXd,:cRd\j:K
 endstream
 endobj
 
+103 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>
+endobj
+
+104 0 obj
+<</Length 10/Filter/FlateDecode>>
+stream
+xú+‰  Ó |
+endstream
+endobj
+
+105 0 obj
+<</Length 11/Filter/FlateDecode>>
+stream
+xú„
+‰  Õ f
+endstream
+endobj
+
+106 0 obj
+<</Length 113/Filter/FlateDecode>>
+stream
+x⁄Uà±
+AD˚|≈|¡∫…$w+àÖ ÇùíNlO˝ˇ¬=≠dx3ºëólRµGA6–JkÀqD>dqø^ûh≈êJ’Ö—!éªﬂpZyÑÖπÜªZeeÔo¶ﬂíÛ„Ó·Ïfú÷Á‹À6Â P5
+endstream
+endobj
+
+107 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
+endobj
+
+108 0 obj
+<</Length 198/Filter/FlateDecode>>
+stream
+x⁄UN;N1Ïs
+ü`q¸ÕJà	!—Å“!™∑(úü…"@OQœd<„ÚQn{©ƒ8ïú…mimÕ§˛^ÆﬁˆÛµE©Z∏“¢r‹ß˚¯˘Jœ◊.ŸÑ”ìì√SÑcMc—¬Å∂®)ë±∆ËGl¬≤©…ÆÆU„PèÉõÛf‘V1óòpºöÈüúyÜæŒäv∏ª˝&√Ö·új™n'amó,Ít>≈@ƒˇæ
+WûÈÆ¯ÛÉ∞ß»~Û“ ]/èÂœF0
+endstream
+endobj
+
 xref
-0 103
+0 109
 0000000000 65535 f 
 0000000042 00000 n 
-0000000108 00000 n 
-0000000205 00000 n 
-0001350155 00000 n 
-0001350604 00000 n 
-0001350840 00000 n 
-0001350958 00000 n 
-0001351076 00000 n 
-0001351194 00000 n 
-0001351312 00000 n 
-0001351431 00000 n 
-0001351550 00000 n 
-0001351669 00000 n 
-0001351788 00000 n 
-0001351907 00000 n 
-0001352026 00000 n 
-0001352278 00000 n 
-0001352515 00000 n 
-0001352693 00000 n 
-0004011686 00000 n 
-0004012478 00000 n 
-0004012716 00000 n 
-0004012894 00000 n 
-0004013072 00000 n 
-0004013250 00000 n 
-0004013428 00000 n 
-0004013606 00000 n 
-0004013784 00000 n 
-0004013962 00000 n 
-0004014140 00000 n 
-0004014318 00000 n 
-0004014496 00000 n 
-0004014674 00000 n 
-0004014852 00000 n 
-0004015030 00000 n 
-0004015208 00000 n 
-0004015386 00000 n 
-0005800976 00000 n 
-0005801707 00000 n 
-0005801945 00000 n 
-0005802123 00000 n 
-0007056517 00000 n 
-0007057042 00000 n 
-0007057280 00000 n 
-0007057458 00000 n 
-0007057637 00000 n 
-0007057816 00000 n 
-0007057995 00000 n 
-0007058752 00000 n 
-0007075398 00000 n 
-0007075645 00000 n 
-0007076949 00000 n 
-0007077757 00000 n 
-0007098767 00000 n 
-0007099003 00000 n 
-0007100282 00000 n 
-0007101039 00000 n 
-0007121092 00000 n 
-0007121329 00000 n 
-0007122637 00000 n 
-0007122718 00000 n 
-0007123073 00000 n 
-0007123143 00000 n 
-0007123220 00000 n 
-0007123313 00000 n 
-0007123424 00000 n 
-0007123543 00000 n 
-0007123659 00000 n 
-0007123775 00000 n 
-0007123899 00000 n 
-0007124017 00000 n 
-0007124135 00000 n 
-0007124254 00000 n 
-0007124376 00000 n 
-0007124492 00000 n 
-0007124728 00000 n 
-0007126475 00000 n 
-0007128873 00000 n 
-0007131966 00000 n 
-0007134588 00000 n 
-0007136696 00000 n 
-0007144087 00000 n 
-0007149275 00000 n 
-0007152934 00000 n 
-0007162931 00000 n 
-0007166582 00000 n 
-0007170679 00000 n 
-0007173893 00000 n 
-0007177677 00000 n 
-0007182655 00000 n 
-0007186404 00000 n 
-0007189186 00000 n 
-0007192352 00000 n 
-0007195838 00000 n 
-0007198851 00000 n 
-0007204317 00000 n 
-0007207256 00000 n 
-0007211558 00000 n 
-0007214670 00000 n 
-0007218342 00000 n 
-0007221641 00000 n 
-0007225794 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0001350181 00000 n 
+0001350630 00000 n 
+0001350891 00000 n 
+0001351009 00000 n 
+0001351127 00000 n 
+0001351245 00000 n 
+0001351363 00000 n 
+0001351482 00000 n 
+0001351601 00000 n 
+0001351720 00000 n 
+0001351839 00000 n 
+0001351958 00000 n 
+0001352077 00000 n 
+0001352329 00000 n 
+0001352566 00000 n 
+0001352744 00000 n 
+0004011737 00000 n 
+0004012529 00000 n 
+0004012767 00000 n 
+0004012945 00000 n 
+0004013123 00000 n 
+0004013301 00000 n 
+0004013479 00000 n 
+0004013657 00000 n 
+0004013868 00000 n 
+0004014046 00000 n 
+0004014224 00000 n 
+0004014402 00000 n 
+0004014580 00000 n 
+0004014758 00000 n 
+0004014936 00000 n 
+0004015114 00000 n 
+0004015292 00000 n 
+0004015470 00000 n 
+0005801060 00000 n 
+0005801791 00000 n 
+0005802029 00000 n 
+0005802207 00000 n 
+0007056601 00000 n 
+0007057126 00000 n 
+0007057364 00000 n 
+0007057542 00000 n 
+0007057721 00000 n 
+0007057900 00000 n 
+0007058079 00000 n 
+0007058836 00000 n 
+0007075482 00000 n 
+0007075729 00000 n 
+0007077033 00000 n 
+0007077841 00000 n 
+0007098851 00000 n 
+0007099087 00000 n 
+0007100366 00000 n 
+0007101123 00000 n 
+0007121176 00000 n 
+0007121413 00000 n 
+0007122721 00000 n 
+0007122802 00000 n 
+0007123157 00000 n 
+0007123227 00000 n 
+0007123304 00000 n 
+0007123397 00000 n 
+0007123508 00000 n 
+0007123627 00000 n 
+0007123743 00000 n 
+0007123859 00000 n 
+0007123983 00000 n 
+0007124101 00000 n 
+0007124219 00000 n 
+0007124338 00000 n 
+0007124460 00000 n 
+0007124576 00000 n 
+0007124812 00000 n 
+0007126559 00000 n 
+0007128957 00000 n 
+0007132050 00000 n 
+0007134672 00000 n 
+0007136780 00000 n 
+0007144171 00000 n 
+0007149359 00000 n 
+0007153018 00000 n 
+0007163015 00000 n 
+0007166666 00000 n 
+0007169933 00000 n 
+0007173147 00000 n 
+0007176931 00000 n 
+0007181909 00000 n 
+0007185658 00000 n 
+0007188440 00000 n 
+0007191606 00000 n 
+0007195092 00000 n 
+0007198105 00000 n 
+0007203571 00000 n 
+0007206510 00000 n 
+0007210812 00000 n 
+0007213924 00000 n 
+0007217596 00000 n 
+0007220895 00000 n 
+0007225048 00000 n 
+0007228828 00000 n 
+0007228924 00000 n 
+0007229004 00000 n 
+0007229085 00000 n 
+0007229269 00000 n 
+0007229360 00000 n 
 
 trailer
-<</Size 103/Info 61 0 R/Root 60 0 R/ID[<5A24D9DB4D5BF8C94492FE213C5EECFE><4421462A1E72930EC4252DB9FDF632C5>]>>
+<</Size 109/Info 61 0 R/Root 60 0 R/ID[<5A24D9DB4D5BF8C94492FE213C5EECFE><4421462A1E72930EC4252DB9FDF632C5>]>>
 startxref
-7229574
+7229629
 %%EOF

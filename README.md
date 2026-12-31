@@ -30,6 +30,8 @@ The sites, routes, equipment designs and customer services are synthetic. That g
 
 Alderline is a living engineering project. Some parts run today as interactive exercises. Others exist as circuit designs, simulations or proposals that still need to be brought together.
 
+**31 December · [Manual review](https://lebbeus1.github.io/Alderline-Labs/review/)** · 57 manuals and 1,809 pages. [Errata 01](https://lebbeus1.github.io/Alderline-Labs/review/#updated) updates 49 technical pages in 31 manuals. All six integrated shelf configurations remain blocked. [Download the register](https://lebbeus1.github.io/Alderline-Labs/review/register.csv).
+
 ## Component development
 
 [Search the 57 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,809 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
@@ -223,6 +225,8 @@ The important part is how we check that work. We keep the assumptions, inputs an
 - **From inspection to replay.** The application shows recorded results. Can we change a route, rerun the same fault and trace the new outcome to each affected port?
 
 ## Roadmap
+
+[Manual review and roadmap](https://lebbeus1.github.io/Alderline-Labs/review/) · Start with the evidence for each component, the selected specification checks and the outstanding assembly tests. The last complete integration run admitted no shelf configuration. The next milestone is a repeatable loaded assembly with matched interfaces.
 
 The goal is a working optical engineering lab in an **interactive application**. An engineer or learner should be able to start with an empty rack, install cards, patch fibres, provision a service and watch its path through the network. Then they should be able to break something, diagnose the fault, restore service and see what traffic was affected.
 
