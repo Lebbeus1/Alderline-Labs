@@ -4,6 +4,12 @@
 
 **[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 57 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
+## Simulation supplements
+
+These dated notes follow Errata 01. They record changes under test, including failures. Each PDF remains a record of its own study. Read the most recent note for later findings.
+
+- 31 Dec 2026 · [01 · Initial trials](AX2-study-01.md)
+
 ## Manual review · 31 December 2026
 
 [Manual review and roadmap](https://lebbeus1.github.io/Alderline-Labs/review/) · [Corrections by page](https://lebbeus1.github.io/Alderline-Labs/review/#updated) · [Register](https://lebbeus1.github.io/Alderline-Labs/review/register.csv) · [SHA-256](https://lebbeus1.github.io/Alderline-Labs/review/sha256.txt)

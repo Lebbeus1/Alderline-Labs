@@ -773,6 +773,12 @@ The [review and roadmap](https://lebbeus1.github.io/Alderline-Labs/review/) cove
 
 The 87 usable F48 intervals are conditional on the stated active band. The short interruption tests leave the longer supply disturbances open. Six of eight host-rate cases show a deficit. The last complete integration study still rejects six configurations. Freeze the next assembly, resolve board access and registration, check actual power and heat together, then repeat the route and restoration tests in both directions.
 
+## 31 Dec 2026 · AX2 · Initial trials
+
+31 December 2026. First AX2 follow-up trials cap the Q8 at three pairs, revise the cooling return and DB13F retention band, and advance a 330 Ω carrier candidate. Local model checks pass for the 330 Ω carrier at 36 of 36 cases and 15.8769 mA, and for the mapper and selector studies. The A–B direct candidate stays open with two failed criteria, and all six integration configurations remain at zero admitted. Figures are provisional, with no independent replay or hardware qualification yet.
+
+[Read study 01 and the affected manual references](docs/manuals/AX2-study-01.md)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

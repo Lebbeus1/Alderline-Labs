@@ -32,6 +32,8 @@ Alderline is a living engineering project. Some parts run today as interactive e
 
 **31 December · [Manual review](https://lebbeus1.github.io/Alderline-Labs/review/)** · 57 manuals and 1,809 pages. [Errata 01](https://lebbeus1.github.io/Alderline-Labs/review/#updated) updates 49 technical pages in 31 manuals. All six integrated shelf configurations remain blocked. [Download the register](https://lebbeus1.github.io/Alderline-Labs/review/register.csv).
 
+**[AX2 simulation supplements](docs/manuals/README.md#simulation-supplements)** · Follow the retests, remaining limits and decisions after Errata 01.
+
 ## Component development
 
 [Search the 57 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,809 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
