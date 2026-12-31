@@ -32,16 +32,16 @@ Alderline is a living engineering project. Some parts run today as interactive e
 
 ## Component development
 
-[Search the 55 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,777 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
+[Search the 56 technical manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library) · 1,793 pages of equipment drawings, calculations and simulated results. Each study records its own limits. A component result leaves the last integrated shelf verdict in force until that configuration is tested again.
 
 | New equipment study | What the drawings and tests cover |
 | --- | --- |
+| **[CX1 · Board and frame interfaces](https://lebbeus1.github.io/Alderline-Labs/equipment/#CX1)** | B13K lower board, switch resistance and current rise. Service card error detection, alignment and capacity. [Open PDF](docs/manuals/AL-TD-CX1.pdf) |
 | **[RA1 · Loaded equipment](https://lebbeus1.github.io/Alderline-Labs/equipment/#RA1)** | L100SE driver layout, SR1 auxiliary voltage, the DB13F return opening, interruption trials and cold winding replay. [Open PDF](docs/manuals/AL-TD-RA1.pdf) |
 | **[EC1 · Equipment shutdown](https://lebbeus1.github.io/Alderline-Labs/equipment/#EC1)** | LS4D and LS4C host boards, PR1 selector control, PR1B terminal bias and B13P power protection. [Open PDF](docs/manuals/AL-TD-EC1.pdf) |
 | **[B13K · Storage protection](https://lebbeus1.github.io/Alderline-Labs/equipment/#B13K)** | B13K transfer guard, upper board, lower electrical interfaces, aged storage and two-tray airflow. [Open PDF](docs/manuals/AL-TD-B13K.pdf) |
 | **[SA2 · Selective add and drop](https://lebbeus1.github.io/Alderline-Labs/equipment/#SA2)** | SA2 active receive option for one of six local users, shared direction loading and the DG1 interlock circuit. [Open PDF](docs/manuals/AL-TD-SA2.pdf) |
 | **[MP1 · Client and line cards](https://lebbeus1.github.io/Alderline-Labs/equipment/#MP1)** | L100 and LS4 module hosts, T1 dedicated transport, T4 and F4 client mapping, R4 regeneration and power limits. [Open PDF](docs/manuals/AL-TD-MP1.pdf) |
-| **[BP1 · Photonics development](https://lebbeus1.github.io/Alderline-Labs/equipment/#BP1)** | Modulator control and RF transitions for LN6, PHC, HT6, HT12, RF4, T8X and T8L. [Open PDF](docs/manuals/AL-TD-BP1.pdf) |
 
 ## Engineering timeline
 
@@ -97,6 +97,7 @@ The first recorded version of Alderline helped an engineer plan a connection. Fo
 | **30 Dec** | The [B13K transfer guard](docs/manuals/AL-TD-B13K.pdf) adds a second cutoff. Both power trays clear the rotated upper circuit. The lower contacts, fast boost edge and output fault remain open. |
 | **30 Dec** | [Equipment shutdown](docs/manuals/AL-TD-EC1.pdf) compares two host revisions, a local selector reset and separate output protection. The physical and electrical fault tests remain open. |
 | **30 Dec** | The [loaded equipment study](docs/manuals/AL-TD-RA1.pdf) tests the routed carrier, regulator proposal and enlarged internal return. A separate replay revisits the high winding voltage. |
+| **31 Dec** | The [board and frame interface study](docs/manuals/AL-TD-CX1.pdf) locates 26 blocked power lands and repeats five client data faults with a revised mapper. |
 
 [Read the engineering log](ENGINEERING.md) for the test conditions, results and unresolved issues. Dates identify recorded milestones. Several studies ran in parallel.
 

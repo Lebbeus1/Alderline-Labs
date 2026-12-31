@@ -1,6 +1,6 @@
 # Alderline engineering log
 
-[Back to Alderline](README.md) · Recorded through 30 December 2026
+[Back to Alderline](README.md) · Recorded through 31 December 2026
 
 This log brings together work on the network, electronics, optics and application. The study numbers identify individual experiments, including experiments that failed. They are neither release numbers nor a measure of completion. All results below come from software or simulation.
 
@@ -748,6 +748,14 @@ The original interruption generator could change the selected board during an ai
 The original 72.909 V result is highly sensitive to numerical integration. At 100 ps and 20 ppm the solver gives 43.201 V against 43.067 V from a midpoint reconstruction. A separate hard fault still reaches 98.810 V. The loaded circuit, thermal and hardware decisions remain open.
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#RA1) · [Illustrated manual, issue A](docs/manuals/AL-TD-RA1.pdf)
+
+## 31 Dec 2026 · CX1 · Board and frame interfaces
+
+The mirrored lower B13K layout aligns 28 lands across eleven groups. Fourteen bodies still cover 26 direct projections. Only X12.5 and X12.6 are clear. The short Q4 route is an estimate. It leaves 0.085 mΩ against 10 mΩ, and a 0.80 mΩ assembly allowance would take it over the limit. Three current step replays agree with the series model to 0.00051 ns. Live output protection remains open.
+
+The revised mapper detects four payload changes and one stale count that previously passed silently. All 37 expected outcomes were reproduced, including adverse cases. Six of eight rate budgets are short using either packed bits or whole bytes. No full-rate hardware, fabrication or shelf acceptance follows from these results.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CX1) · [Illustrated manual, issue A](docs/manuals/AL-TD-CX1.pdf)
 
 ## Keeping the record current
 
