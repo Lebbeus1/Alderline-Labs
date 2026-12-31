@@ -779,6 +779,12 @@ The 87 usable F48 intervals are conditional on the stated active band. The short
 
 [Read study 01 and the affected manual references](docs/manuals/AX2-study-01.md)
 
+## 31 Dec 2026 · AX2 · Independent component checks
+
+31 December · Independent component checks. Fourteen workstreams were replayed against their first revisions and corrected where results did not reproduce. The selector retained its local pass with the +1.0 dB shoulder, which reduces the route grid from 51 to 42 of 90 cells. The mapper local pass was withdrawn after six protocol counterexamples. All six integrated configurations remain unadmitted at 0 of 6, and measured hardware evidence is still required.
+
+[Read study 02 and the affected manual references](docs/manuals/AX2-study-02.md)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
