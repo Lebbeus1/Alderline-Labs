@@ -757,6 +757,14 @@ The revised mapper detects four payload changes and one stale count that previou
 
 [Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CX1) · [Illustrated manual, issue A](docs/manuals/AL-TD-CX1.pdf)
 
+## 31 Dec 2026 · CX2 · Receiver and host limits
+
+One assisted 800G and one, three or five direct 400G receivers share the line stage. The midpoint command reproduces 114 of 270 passing optical conditions at a 0.10 dB reserve. It adds no passes. The narrowest high-loss six-user window is 0.174 dB. At 0.15 dB reserve the search passes 111 and the midpoint passes 108. Repeated centre frequencies on the same direction still conflict.
+
+The first geometry test compared identical dimensions stored in different formats. After normalising the comparison, the 0.22 mm host retains the 1.30 mm land length, 64 plane openings and routing depths. The board check reports no active errors with five categories omitted. The primary model improves from 79 to 239 of 243 with the geometry and electrical assumptions changed together. Four return loss cases miss 10 dB. The 0.20 mm calculation alone meets all 243. Joint integrity, the physical transition, optical shutdown and full-load operation remain open.
+
+[Component study](https://lebbeus1.github.io/Alderline-Labs/equipment/#CX2) · [Illustrated manual, issue A](docs/manuals/AL-TD-CX2.pdf)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.

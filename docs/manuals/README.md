@@ -2,7 +2,7 @@
 
 **Working documents.** All figures and test results describe simulated equipment. They may contain inaccuracies. These manuals do not authorise procurement, installation or live operation.
 
-**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 56 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
+**[Browse the illustrated equipment studies](https://lebbeus1.github.io/Alderline-Labs/equipment/)** · [Board reference](https://lebbeus1.github.io/Alderline-Labs/equipment/#components) · [Search all 57 manuals](https://lebbeus1.github.io/Alderline-Labs/equipment/#library)
 
 ## Equipment revisions
 
@@ -10,6 +10,7 @@ A revision applies only to the named component. The earlier platform and integra
 
 | Document | Revision | Contents |
 | --- | --- | --- |
+| [Receiver and host limits](AL-TD-CX2.pdf) | A · 16 pages | SA2 shared output settings, component loss and optical noise. DH8D board cross-section and electrical tolerances. |
 | [Board and frame interfaces](AL-TD-CX1.pdf) | A · 16 pages | B13K lower board, switch resistance and current rise. Service card error detection, alignment and capacity. |
 | [Loaded equipment](AL-TD-RA1.pdf) | A · 15 pages | L100SE driver layout, SR1 auxiliary voltage, the DB13F return opening, interruption trials and cold winding replay. |
 | [Equipment shutdown](AL-TD-EC1.pdf) | A · 20 pages | LS4D and LS4C host boards, PR1 selector control, PR1B terminal bias and B13P power protection. |
