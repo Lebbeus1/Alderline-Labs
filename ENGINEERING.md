@@ -791,6 +791,18 @@ The 87 usable F48 intervals are conditional on the stated active band. The short
 
 [Read study 03 and the affected manual references](docs/manuals/AX2-study-03.md)
 
+## 31 Dec 2026 · AX2 · Combined equipment tests
+
+On 31 December 2026, four AX2 paths were joined in simulation and retested locally. The power chain holds 77.940603 mΩ against 80 mΩ and 37.0888 V at 8 ms against 36.7 V. Line optics with a 2.65 dB pad hold +0.049813 dB express margin only at zero plane offset. Retests found defects in every path, including the rejected precharge remedy, relabelled frames from an earlier connection accepted as current traffic and two controller patches. All six integration cases remain unadmitted at 0 of 6, with plane offset, passband, fan and bench evidence required.
+
+[Read study 04 and the affected manual references](docs/manuals/AX2-study-04.md)
+
+## 31 Dec 2026 · Isolated A–B fault and recovery
+
+The A–B simulation pinned the receiver to Path 0. Path 1 received duplicate frames with automatic protection disabled. The first fibre cut paused the simulation clock. After correction, the sender continued transmitting while the receiver count held at 16. Restoring the fibre brought the count to 24 with fresh frames. A separate ten-interval test delivered 24 frames before the cut, lost 32 frames (386,000 bytes) during the outage and delivered 24 after restoration. The observed counts matched the expected values. An offline replay from a clean extraction passed all 35 built-in checks.
+
+This test uses a simulated service stream. It leaves all six shelf decisions unchanged.
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
