@@ -785,6 +785,12 @@ The 87 usable F48 intervals are conditional on the stated active band. The short
 
 [Read study 02 and the affected manual references](docs/manuals/AX2-study-02.md)
 
+## 31 Dec 2026 · AX2 · Component retests
+
+31 December 2026. Fourteen component retest workstreams revised their candidates. The admission candidate bounds shelf demand at 395.478 W at fan cap 0.937 against the 400 W screen, and the receiver trial gives a conditional +0.049814 dB worst express power margin at zero plane offset. The 0.22 fan coefficient is unbuilt, the plane offset is unmeasured and the loaded 706.355 W ledger fails the 500 W rail cap. All six integrated configurations remain unadmitted at 0 of 6, with no hardware qualified and no traffic delivered.
+
+[Read study 03 and the affected manual references](docs/manuals/AX2-study-03.md)
+
 ## Keeping the record current
 
 When a study changes a decision, add a dated entry here. Use the same study ID across related work so a later test can refer back to the original finding. Preserve failed cases and record what changed when a later result supersedes one. Promote a milestone to the README when it changes what someone can build, test or explain.
